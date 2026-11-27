@@ -1,9 +1,14 @@
 {
-  "repairs": [],
-  "analysis": [],
+  "repairs": [
+    "20dce0af-ef72-4f23-95c5-f170d8696997"
+  ],
+  "analysis": [
+    "Section 4.2.5 in WHATWG.org living HTML standard: 'Exactly one of the name, http-equiv, charset, and itemprop attributes must be specified.'",
+    "Luckily, multiple character set declarations might mean that the intended set is present."
+  ],
   "softwareProblem": "no",
   "@id": "database/text_html/v.Nu/error-A-document-must-not-include-both-a-meta-element-with-an-httpequiv-attribute-whose-value-is-contenttype-and-a-meta-element-with-a-charset-attribute.repair",
   "significantProperties": [],
-  "fixable": "",
-  "heading": ""
+  "fixable": "yes",
+  "heading": "Multiple declarations for the same thing"
 }

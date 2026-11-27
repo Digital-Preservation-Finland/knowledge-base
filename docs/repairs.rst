@@ -495,5 +495,40 @@ Migrated files
 
    None found
 
+----
+
+.. _20dce0af-ef72-4f23-95c5-f170d8696997:
+
+
+List characters used for visual review
+======================================
+
+The suggestion
+~~~~~~~~~~~~~~
+
+This is solution can be used to check characters in a decoded text. Each character is listed once making the list length brief. The grep command treat the data as text, matches any character and prints each to a line. The sort command sorts the single character lines and with the -u switch removes duplicate lines. less is used to review the result. Standard output from grep is passed to sort as standard input. And standard output from sort is passed to less.
+
+Execution
+~~~~~~~~~~~~~~~~~
+
+	``grep -ao . <input text file> | sort -u | less``
+
+Tested with: grep (GNU grep) 3.6, sort (GNU coreutils) 8.32
+
+Effects
+~~~~~~~
+
+The command does not alter input text file. The appropriate character set can possibly be determined by examining the characters in the output listing.
+
+Justification
+~~~~~~~~~~~~~
+
+Decoded characters need to be verified visually.
+
+Migrated files
+~~~~~~~~~~~~~~
+
+   None found
+
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.
