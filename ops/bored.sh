@@ -39,7 +39,7 @@ bored() {
 
 	while read -r dir ; do
 		if test -e "${dir}/analysis" ; then
-			missing_analysis "${dir}" || continue
+			fill_missing_analysis "${dir}" || continue
 			add_solution "${dir}" || continue
 		else
 			print_task "Create analysis for ${dir}"
