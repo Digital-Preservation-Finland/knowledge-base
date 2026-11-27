@@ -1,5 +1,5 @@
     166     237   28745 database/format.objects
-     11     857    9104 database/repair.objects
+     12     991   10072 database/repair.objects
       2       2    1255 database/files/application_epub+zip/2.0.1
       5       5    3115 database/files/application_epub+zip/3
       9       9    5669 database/files/application_json/generic
@@ -79,7 +79,7 @@
       2       2    1247 database/files/application_x-siard/2.1.1
       2       2    1237 database/files/application_x-siard/2.2
       1       1     633 database/files/application_x-siard/generic
-      6      36    3979 database/files/application_x-spss-por/generic
+      6      64    4179 database/files/application_x-spss-por/generic
       1       1     887 database/files/audio_ac3/generic
       3       3    2414 database/files/audio_flac/generic
       1       1    1051 database/files/audio_mp4/generic
@@ -348,11 +348,11 @@
       1      30     456 database/solutions/lxml/Input-is-not-proper-UTF-8-indicate-encoding/error
       1     146    2642 database/solutions/lxml/Namespace-prefix-xsd-on-is-not-defined/error
       1      62    1635 database/solutions/lxml/No-matching-global-declaration-available-for-the-validation-root/error
-      1      25     415 database/solutions/lxml/Opening-and-ending-tag-mismatch/error
+      1      50     595 database/solutions/lxml/Opening-and-ending-tag-mismatch/error
       1      60    1466 database/solutions/lxml/Schema-definition-probably-missing-from-XML-catalog/error
       1      13     303 database/solutions/lxml/The-metaxml-of-ODF-file-is-invalid/error
       1     147    2646 database/solutions/lxml/The-XML-document-is-not-a-schema-document/error
-      1      36     828 database/solutions/lxml/This-element-is-not-expected-Expected-is-one-of/error
+      1      36     866 database/solutions/lxml/This-element-is-not-expected-Expected-is-one-of/error
       1     144    2632 database/solutions/lxml/WXS-schema-failed-to-compile/error
       1      13     390 database/solutions/mediainfo/File-contains-a-truncated-track/error
       1       6     317 database/solutions/mediainfo/No-audio-or-video-tracks-found/error
@@ -364,7 +364,7 @@
       1      11     393 database/solutions/python-image-library/SyntaxError-not-a-TIFF-file-header-bExifxaII-not-valid/error
       1      11     365 database/solutions/unknown/Unknown-list-type-in-Associated-Data-List-chunk-Type-INFO/error
       1      55     802 database/solutions/Validator.nu/Element-not-allowed-as-child-of-element-in-this-context/error
-      1      26     565 database/solutions/Validator.nu/error-A-document-must-not-include-both-a-meta-element-with-an-httpequiv-attribute-whose-value-is-contenttype-and-a-meta-element-with-a-charset-attribute/error
+      1      26     570 database/solutions/Validator.nu/error-A-document-must-not-include-both-a-meta-element-with-an-httpequiv-attribute-whose-value-is-contenttype-and-a-meta-element-with-a-charset-attribute/error
       1      29     571 database/solutions/Validator.nu/error-An-img-element-which-has-an-alt-attribute-whose-value-is-the-empty-string-must-not-have-a-role-attribute-with-any-value-other-than-none-or-presentation/error
       1      11     374 database/solutions/Validator.nu/error-Attribute-caption-not-allowed-on-element-img-at-this-point/error
       1     178    3515 database/solutions/Validator.nu/error-Bad-element-name-Code-point-U003A-is-not-allowed/error
@@ -446,12 +446,14 @@
       1       4     258 database/solutions/JHOVE/Unexpected-exception-java/analysis
       1      26     360 database/solutions/JHOVE/Unexpected-exception-javalangNullPointerException/analysis
       1      14     397 database/solutions/libreoffice/E-ltstringvalue-assertion-string-void-failed/analysis
+      1     101     796 database/solutions/lxml/Opening-and-ending-tag-mismatch/analysis
       1      23     326 database/solutions/lxml/Schema-definition-probably-missing-from-XML-catalog/analysis
+      1      44     464 database/solutions/lxml/This-element-is-not-expected-Expected-is-one-of/analysis
       1      39     516 database/solutions/mediainfo/File-contains-a-truncated-track/analysis
       1       1     182 database/solutions/mediainfo/No-audio-or-video-tracks-found/analysis
       1       1     320 database/solutions/python-image-library/SyntaxError-not-a-TIFF-file-header-bExifxaII-not-valid/analysis
       1      28     454 database/solutions/unknown/Unknown-list-type-in-Associated-Data-List-chunk-Type-INFO/analysis
-      1       1     297 database/solutions/Validator.nu/error-A-document-must-not-include-both-a-meta-element-with-an-httpequiv-attribute-whose-value-is-contenttype-and-a-meta-element-with-a-charset-attribute/analysis
+      1      37     612 database/solutions/Validator.nu/error-A-document-must-not-include-both-a-meta-element-with-an-httpequiv-attribute-whose-value-is-contenttype-and-a-meta-element-with-a-charset-attribute/analysis
       1       1     302 database/solutions/Validator.nu/error-An-img-element-which-has-an-alt-attribute-whose-value-is-the-empty-string-must-not-have-a-role-attribute-with-any-value-other-than-none-or-presentation/analysis
       1       1     209 database/solutions/Validator.nu/error-Attribute-caption-not-allowed-on-element-img-at-this-point/analysis
       1       1     201 database/solutions/Validator.nu/error-Bad-value-for-attribute-novalidate-on-element-form/analysis
