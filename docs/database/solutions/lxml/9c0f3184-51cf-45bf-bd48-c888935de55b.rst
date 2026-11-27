@@ -19,7 +19,7 @@ Classification
      - **Error message type**
    * - lxml
      - 4.6.5.0
-     - 
+     - exact
 
 
 .. list-table::
@@ -40,11 +40,17 @@ Classification
 Analyses
 --------
 
-No investigations yet.
+Broken markup language elements
+===============================
 
-.. note::
+Data is structured or semi-structured text.
 
-	To help, share and save knowledge about fixing validation errors, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+Structured data is in built to hierarchical form of elements (or nodes) within elements starting from a root element. In XML-based structures, the elements are presented in plain text in the form of ``<elementti></elementti>``. The form contains two tags of an element named 'elementti'. If the '<', '>' and '/' characters do not follow the form, the element is not well-formed. Elementti may contain other elements or text, or it may be contained in an other element.
+
+Parser software may try to fix or ignored error in structure to present something to the user.
+
+Is it a bug in the validating software? - no
+
 
 ------------------
 Possible solutions
@@ -52,11 +58,6 @@ Possible solutions
 .. contents::
    :local:
 
-No remediation determined. All solutions are listed :ref:`here <solutions-list>`.
-
-.. note::
-
-	To update or provide a solution, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
 --------------
 Output example
 --------------
@@ -72,7 +73,7 @@ Output example
 Notes on the error
 ------------------
 
-
+The error is in element named 'body', which in turn is in element named 'note'. The opening tag of the broken element ends to column 8.
 
 
 ------------------------------

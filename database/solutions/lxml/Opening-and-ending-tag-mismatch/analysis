@@ -1,0 +1,14 @@
+{
+  "@id": "8b919357-5e5e-4732-b198-1b1cb7c4b6ff",
+  "repairs": [],
+  "heading": "Broken markup language elements",
+  "analysis": [
+    "Structured data is in built to hierarchical form of elements (or nodes) within elements starting from a root element. In XML-based structures, the elements are presented in plain text in the form of ``<elementti></elementti>``. The form contains two tags of an element named 'elementti'. If the '<', '>' and '/' characters do not follow the form, the element is not well-formed. Elementti may contain other elements or text, or it may be contained in an other element.",
+    "Parser software may try to fix or ignored error in structure to present something to the user."
+  ],
+  "significantProperties": [
+    "Data is structured or semi-structured text."
+  ],
+  "softwareProblem": "no",
+  "fixable": "yes"
+}

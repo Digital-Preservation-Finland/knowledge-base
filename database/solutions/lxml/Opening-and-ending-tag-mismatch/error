@@ -2,17 +2,21 @@
   "files": [
     "file-scraper/8f694f62-c3a5-426e-8913-f98985306fc6"
   ],
-  "analyses": [],
+  "analyses": [
+    "8b919357-5e5e-4732-b198-1b1cb7c4b6ff"
+  ],
   "validator": "lxml",
   "validatorVersion": [
     "4.6.5.0"
   ],
   "errorMessage": "Opening and ending tag mismatch",
-  "type": "",
+  "type": "exact",
   "outputExample": [
     "Failed: document is not well-formed.",
     "Opening and ending tag mismatch: body line 6 and note, line 7, column 8 (invalid_1.0_no_closing_tag.xml, line 7)"
   ],
-  "notes": [],
+  "notes": [
+    "The error is in element named 'body', which in turn is in element named 'note'. The opening tag of the broken element ends to column 8."
+  ],
   "@id": "9c0f3184-51cf-45bf-bd48-c888935de55b"
 }
