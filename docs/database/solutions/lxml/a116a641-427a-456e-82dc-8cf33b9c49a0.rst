@@ -40,11 +40,15 @@ Classification
 Analyses
 --------
 
-No investigations yet.
+Not in accordance with schema
+=============================
 
-.. note::
+The data is structured.
 
-	To help, share and save knowledge about fixing validation errors, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+Structured data is linked to a schema it must follow but is not following. The data is not necessarily incomprehensible, but it may contain inconsistencies that might affect machine-readability and interoperability with different systems reading the data.
+
+Is it a bug in the validating software? - no
+
 
 ------------------
 Possible solutions
@@ -52,11 +56,6 @@ Possible solutions
 .. contents::
    :local:
 
-No remediation determined. All solutions are listed :ref:`here <solutions-list>`.
-
-.. note::
-
-	To update or provide a solution, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
 --------------
 Output example
 --------------

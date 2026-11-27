@@ -2,7 +2,9 @@
   "files": [
     "file-scraper/d4df5045-85ab-4476-810d-71e883cc2673"
   ],
-  "analyses": [],
+  "analyses": [
+    "3b30c68e-2992-4ff8-a913-09a50672cb0a"
+  ],
   "validator": "lxml",
   "validatorVersion": [
     "4.6.5.0"
