@@ -1,5 +1,7 @@
 #!/bin/bash
 
+cd "$(dirname "${0}")/.." || exit 1
+
 thishelp () {
 	echo " usage: $ ${0} [ --files | --errors ] <PATTERN>" >&2
 	exit 1
