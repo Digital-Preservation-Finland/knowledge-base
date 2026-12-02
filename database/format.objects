@@ -83,7 +83,11 @@
   "fileFormat": "image/tiff",
   "version": "6.0",
   "@id": "source/98ade9ea-d847-4ef5-aca7-cf4f8b4bef93",
-  "specification": [],
+  "specification": [
+    {
+      "LibTIFF": "https://libtiff.gitlab.io/libtiff/specification/coverage.html"
+    }
+  ],
   "description": ""
 }
 {

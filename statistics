@@ -1,4 +1,4 @@
-    166     237   28745 database/format.objects
+    166     237   28820 database/format.objects
      12     991   10072 database/repair.objects
       2       2    1255 database/files/application_epub+zip/2.0.1
       5       5    3115 database/files/application_epub+zip/3
@@ -253,11 +253,11 @@
       1      35     540 database/solutions/ImageMagick/Failed-to-allocate-memory-for-to-read-TIFF-directory-elements-of-bytes-each/error
       1      11     458 database/solutions/ImageMagick/IHDR-CRC-error/error
       1      11     468 database/solutions/ImageMagick/improper-image-header/error
-      1      14     555 database/solutions/ImageMagick/Incompatible-type-for-RichTIFFIPTC/error
+      1      14     539 database/solutions/ImageMagick/Incompatible-type-for-RichTIFFIPTC/error
       1       9     416 database/solutions/ImageMagick/Inputoutput-error/error
       1      15     544 database/solutions/ImageMagick/insufficient-image-data-in-file/error
       1      15     425 database/solutions/ImageMagick/negative-or-zero-image-size/error
-      1      45     519 database/solutions/ImageMagick/Not-enough-data-for-scanline-expected-a-request-for-at-most-bytes-got-a-request-for-bytes/error
+      1      80     978 database/solutions/ImageMagick/Not-enough-data-for-scanline-expected-a-request-for-at-most-bytes-got-a-request-for-bytes/error
       1      11     347 database/solutions/ImageMagick/Read-error-on-strip/error
       1       9     404 database/solutions/ImageMagick/Read-Exception/error
       1      27     454 database/solutions/ImageMagick/Stream-error-while-reading-JP2-Header-box-box-length-is-inconsistent/error
@@ -422,6 +422,7 @@
       1       1     333 database/solutions/Ghostscript/The-file-was-produced-by-macOS-Versio-Build-G-Quartz-PDFContext/analysis
       1      32     388 database/solutions/Ghostscript/The-file-was-produced-by-n-Adobe-PSL-e-for-Canonu/analysis
       1       1     192 database/solutions/ImageMagick/Incompatible-type-for-RichTIFFIPTC/analysis
+      1      68     639 database/solutions/ImageMagick/Not-enough-data-for-scanline-expected-a-request-for-at-most-bytes-got-a-request-for-bytes/analysis
       1       1     177 database/solutions/ImageMagick/Read-error-on-strip/analysis
       1      18     302 database/solutions/JHOVE/Chunk-ID-character-outside-printable-ASCII-range/analysis
       1      18     309 database/solutions/JHOVE/Chunk-ID-contains-space-before-printable-characters-BKj/analysis

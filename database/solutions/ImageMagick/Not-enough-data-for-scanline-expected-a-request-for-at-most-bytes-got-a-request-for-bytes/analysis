@@ -1,0 +1,13 @@
+{
+  "@id": "50548b7c-e978-4585-9fd0-31594407d6c8",
+  "repairs": [],
+  "heading": "Strip 'n row confusion",
+  "analysis": [
+    "Scan line is a row in image; a row of pixels, for example. Scan line is in strip, and strip is in tile.",
+    "Read function gets a multiple of the amount of data it expects even though the message states that there is not enough data available. Maybe two rows of image data instead one, for example.",
+    "ImageMagick tries to decode the image data with LibTIFF: https://gitlab.com/libtiff/libtiff/-/blob/f895b1d90963f81a28fe70e9fda7f5aa4a8b74d4/libtiff/tif_dumpmode.c#L81"
+  ],
+  "significantProperties": [],
+  "softwareProblem": "yes",
+  "fixable": ""
+}

@@ -2,7 +2,9 @@
   "files": [
     "corpus/file/47e3c01c-0c09-414f-96de-f7ef63ee2677"
   ],
-  "analyses": [],
+  "analyses": [
+    "50548b7c-e978-4585-9fd0-31594407d6c8"
+  ],
   "validator": "ImageMagick",
   "validatorVersion": [
     "6.9.13-25"
@@ -13,6 +15,11 @@
     "Error in analyzing file",
     "Not enough data for scanline 0, expected a request for at most 6850 bytes, got a request for 13700 bytes. `DumpModeDecode' @ error/tiff.c/TIFFErrors/528"
   ],
-  "notes": [],
+  "notes": [
+    "$ tiffcp /format-corpus/tiff-examples/NANETH_8bpp_grayscale/grayscale_8bpp_wrong_bpptag.tif test.tif",
+    "TIFFFetchNormalTag: Warning, Incorrect value for \"RichTIFFIPTC\"; tag ignored.",
+    "DumpModeDecode: Not enough data for scanline 0, expected a request for at most 6850 bytes, got a request for 13700 bytes.",
+    "/format-corpus/tiff-examples/NANETH_8bpp_grayscale/grayscale_8bpp_wrong_bpptag.tif: Error, can't read strip 0."
+  ],
   "@id": "fe5f7d20-57f3-43e2-8a4d-f2447058f286"
 }
