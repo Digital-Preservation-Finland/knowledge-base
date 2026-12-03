@@ -343,15 +343,17 @@
       1      36     742 database/solutions/libreoffice/E-ltstringvalue-assertion-string-void-failed/error
       1       5     478 database/solutions/lxml/Corrupted-ZIP-archive/error
       1      28     583 database/solutions/lxml/Element-Missing-child-elements-Expected-is/error
-      1      27     550 database/solutions/lxml/Failed-document-is-not-well-formed/error
+      1      27     601 database/solutions/lxml/Failed-document-is-not-well-formed/error
       1      58    1549 database/solutions/lxml/failed-to-load-external-entity/error
       1      60    1556 database/solutions/lxml/Failed-to-locate-a-schema-at-location/error
       1      23    1054 database/solutions/lxml/Found-encoding-declaration-ASCII-from-the-file-but-UTF-8-was-expected/error
+      1      26    1072 database/solutions/lxml/Found-encoding-declaration-from-the-file-which-is-not-compatible-with/error
       1      30     456 database/solutions/lxml/Input-is-not-proper-UTF-8-indicate-encoding/error
       1     146    2642 database/solutions/lxml/Namespace-prefix-xsd-on-is-not-defined/error
       1      62    1635 database/solutions/lxml/No-matching-global-declaration-available-for-the-validation-root/error
       1      50     595 database/solutions/lxml/Opening-and-ending-tag-mismatch/error
       1      60    1466 database/solutions/lxml/Schema-definition-probably-missing-from-XML-catalog/error
+      1      26     403 database/solutions/lxml/Start-tag-expected-not-found-line-column/error
       1      13     303 database/solutions/lxml/The-metaxml-of-ODF-file-is-invalid/error
       1     147    2646 database/solutions/lxml/The-XML-document-is-not-a-schema-document/error
       1      36     866 database/solutions/lxml/This-element-is-not-expected-Expected-is-one-of/error

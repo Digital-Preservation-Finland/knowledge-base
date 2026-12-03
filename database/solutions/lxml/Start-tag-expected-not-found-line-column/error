@@ -1,0 +1,18 @@
+{
+  "files": [
+    "corpus/file/2ea62156-521d-4467-85ce-48410ae77320"
+  ],
+  "analyses": [],
+  "validator": "lxml",
+  "validatorVersion": [
+    "4.6.5.0"
+  ],
+  "errorMessage": "Start tag expected, '<' not found, line .*, column",
+  "type": "",
+  "outputExample": [
+    "Start tag expected, '<' not found, line 2, column 1 (monitors.xml, line 2)",
+    "Extractor didn't produce any output streams."
+  ],
+  "notes": [],
+  "@id": "0b4bf829-547f-4a5f-908d-9411f8498505"
+}
