@@ -1,0 +1,36 @@
+{
+  "files": [
+    "corpus/file/93569ade-83e0-4027-a8c5-d5ad013c4875"
+  ],
+  "analyses": [],
+  "validator": "Ghostscript",
+  "validatorVersion": [
+    "10.06.0"
+  ],
+  "errorMessage": "A Form XObject had a BBox with a width or height of",
+  "type": "",
+  "outputExample": [
+    "missing white space after number",
+    "malformed number",
+    "integer overflowed",
+    "unbalanced or unescaped character '(' in string",
+    "error executing PDF token",
+    "xref table was repaired",
+    "error reading a stream",
+    "A closing mark (] or >>) had no matching mark, ignoring the closing mark",
+    "Incorrect /Length for stream object",
+    "garbage left on stack",
+    "invalid operator used in text block",
+    "BT found inside a text block",
+    "text operator outside text block",
+    "degenerate text matrix",
+    "non standard operator found - ignoring",
+    "number uses illegal exponent form",
+    "Couldn't find a named resource",
+    "Possible missing white space between operators",
+    "A Form XObject had a BBox with a width or height of 0",
+    "A page ended after a BT had been executed and without a mtching ET"
+  ],
+  "notes": [],
+  "@id": "aa97370c-62cb-42be-8be6-46cd13925c4c"
+}

@@ -1,8 +1,10 @@
 {
   "files": [
+    "corpus/file/1a262fed-0eb8-413a-a859-0ce685dd0c5f",
     "corpus/file/4f7acffe-390c-466e-8d2e-deed659c144f",
-    "corpus/file/cfa660aa-c79d-4d29-b9c7-57345116b58a",
-    "corpus/file/8195ab78-dbd6-4be2-8705-5b7e982632fe"
+    "corpus/file/8195ab78-dbd6-4be2-8705-5b7e982632fe",
+    "corpus/file/977de50c-d2cd-477d-a1d7-5b4e9e8abecc",
+    "corpus/file/cfa660aa-c79d-4d29-b9c7-57345116b58a"
   ],
   "analyses": [],
   "validator": "Ghostscript",

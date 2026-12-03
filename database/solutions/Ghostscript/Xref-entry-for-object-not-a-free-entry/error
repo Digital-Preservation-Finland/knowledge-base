@@ -1,0 +1,18 @@
+{
+  "files": [
+    "corpus/file/453f06e7-3c78-4b58-bcf5-1c9365f8d766"
+  ],
+  "analyses": [],
+  "validator": "Ghostscript",
+  "validatorVersion": [
+    "10.06.0"
+  ],
+  "errorMessage": "Xref entry for object .* not a free entry.",
+  "type": "",
+  "outputExample": [
+    "integer overflowed",
+    "Xref entry for object 0 not a free entry."
+  ],
+  "notes": [],
+  "@id": "66e411e4-8ee4-4ceb-86f8-78c65b3fa536"
+}

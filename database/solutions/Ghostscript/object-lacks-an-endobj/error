@@ -1,7 +1,9 @@
 {
   "files": [
-    "corpus/file/ef134c1c-4f67-4f51-89b6-0bcc945d698b",
-    "corpus/file/8195ab78-dbd6-4be2-8705-5b7e982632fe"
+    "corpus/file/01e542ac-ad52-4cc4-9633-9f774e5691c7",
+    "corpus/file/8195ab78-dbd6-4be2-8705-5b7e982632fe",
+    "corpus/file/9d913b6b-12a5-4bd2-bfff-71ed7218f22b",
+    "corpus/file/ef134c1c-4f67-4f51-89b6-0bcc945d698b"
   ],
   "analyses": [],
   "validator": "Ghostscript",

@@ -10,9 +10,11 @@
   "validatorVersion": [
     "10.06.0"
   ],
-  "errorMessage": "**** The file was produced by: \\\\n   **** >>>> Adobe PSL 1.2e for Canon\\\\u0000 <<<<",
+  "errorMessage": "Adobe PSL 1.2e for Canon",
   "type": "",
   "outputExample": [],
-  "notes": [],
+  "notes": [
+    "This is not really an error message but an informational message about the creator software."
+  ],
   "@id": "c9627521-708c-4779-8d6b-82b8b1a70eee"
 }

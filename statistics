@@ -176,52 +176,53 @@
       1      16     373 database/solutions/file-scraper/The-Extractors-produced-conflicting-values-for/error
       1      19     360 database/solutions/file-scraper/The-stream-has-conflicting-version-so-it-is/error
       1     206    2497 database/solutions/Ghostscript/A-closing-mark-or-had-no-matching-mark-ignoring-the-closing-mark/error
-      1     106    1184 database/solutions/Ghostscript/A-dictionary-is-missing-a-required-Type-key/error
+      1     106    1286 database/solutions/Ghostscript/A-dictionary-is-missing-a-required-Type-key/error
       1     246    3171 database/solutions/Ghostscript/A-Font-key-in-a-Resources-dictionary-has-a-value-of-the-wrong-type/error
       1     723    6766 database/solutions/Ghostscript/A-Form-XObject-had-a-BBox-with-a-width-or-height-of-0/error
+      1     112    1041 database/solutions/Ghostscript/A-Form-XObject-had-a-BBox-with-a-width-or-height-of/error
       1     895   10112 database/solutions/Ghostscript/An-embedded-font-is-invalid/error
       1      10     431 database/solutions/Ghostscript/Annotation-has-scale-factor-of-zero-and-was-ignored/error
       1     288    2682 database/solutions/Ghostscript/Annotation-is-not-a-ignoring/error
       1     129    2433 database/solutions/Ghostscript/A-page-ended-after-a-BT-had-been-executed-and-without-a-mtching-ET/error
-      1     124    1119 database/solutions/Ghostscript/A-stream-keyword-was-not-terminated-with-a-linefeed/error
-      1     238    3141 database/solutions/Ghostscript/Attempt-to-dereference-a-free-object/error
+      1     124    1170 database/solutions/Ghostscript/A-stream-keyword-was-not-terminated-with-a-linefeed/error
+      1     238    3192 database/solutions/Ghostscript/Attempt-to-dereference-a-free-object/error
       1     256    2610 database/solutions/Ghostscript/badly-escaped-name/error
       1     110    1455 database/solutions/Ghostscript/bad-trailer-dictionary/error
       1     744   10455 database/solutions/Ghostscript/BT-found-inside-a-text-block/error
       1     878   10215 database/solutions/Ghostscript/cannot-process-embedded-stream-for-font-object/error
-      1     108    1405 database/solutions/Ghostscript/Cant-repair-xref-repair-already-performed/error
+      1     108    1609 database/solutions/Ghostscript/Cant-repair-xref-repair-already-performed/error
       1      62     761 database/solutions/Ghostscript/Catalog-dictionary-not-located-in-file-unable-to-proceed/error
-      1     291    3375 database/solutions/Ghostscript/circular-reference-to-indirect-object/error
-      1     111    1845 database/solutions/Ghostscript/Couldnt-find-a-named-resource/error
+      1     291    3477 database/solutions/Ghostscript/circular-reference-to-indirect-object/error
+      1     111    1896 database/solutions/Ghostscript/Couldnt-find-a-named-resource/error
       1     135    1369 database/solutions/Ghostscript/Couldnt-retrieve-MediaBox-for-page-using-current-media-size/error
       1     741   10245 database/solutions/Ghostscript/degenerate-text-matrix/error
       1     100    1115 database/solutions/Ghostscript/Document-Catalog-has-incorrect-Type/error
-      1     743   10607 database/solutions/Ghostscript/encountered-more-q-than-Q/error
+      1     743   10658 database/solutions/Ghostscript/encountered-more-q-than-Q/error
       1     743   10350 database/solutions/Ghostscript/encountered-more-Q-than-q/error
-      1     172    3878 database/solutions/Ghostscript/error-executing-PDF-token/error
+      1     172    3980 database/solutions/Ghostscript/error-executing-PDF-token/error
       1     286    2671 database/solutions/Ghostscript/error-in-transparency-XObject/error
       1     172    2955 database/solutions/Ghostscript/error-reading-a-stream/error
       1     743   10556 database/solutions/Ghostscript/ET-found-outside-text-block/error
-      1     162    1636 database/solutions/Ghostscript/File-has-some-garbage-before/error
+      1     162    1687 database/solutions/Ghostscript/File-has-some-garbage-before/error
       1     744   10157 database/solutions/Ghostscript/found-real-number-when-expecting-int/error
       1     172    3105 database/solutions/Ghostscript/garbage-left-on-stack/error
       1     174    3330 database/solutions/Ghostscript/ignoring-zlib-error-incorrect-data-check/error
-      1      96    5108 database/solutions/Ghostscript/Incorrect-Length-for-stream-object/error
-      1     336    3606 database/solutions/Ghostscript/incorrect-xref-size/error
-      1     170    2335 database/solutions/Ghostscript/integer-overflowed/error
+      1      96    5363 database/solutions/Ghostscript/Incorrect-Length-for-stream-object/error
+      1     336    3708 database/solutions/Ghostscript/incorrect-xref-size/error
+      1     170    2386 database/solutions/Ghostscript/integer-overflowed/error
       1     877   10212 database/solutions/Ghostscript/Invalid-ICC-colour-profile-using-alternate/error
       1     173    2104 database/solutions/Ghostscript/Invalid-number-format-scientific-notation/error
-      1     105    1229 database/solutions/Ghostscript/invalid-object-number/error
-      1     744   11125 database/solutions/Ghostscript/invalid-operator-used-in-text-block/error
+      1     105    1433 database/solutions/Ghostscript/invalid-object-number/error
+      1     744   11176 database/solutions/Ghostscript/invalid-operator-used-in-text-block/error
       1     123    1598 database/solutions/Ghostscript/Invalid-xref-entry-incorrect-format/error
       1     540    6813 database/solutions/Ghostscript/loca-length-is-greater-than-numGlyphs-in-the-font/error
-      1     170    3049 database/solutions/Ghostscript/malformed-number/error
+      1     170    3100 database/solutions/Ghostscript/malformed-number/error
       1     173    3269 database/solutions/Ghostscript/missing-white-space-after-number/error
       1     744   10465 database/solutions/Ghostscript/non-standard-operator-found---ignoring/error
       1     111    1202 database/solutions/Ghostscript/no-startxref-token-found/error
       1     197    2506 database/solutions/Ghostscript/number-uses-illegal-exponent-form/error
       1     100    1111 database/solutions/Ghostscript/Object-has-an-unrecognised-Subtype/error
-      1      93     973 database/solutions/Ghostscript/object-lacks-an-endobj/error
+      1      93    1075 database/solutions/Ghostscript/object-lacks-an-endobj/error
       1     100    1156 database/solutions/Ghostscript/object-lacks-a-required-Subtype/error
       1     257    3184 database/solutions/Ghostscript/Page-drawing-error-occurred/error
       1     147    1611 database/solutions/Ghostscript/Page-has-an-invalid-MediaBox-attribute-Using-the-current-page-size/error
@@ -233,19 +234,20 @@
       1       2     356 database/solutions/Ghostscript/Quartz-PDFContext/error
       1     893   10057 database/solutions/Ghostscript/recoverable-image-error/error
       1     194    1927 database/solutions/Ghostscript/stack-underflow/error
-      1     171    3214 database/solutions/Ghostscript/startxref-offset-invalid/error
+      1     171    3265 database/solutions/Ghostscript/startxref-offset-invalid/error
       1     197    2505 database/solutions/Ghostscript/text-operator-outside-text-block/error
       1     111    1166 database/solutions/Ghostscript/The-file-was-produced-by-macOS-Versio-Build-G-Quartz-PDFContext/error
-      1      15     458 database/solutions/Ghostscript/The-file-was-produced-by-n-Adobe-PSL-e-for-Canonu/error
+      1      19     489 database/solutions/Ghostscript/The-file-was-produced-by-n-Adobe-PSL-e-for-Canonu/error
       1     208    2453 database/solutions/Ghostscript/There-was-an-error-in-an-annotation/error
       1     884   10241 database/solutions/Ghostscript/The-string-data-prameter-for-a-Indexed-colour-space-lookup-is-too-short/error
       1     199    2571 database/solutions/Ghostscript/unbalanced-or-unescaped-character-in-string/error
       1     139    1566 database/solutions/Ghostscript/undefined-in---runpdf--/error
       1     253    2230 database/solutions/Ghostscript/used-invalid-operator-in-CharProc/error
       1     123    1083 database/solutions/Ghostscript/Xref-entry-for-object-0-not-a-free/error
+      1      18     343 database/solutions/Ghostscript/Xref-entry-for-object-not-a-free-entry/error
       1     124    1592 database/solutions/Ghostscript/xref-entry-not-exactly-bytes/error
       1     123    1588 database/solutions/Ghostscript/xref-entry-not-valid-format/error
-      1      95    6690 database/solutions/Ghostscript/xref-table-was-repaired/error
+      1      95    7455 database/solutions/Ghostscript/xref-table-was-repaired/error
       1      11     417 database/solutions/ImageMagick/Bogus-marker-length/error
       1       9     447 database/solutions/ImageMagick/corrupt-image/error
       1      34     489 database/solutions/ImageMagick/Error-in-analyzing-file/error
