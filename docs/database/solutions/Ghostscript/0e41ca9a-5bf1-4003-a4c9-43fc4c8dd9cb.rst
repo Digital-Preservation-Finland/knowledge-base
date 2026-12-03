@@ -34,6 +34,26 @@ Classification
      - 1.4
      - 
      - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-28/585_1.pdf>`__
+   * - application/pdf
+     - 1.2
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-157/JA1-1996-PDF.pdf>`__
+   * - application/pdf
+     - 1.7
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-2/sakula.pdf>`__
+   * - application/pdf
+     - 1.2
+     - 
+     - Govdocs1 set
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/020747.pdf>`__
+   * - application/pdf
+     - 1.4
+     - 
+     - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T02-02_004_page-tree-non-existing-object-as-kid.pdf>`__
    * - application/pdf
      - A-1b
@@ -46,15 +66,15 @@ Classification
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T02-03_011_page-object-wrong-contents-reference.pdf>`__
    * - application/pdf
+     - 1.2
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-157/JA3-1998-PDF.pdf>`__
+   * - application/pdf
      - 1.4
      - 
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T02-03_006_page-object-missing.pdf>`__
-   * - application/pdf
-     - 1.2
-     - 
-     - Govdocs1 set
-     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/020747.pdf>`__
 
 --------
 Analyses
@@ -122,6 +142,7 @@ Related errors by source files
 
 	Ghostscript:	A closing mark (] or >>) had no matching mark, ignoring the closing mark
 	Ghostscript:	A dictionary is missing a required /Type key.
+	ghostscript:	Adobe PSL 1.2e for Canon
 	Ghostscript:	A Form XObject had a BBox with a width or height of 0
 	Ghostscript:	An embedded font is invalid
 	ghostscript:	Annotation has a scale factor of zero and was ignored
@@ -174,7 +195,7 @@ Related errors by source files
 	Ghostscript:	startxref offset invalid
 	Ghostscript:	text operator outside text block
 	ghostscript:	The file was produced by: macOS Versio 10.14.6 (Build 18G1012) Quartz PDFContext <<<<
-	ghostscript:	**** The file was produced by: \\n   **** >>>> Adobe PSL 1.2e for Canon\\u0000 <<<<
+	Ghostscript:	There was an error in an annotation
 	Ghostscript:	The string data prameter for a /Indexed colour space lookup is too short
 	Ghostscript:	unbalanced or unescaped character '(' in string
 	Ghostscript:	/undefined in --runpdf--
@@ -183,7 +204,9 @@ Related errors by source files
 	Ghostscript:	xref entry not valid format
 	Ghostscript:	xref table was repaired
 	JHOVE:	Improperly nested dictionary delimiters
+	JHOVE:	Invalid dictionary data for page
 	JHOVE:	Invalid object definition
+	JHOVE:	Invalid Prev offset in trailer dictionary
 	JHOVE:	No document catalog dictionary
 	JHOVE:	Unexpected exception java.*
 

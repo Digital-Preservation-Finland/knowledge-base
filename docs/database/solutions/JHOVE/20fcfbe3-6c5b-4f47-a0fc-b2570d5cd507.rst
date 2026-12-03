@@ -35,6 +35,11 @@ Classification
      - 
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-81/Gasp_and_Wheeze_Puppetry.pdf>`__
+   * - application/pdf
+     - 1.7
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-81/facct2025-final168.pdf>`__
 
 --------
 Analyses

@@ -31,6 +31,11 @@ Classification
      - **Description**
      - **Source**
    * - application/pdf
+     - 1.4
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-122/dweigel_1.pdf>`__
+   * - application/pdf
      - 1.3
      - 
      - 

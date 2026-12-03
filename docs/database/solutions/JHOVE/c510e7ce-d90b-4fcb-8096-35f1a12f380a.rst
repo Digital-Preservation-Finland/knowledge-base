@@ -99,6 +99,9 @@ Related errors by source files
 
 ::
 
+	Ghostscript:	Can't repair xref, repair already performed
+	Ghostscript:	object lacks an endobj
+	Ghostscript:	xref table was repaired
 	JHOVE:	Malformed dictionary
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

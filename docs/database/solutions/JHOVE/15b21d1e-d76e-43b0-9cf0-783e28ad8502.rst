@@ -32,12 +32,12 @@ Classification
      - **Source**
    * - image/tiff
      - 6.0
-     - 
+     - `LibTIFF <https://libtiff.gitlab.io/libtiff/specification/coverage.html>`__
      - 
      - :ref:`corpus <corpus/file/95040a99-efbf-4e85-989e-e54f46e304f8>`
    * - image/tiff
      - 6.0
-     - 
+     - `LibTIFF <https://libtiff.gitlab.io/libtiff/specification/coverage.html>`__
      - 
      - :ref:`corpus <corpus/file/a86e7a9e-e099-489a-b399-3eb1a500d7c9>`
 

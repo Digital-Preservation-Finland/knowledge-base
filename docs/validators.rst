@@ -113,6 +113,7 @@ Ghostscript
  - :ref:`5f0e1ecc-9ebb-4058-b3aa-c7444772e3ea`
  - :ref:`6071a06e-cc5c-4852-9c89-21f3e58bdbb0`
  - :ref:`636a9406-28f6-44f9-8a32-0e857a223ca3`
+ - :ref:`66e411e4-8ee4-4ceb-86f8-78c65b3fa536`
  - :ref:`69d591d1-2ae0-40ad-81d4-4027068edd52`
  - :ref:`71763aec-1c94-4a5c-b199-bd1e78673bed`
  - :ref:`74f9fa35-df0e-4691-af12-f40aed3b2501`
@@ -129,6 +130,7 @@ Ghostscript
  - :ref:`a3e8615c-fa12-4e0b-8794-47cf985928e1`
  - :ref:`a53f4830-7fbd-4a1b-b531-dac79bada70c`
  - :ref:`a82a2f58-b525-479b-a88c-548e3aed808c`
+ - :ref:`aa97370c-62cb-42be-8be6-46cd13925c4c`
  - :ref:`ac78e737-4019-4afc-ab09-56907ffd5cd7`
  - :ref:`b08302b9-3d3e-43ed-b8f1-77ba16dc78a7`
  - :ref:`b17be000-9ca3-4b13-8605-fdd58399fa18`
@@ -269,6 +271,7 @@ lxml
 ----
 
  - :ref:`0670ed3e-1bfd-45be-914d-3b0fd0a20223`
+ - :ref:`0b4bf829-547f-4a5f-908d-9411f8498505`
  - :ref:`1c4f590c-fa7d-4997-ad85-7c401ec6ae25`
  - :ref:`2736a735-d5f7-4af5-afe2-a14cc3e1b477`
  - :ref:`2f8cadd4-e3fd-448d-8405-d56baf59d34d`
@@ -279,6 +282,7 @@ lxml
  - :ref:`9c0f3184-51cf-45bf-bd48-c888935de55b`
  - :ref:`a116a641-427a-456e-82dc-8cf33b9c49a0`
  - :ref:`a67f8233-4053-45f9-aad1-2da15f13d659`
+ - :ref:`ad119685-28b8-4658-9693-e2644ece3f6e`
  - :ref:`b14d8c5e-e419-4991-9969-6e12cbe06225`
  - :ref:`c3a9e53c-bbd4-423e-b8dc-d1e9c47235d2`
  - :ref:`d81508d7-8c47-49ba-a518-51d5932a34ae`
@@ -340,13 +344,16 @@ Validator.nu
 veraPDF
 -------
 
+ - :ref:`02d4299d-d05f-4cde-8703-095e2bed2d0a`
  - :ref:`0bad1765-c955-47e1-8da6-bb2ce8812273`
  - :ref:`1689b3ab-f2a4-47c1-b793-c0a4e2b333dc`
  - :ref:`2158e2ae-2c89-443c-add0-1636dadb73b1`
  - :ref:`32a4d316-8bc0-4932-a7dc-3cd1d9cef2f8`
+ - :ref:`416284ce-3f90-4a2b-86f1-45e2ac5395a8`
  - :ref:`42d916ac-2fed-43e8-8b63-56461f0ba823`
  - :ref:`4556f533-0df1-44c4-aa64-5506a21ae331`
  - :ref:`474a92f9-7ed9-4b9b-960a-cf4a15b73f8e`
+ - :ref:`4a5cfa0c-61b7-4410-962d-d6907d474001`
  - :ref:`51379415-da8a-4c7b-bae9-36c123d2b267`
  - :ref:`526a6fa7-4d8e-4874-ab85-20fe4f47a7d5`
  - :ref:`627f4b96-bc49-4df0-a198-f93b7bcf36f2`
@@ -356,12 +363,14 @@ veraPDF
  - :ref:`98bd1920-5679-47be-9212-14c1bf53727d`
  - :ref:`9e3dab5a-4c44-49ec-8cc2-4524074b98b8`
  - :ref:`a1afac84-97c4-4965-84f8-e4d2868896cb`
+ - :ref:`a5011199-112d-4745-a411-b8a8bc2ac52e`
  - :ref:`ba395ef9-3bb0-4ea6-b24d-26cedc9173f6`
  - :ref:`d42f948f-9201-46aa-9656-98affe62ecd5`
  - :ref:`d99864cd-f5e3-4905-9eda-291c21f7ec4f`
  - :ref:`ded075fd-28d4-4427-8db7-19ac1fe3e6c5`
  - :ref:`e19a3737-f27f-4046-9f43-4bae5ed2f265`
  - :ref:`f0ca0195-c499-4b09-b9e7-f13ceccfd8b9`
+ - :ref:`f90af6db-0c3f-4a1c-af7c-755b2e4e8dbd`
 
 Warchaeology
 ------------

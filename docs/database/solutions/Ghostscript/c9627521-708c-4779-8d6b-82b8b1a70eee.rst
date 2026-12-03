@@ -1,8 +1,8 @@
 .. _c9627521-708c-4779-8d6b-82b8b1a70eee:
 
-===================================================================================
-**** The file was produced by: \\n   **** >>>> Adobe PSL 1.2e for Canon\\u0000 <<<<
-===================================================================================
+========================
+Adobe PSL 1.2e for Canon
+========================
 
 .. contents::
    :depth: 2
@@ -67,7 +67,7 @@ Output example
 Notes on the error
 ------------------
 
-
+This is not really an error message but an informational message about the creator software.
 
 
 ------------------------------
@@ -78,6 +78,7 @@ Related errors by source files
 
 	Ghostscript:	A closing mark (] or >>) had no matching mark, ignoring the closing mark
 	Ghostscript:	A dictionary is missing a required /Type key.
+	ghostscript:	Adobe PSL 1.2e for Canon
 	Ghostscript:	A Form XObject had a BBox with a width or height of 0
 	Ghostscript:	An embedded font is invalid
 	ghostscript:	Annotation has a scale factor of zero and was ignored
@@ -130,7 +131,6 @@ Related errors by source files
 	Ghostscript:	startxref offset invalid
 	Ghostscript:	text operator outside text block
 	ghostscript:	The file was produced by: macOS Versio 10.14.6 (Build 18G1012) Quartz PDFContext <<<<
-	ghostscript:	**** The file was produced by: \\n   **** >>>> Adobe PSL 1.2e for Canon\\u0000 <<<<
 	Ghostscript:	The string data prameter for a /Indexed colour space lookup is too short
 	Ghostscript:	unbalanced or unescaped character '(' in string
 	Ghostscript:	/undefined in --runpdf--

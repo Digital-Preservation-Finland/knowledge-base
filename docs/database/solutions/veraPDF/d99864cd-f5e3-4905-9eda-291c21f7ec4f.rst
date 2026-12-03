@@ -127,6 +127,7 @@ Related errors by source files
 ::
 
 	Ghostscript:	File has some garbage before %PDF-
+	Ghostscript:	xref table was repaired
 	JHOVE:	No PDF header
 	JHOVE:	PDF minor version number is greater than .*
 	veraPDF:	A CIDSet entry in the Font descriptor is missing or does not correctly identify all glyphs present in the embedded font subset and used for rendering
@@ -148,6 +149,7 @@ Related errors by source files
 	veraPDF:	The document catalog dictionary doesn't contain metadata key or metadata stream dictionary does not contain either entry Type with value /Metadata or entry Subtype with value /XML
 	veraPDF:	The font program is not embedded
 	veraPDF:	The value of CreationDate entry from the document Info dictionary and its matching XMP property .*xmp:CreateDate.* are not equivalent (Info /CreationDate = D:.*, XMP xmp:CreateDate = .*)
+	veraPDF:	The value of .* entry from the document Info dictionary and its matching XMP property .* are not equivalent
 	veraPDF:	The value of ModDate entry from the document Info dictionary and its matching XMP property .*xmp:ModifyDate.* are not equivalent (Info /ModDate = D:.*, XMP xmp:ModifyDate = .*)
 	veraPDF:	XMP property does not correspond to type null
 

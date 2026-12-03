@@ -32,7 +32,7 @@ Classification
      - **Source**
    * - image/tiff
      - 6.0
-     - 
+     - `LibTIFF <https://libtiff.gitlab.io/libtiff/specification/coverage.html>`__
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/tiff-examples/old-style-jpeg-compression/old-style-jpeg-compression.tif>`__
 

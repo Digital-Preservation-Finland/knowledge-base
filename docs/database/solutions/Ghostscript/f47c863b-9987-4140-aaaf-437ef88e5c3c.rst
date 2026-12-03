@@ -31,6 +31,11 @@ Classification
      - **Description**
      - **Source**
    * - application/pdf
+     - 1.5
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-42/3253-Article%20Text-6302-1-10-20190531.pdf>`__
+   * - application/pdf
      - 1.4
      - 
      - 
@@ -208,6 +213,11 @@ Classification
    * - application/pdf
      - 1.2
      - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-157/JA1-1996-PDF.pdf>`__
+   * - application/pdf
+     - 1.2
+     - 
      - Govdocs1 set
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/040669.pdf>`__
    * - application/pdf
@@ -215,6 +225,21 @@ Classification
      - 
      - Govdocs1 set
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/150277.pdf>`__
+   * - application/pdf
+     - 1.7
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-140/67282617093022525134485263930000992465.pdf>`__
+   * - application/pdf
+     - 
+     - 
+     - The file starts with invalid '%PDF14' header.
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T01_003_header-no-minor-version.pdf>`__
+   * - application/pdf
+     - 1.2
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-137/reserve3.pdf>`__
    * - application/pdf
      - 1.4
      - 
@@ -296,6 +321,11 @@ Classification
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T02-05-01_015_invalid-stream-length-in-dictionary.pdf>`__
    * - application/pdf
+     - 1.3
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-94/241573_ftp.pdf>`__
+   * - application/pdf
      - 1.4
      - 
      - 
@@ -305,6 +335,11 @@ Classification
      - 
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdfCabinetOfHorrors/veraPDFHiResWrongObjectID.pdf>`__
+   * - application/pdf
+     - 1.9
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T01_002_header-invalid-minor-version.pdf>`__
    * - application/pdf
      - 1.4
      - 
@@ -346,6 +381,11 @@ Classification
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T04_007_premature-EOF-only.pdf>`__
    * - application/pdf
+     - 1.1
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-85/ESUjulyaugust2002.pdf>`__
+   * - application/pdf
      - 1.4
      - 
      - 
@@ -355,6 +395,11 @@ Classification
      - 
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T02-03_002_page-object-wrong-type.pdf>`__
+   * - application/pdf
+     - 1.7
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-86/117202521857413588359819480739728143692.pdf>`__
    * - application/pdf
      - 1.4
      - 
@@ -381,6 +426,11 @@ Classification
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T04_002_EOF-missing.pdf>`__
    * - application/pdf
+     - 1.7
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-122/selederm.pdf>`__
+   * - application/pdf
      - 1.4
      - 
      - 
@@ -396,6 +446,11 @@ Classification
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T02-01_007_document-catalog-type-key-value-pair-missing.pdf>`__
    * - application/pdf
+     - 1.2
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-85/All%20Quiet%20on%20the%20Third%20Coast.pdf>`__
+   * - application/pdf
      - 1.4
      - 
      - 
@@ -410,6 +465,11 @@ Classification
      - 
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T03_009_invalid-keyword-entry.pdf>`__
+   * - application/pdf
+     - A-1b
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-35/A%20Defence%20of%20the%20New%20Tenseless%20Theory%20of%20Time.pdf>`__
    * - application/pdf
      - 1.2
      - 
@@ -440,6 +500,11 @@ Classification
      - 
      - Govdocs1 set
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/492484.pdf>`__
+   * - application/pdf
+     - 2.4
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T01_001_header-invalid-major-version.pdf>`__
    * - application/pdf
      - 1.4
      - 
@@ -480,6 +545,16 @@ Classification
      - 
      - Govdocs1 set
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/189478.pdf>`__
+   * - application/pdf
+     - 1.7
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-35/143424271191706722106594310729442158189.pdf>`__
+   * - application/pdf
+     - 1.2
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-157/JA3-1998-PDF.pdf>`__
    * - application/pdf
      - 1.4
      - 
@@ -655,10 +730,13 @@ Related errors by source files
 
 	Ghostscript:	A closing mark (] or >>) had no matching mark, ignoring the closing mark
 	Ghostscript:	A dictionary is missing a required /Type key.
+	ghostscript:	Adobe PSL 1.2e for Canon
+	Ghostscript:	A Form XObject had a BBox with a width or height of
 	Ghostscript:	A Form XObject had a BBox with a width or height of 0
 	Ghostscript:	An embedded font is invalid
 	ghostscript:	Annotation has a scale factor of zero and was ignored
 	Ghostscript:	A page ended after a BT had been executed and without a mtching ET
+	Ghostscript:	A stream keyword was not terminated with a linefeed (0x0A)
 	Ghostscript:	badly escaped name
 	Ghostscript:	bad trailer dictionary
 	Ghostscript:	BT found inside a text block
@@ -675,10 +753,12 @@ Related errors by source files
 	Ghostscript:	error executing PDF token
 	Ghostscript:	error reading a stream
 	Ghostscript:	ET found outside text block
+	Ghostscript:	File has some garbage before %PDF-
 	Ghostscript:	found real number when expecting int
 	Ghostscript:	garbage left on stack
 	Ghostscript:	ignoring zlib error: incorrect data check
 	Ghostscript:	Incorrect /Length for stream object
+	Ghostscript:	incorrect xref size
 	Ghostscript:	integer overflowed
 	Ghostscript:	Invalid ICC colour profile, using alternate
 	Ghostscript:	Invalid number format: scientific notation
@@ -707,7 +787,6 @@ Related errors by source files
 	Ghostscript:	startxref offset invalid
 	Ghostscript:	text operator outside text block
 	ghostscript:	The file was produced by: macOS Versio 10.14.6 (Build 18G1012) Quartz PDFContext <<<<
-	ghostscript:	**** The file was produced by: \\n   **** >>>> Adobe PSL 1.2e for Canon\\u0000 <<<<
 	Ghostscript:	The string data prameter for a /Indexed colour space lookup is too short
 	Ghostscript:	unbalanced or unescaped character '(' in string
 	Ghostscript:	/undefined in --runpdf--
@@ -717,23 +796,39 @@ Related errors by source files
 	Ghostscript:	xref table was repaired
 	JHOVE:	Document catalog dictionary object number and trailer root ref number are inconsistent
 	JHOVE:	Improperly nested dictionary delimiters
+	jhove:	Invalid character in hex string
 	JHOVE:	Invalid cross-reference table
 	JHOVE:	Invalid object definition
+	JHOVE:	Invalid Prev offset in trailer dictionary
+	JHOVE:	Malformed dictionary
 	JHOVE:	Missing startxref keyword or value
 	JHOVE:	No document catalog dictionary
 	JHOVE:	No file trailer
+	JHOVE:	No PDF header
 	JHOVE:	No PDF trailer
+	JHOVE:	PDF minor version number is greater than .*
 	JHOVE:	Unexpected exception java.*
+	veraPDF:	A CIDSet entry in the Font descriptor is missing or does not correctly identify all glyphs present in the embedded font subset and used for rendering
 	veraPDF:	Actual length of the stream (.* byte(s)) does not match the value of the Length key in the Stream dictionary (.* byte(s))
+	veraPDF:	Annotation flags are either missing or set the annotation to be hidden/invisible or non-printable (F = null, Print = null, Hidden = null, Invisible = null, NoView = null)
+	veraPDF:	Annotation.s color (C present = true) or interior color (IC present = false) is used without specifying RGB-based destination output profile
+	veraPDF:	A property is either not defined in XMP Specification, or is not defined in any of the extension schemas
 	veraPDF:	can not locate xref table
 	veraPDF:	DeviceGray colour space is used without output intent profile
+	veraPDF:	DeviceRGB colour space is used without RGB output intent profile
 	veraPDF:	End of file is reached
 	veraPDF:	Extra spacings or missing EOL characters around indirect object/generation number or keywords 'obj' and 'endobj'
+	veraPDF:	File header .*%PDF-1..* (offset = .*) starts at non-zero offset or does not match the pattern %PDF-1.n, where 'n' is a single digit number between 0 and 7
 	veraPDF:	File header .*%PDF-*.* (offset = .*) starts at non-zero offset or does not match the pattern %PDF-n.m
 	veraPDF:	Missing ID in the document trailer
+	verapdf:	org.verapdf.pd.font.cmap.CMapParser getBfrangeEndFromBytes WARNING: Incorrect bfrange in toUnicode CMap: bfrange contains more than 256 code.
 	veraPDF:	Pages not found
 	veraPDF:	Real value .* out of range
 	veraPDF:	The document catalog dictionary doesn't contain metadata key or metadata stream dictionary does not contain either entry Type with value /Metadata or entry Subtype with value /XML
 	veraPDF:	The font program is not embedded
+	veraPDF:	The value of CreationDate entry from the document Info dictionary and its matching XMP property .*xmp:CreateDate.* are not equivalent (Info /CreationDate = D:.*, XMP xmp:CreateDate = .*)
+	veraPDF:	The value of .* entry from the document Info dictionary and its matching XMP property .* are not equivalent
+	veraPDF:	The value of ModDate entry from the document Info dictionary and its matching XMP property .*xmp:ModifyDate.* are not equivalent (Info /ModDate = D:.*, XMP xmp:ModifyDate = .*)
+	veraPDF:	XMP property does not correspond to type null
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

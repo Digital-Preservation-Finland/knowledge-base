@@ -18,7 +18,7 @@ Classification
      - **Validator version**
      - **Error message type**
    * - jhove
-     - 
+     - 1.32.1
      - 
 
 
@@ -30,6 +30,16 @@ Classification
      - **Documentation**
      - **Description**
      - **Source**
+   * - application/pdf
+     - A-2b
+     - `ISO 19005-2:2011 <https://pdfa.org/resource/iso-19005-2-pdf-a-2>`__
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-66/s41589-021-00892-6.pdf>`__
+   * - application/pdf
+     - 1.4
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-66/Wiki%20SI%20563%202021.pdf>`__
 
 --------
 Analyses
@@ -100,9 +110,14 @@ Related errors by source files
 
 ::
 
-	ghostscript:	**** The file was produced by: \\n   **** >>>> Adobe PSL 1.2e for Canon\\u0000 <<<<
+	ghostscript:	Adobe PSL 1.2e for Canon
+	Ghostscript:	malformed number
 	jhove:	Improperly nested array delimiters
 	jhove:	Invalid character in hex string
+	JHOVE:	Invalid name tree
 	jhove:	Lexical error
+	veraPDF:	XMP property does not correspond to type
+	veraPDF:	XMP property does not correspond to type null
+	veraPDF:	XMP property is either not predefined, or is not defined in any XMP extension schema
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

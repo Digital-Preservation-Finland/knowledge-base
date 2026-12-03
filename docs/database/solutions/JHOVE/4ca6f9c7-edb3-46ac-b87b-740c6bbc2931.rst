@@ -35,6 +35,11 @@ Classification
      - 
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-45/10531_2004_Article_5096977.pdf>`__
+   * - application/pdf
+     - 1.4
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-45/It's%20all%20about%20connecting%20Reasons%20for%20drug%20use%20among%20Latino%20gay%20men%20living%20in%20the%20San%20Francisco%20Bay%20Area.pdf>`__
 
 --------
 Analyses

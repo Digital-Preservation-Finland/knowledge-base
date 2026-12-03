@@ -31,6 +31,11 @@ Classification
      - **Description**
      - **Source**
    * - application/pdf
+     - 1.5
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-80/bessar.pdf>`__
+   * - application/pdf
      - 1.7
      - 
      - 
@@ -99,6 +104,8 @@ Related errors by source files
 
 ::
 
+	Ghostscript:	Annotation is not a dictionary, ignoring
+	Ghostscript:	error in transparency XObject
 	JHOVE:	Invalid object number in cross-reference stream
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

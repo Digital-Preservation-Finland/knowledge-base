@@ -36,6 +36,11 @@ Classification
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T02-03_007_page-object-resources-wrong-object.pdf>`__
    * - application/pdf
+     - 1.5
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-15/meeram_1.pdf>`__
+   * - application/pdf
      - 1.4
      - 
      - Govdocs1 set
@@ -50,6 +55,11 @@ Classification
      - 
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T02-03_012_page-object-resources-missing.pdf>`__
+   * - application/pdf
+     - 1.2
+     - 
+     - Govdocs1 set
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/020747.pdf>`__
    * - application/pdf
      - 1.2
      - 
@@ -100,11 +110,6 @@ Classification
      - 
      - 
      - :ref:`corpus <file-scraper/fd536f85-6f7d-4cbb-aa65-a7d251d77cb2>`
-   * - application/pdf
-     - 1.2
-     - 
-     - Govdocs1 set
-     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/020747.pdf>`__
 
 --------
 Analyses
@@ -173,6 +178,8 @@ Related errors by source files
 
 	Ghostscript:	A closing mark (] or >>) had no matching mark, ignoring the closing mark
 	Ghostscript:	A dictionary is missing a required /Type key.
+	ghostscript:	Adobe PSL 1.2e for Canon
+	Ghostscript:	A Form XObject had a BBox with a width or height of
 	Ghostscript:	A Form XObject had a BBox with a width or height of 0
 	Ghostscript:	An embedded font is invalid
 	ghostscript:	Annotation has a scale factor of zero and was ignored
@@ -225,7 +232,6 @@ Related errors by source files
 	Ghostscript:	startxref offset invalid
 	Ghostscript:	text operator outside text block
 	ghostscript:	The file was produced by: macOS Versio 10.14.6 (Build 18G1012) Quartz PDFContext <<<<
-	ghostscript:	**** The file was produced by: \\n   **** >>>> Adobe PSL 1.2e for Canon\\u0000 <<<<
 	Ghostscript:	The string data prameter for a /Indexed colour space lookup is too short
 	Ghostscript:	unbalanced or unescaped character '(' in string
 	Ghostscript:	/undefined in --runpdf--
@@ -234,6 +240,7 @@ Related errors by source files
 	Ghostscript:	xref entry not valid format
 	Ghostscript:	xref table was repaired
 	JHOVE:	Improperly nested dictionary delimiters
+	JHOVE:	Invalid name tree
 	JHOVE:	Invalid object definition
 	JHOVE:	No document catalog dictionary
 	JHOVE:	Unexpected exception java.*

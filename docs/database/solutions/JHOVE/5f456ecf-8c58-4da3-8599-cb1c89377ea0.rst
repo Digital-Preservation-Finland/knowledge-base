@@ -18,7 +18,7 @@ Classification
      - **Validator version**
      - **Error message type**
    * - jhove
-     - 
+     - 1.32.1
      - 
 
 
@@ -30,6 +30,11 @@ Classification
      - **Documentation**
      - **Description**
      - **Source**
+   * - application/pdf
+     - 1.6
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-34/jcpe13896_am.pdf>`__
 
 --------
 Analyses
@@ -100,7 +105,7 @@ Related errors by source files
 
 ::
 
-	ghostscript:	**** The file was produced by: \\n   **** >>>> Adobe PSL 1.2e for Canon\\u0000 <<<<
+	ghostscript:	Adobe PSL 1.2e for Canon
 	jhove:	Improperly nested array delimiters
 	jhove:	Invalid character in hex string
 	jhove:	Lexical error

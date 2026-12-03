@@ -31,15 +31,30 @@ Classification
      - **Description**
      - **Source**
    * - application/pdf
-     - 1.6
+     - A-2b
+     - `ISO 19005-2:2011 <https://pdfa.org/resource/iso-19005-2-pdf-a-2>`__
      - 
-     - Govdocs1 set
-     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_1/499039.pdf>`__
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-11/Hawes%20et%20al_2024_Comparing%20the%20Carbon%20Footprints%20of%20Urban%20and%20Conventional%20Agriculture.pdf>`__
    * - application/pdf
      - 1.2
      - 
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-137/reserve3.pdf>`__
+   * - application/pdf
+     - A-2b
+     - `ISO 19005-2:2011 <https://pdfa.org/resource/iso-19005-2-pdf-a-2>`__
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-66/s41589-021-00892-6.pdf>`__
+   * - application/pdf
+     - 1.8
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdfCabinetOfHorrors/pdf-17-header18.pdf>`__
+   * - application/pdf
+     - 1.6
+     - 
+     - Govdocs1 set
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_1/499039.pdf>`__
 
 --------
 Analyses
@@ -1420,7 +1435,13 @@ Related errors by source files
 ::
 
 	Ghostscript:	File has some garbage before %PDF-
+	Ghostscript:	xref table was repaired
+	jhove:	Invalid character in hex string
+	JHOVE:	Invalid indirect destination - referenced object '
+	JHOVE:	Invalid name tree
+	jhove:	Lexical error
 	JHOVE:	No PDF header
+	JHOVE:	PDF minor version number is greater than .*
 	veraPDF:	A CIDSet entry in the Font descriptor is missing or does not correctly identify all glyphs present in the embedded font subset and used for rendering
 	veraPDF:	Actual length of the stream (.* byte(s)) does not match the value of the Length key in the Stream dictionary (.* byte(s))
 	veraPDF:	Annotation flags are either missing or set the annotation to be hidden/invisible or non-printable (F = null, Print = null, Hidden = null, Invisible = null, NoView = null)
@@ -1438,9 +1459,14 @@ Related errors by source files
 	veraPDF:	Pages not found
 	veraPDF:	Real value .* out of range
 	veraPDF:	The document catalog dictionary doesn't contain metadata key or metadata stream dictionary does not contain either entry Type with value /Metadata or entry Subtype with value /XML
+	veraPDF:	The document metadata stream doesn't contain PDF/A Identification Schema
+	veraPDF:	The document uses xref streams
 	veraPDF:	The font program is not embedded
 	veraPDF:	The value of CreationDate entry from the document Info dictionary and its matching XMP property .*xmp:CreateDate.* are not equivalent (Info /CreationDate = D:.*, XMP xmp:CreateDate = .*)
+	veraPDF:	The value of .* entry from the document Info dictionary and its matching XMP property .* are not equivalent
 	veraPDF:	The value of ModDate entry from the document Info dictionary and its matching XMP property .*xmp:ModifyDate.* are not equivalent (Info /ModDate = D:.*, XMP xmp:ModifyDate = .*)
+	veraPDF:	XMP property does not correspond to type
 	veraPDF:	XMP property does not correspond to type null
+	veraPDF:	XMP property is either not predefined, or is not defined in any XMP extension schema
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

@@ -31,6 +31,16 @@ Classification
      - **Description**
      - **Source**
    * - application/pdf
+     - 1.7
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-71/MICOM%20MI%20Lighthouse%20Poster.pdf>`__
+   * - application/pdf
+     - 1.7
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-71/mipeng_poster_w24.pdf>`__
+   * - application/pdf
      - 1.4
      - 
      - Govdocs1 set

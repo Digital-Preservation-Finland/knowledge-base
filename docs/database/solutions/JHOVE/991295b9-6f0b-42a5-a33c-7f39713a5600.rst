@@ -31,6 +31,11 @@ Classification
      - **Description**
      - **Source**
    * - application/pdf
+     - 1.3
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-121/1742-6596_375_00_001001.pdf>`__
+   * - application/pdf
      - 1.6
      - 
      - 

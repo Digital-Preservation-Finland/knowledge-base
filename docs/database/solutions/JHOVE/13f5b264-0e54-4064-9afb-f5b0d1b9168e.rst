@@ -34,6 +34,16 @@ Classification
      - 1.4
      - 
      - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-126/wp592.pdf>`__
+   * - application/pdf
+     - 1.4
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-131/20789_ftp.pdf>`__
+   * - application/pdf
+     - 1.4
+     - 
+     - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-126/drafts_David-Cyberstructure_Washington(Brussels-5)+2figs.pdf>`__
 
 --------

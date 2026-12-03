@@ -36,6 +36,21 @@ Classification
      - Govdocs1 set
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/392154.pdf>`__
    * - application/pdf
+     - 1.2
+     - 
+     - Govdocs1 set
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/020747.pdf>`__
+   * - application/pdf
+     - 1.7
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-86/117202521857413588359819480739728143692.pdf>`__
+   * - application/pdf
+     - 1.7
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-122/selederm.pdf>`__
+   * - application/pdf
      - 1.4
      - 
      - Govdocs1 set
@@ -55,11 +70,6 @@ Classification
      - 
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdfCabinetOfHorrors/digitally_signed_3D_Portfolio.pdf>`__
-   * - application/pdf
-     - 1.2
-     - 
-     - Govdocs1 set
-     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/020747.pdf>`__
 
 --------
 Analyses
@@ -232,10 +242,12 @@ Related errors by source files
 
 	Ghostscript:	A closing mark (] or >>) had no matching mark, ignoring the closing mark
 	Ghostscript:	A dictionary is missing a required /Type key.
+	ghostscript:	Adobe PSL 1.2e for Canon
 	Ghostscript:	A Form XObject had a BBox with a width or height of 0
 	Ghostscript:	An embedded font is invalid
 	ghostscript:	Annotation has a scale factor of zero and was ignored
 	Ghostscript:	A page ended after a BT had been executed and without a mtching ET
+	Ghostscript:	A stream keyword was not terminated with a linefeed (0x0A)
 	Ghostscript:	badly escaped name
 	Ghostscript:	bad trailer dictionary
 	Ghostscript:	BT found inside a text block
@@ -256,6 +268,7 @@ Related errors by source files
 	Ghostscript:	garbage left on stack
 	Ghostscript:	ignoring zlib error: incorrect data check
 	Ghostscript:	Incorrect /Length for stream object
+	Ghostscript:	incorrect xref size
 	Ghostscript:	integer overflowed
 	Ghostscript:	Invalid ICC colour profile, using alternate
 	Ghostscript:	Invalid number format: scientific notation
@@ -284,7 +297,6 @@ Related errors by source files
 	Ghostscript:	startxref offset invalid
 	Ghostscript:	text operator outside text block
 	ghostscript:	The file was produced by: macOS Versio 10.14.6 (Build 18G1012) Quartz PDFContext <<<<
-	ghostscript:	**** The file was produced by: \\n   **** >>>> Adobe PSL 1.2e for Canon\\u0000 <<<<
 	Ghostscript:	The string data prameter for a /Indexed colour space lookup is too short
 	Ghostscript:	unbalanced or unescaped character '(' in string
 	Ghostscript:	/undefined in --runpdf--
@@ -295,5 +307,6 @@ Related errors by source files
 	JHOVE:	Improperly nested dictionary delimiters
 	JHOVE:	Invalid object definition
 	JHOVE:	No document catalog dictionary
+	JHOVE:	Unexpected exception java.*
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

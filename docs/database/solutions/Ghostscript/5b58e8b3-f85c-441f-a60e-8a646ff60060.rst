@@ -31,20 +31,30 @@ Classification
      - **Description**
      - **Source**
    * - application/pdf
+     - 1.5
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-142/140611493383864950079938377607360675655.pdf>`__
+   * - application/pdf
      - 1.4
      - 
      - 
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T02-04-01_003_resources-type-missing.pdf>`__
    * - application/pdf
-     - 1.4
-     - 
-     - 
-     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T02-01_007_document-catalog-type-key-value-pair-missing.pdf>`__
-   * - application/pdf
      - 1.2
      - 
      - Govdocs1 set
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/020747.pdf>`__
+   * - application/pdf
+     - 1.5
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-142/joie12092-sup-0001-si.pdf>`__
+   * - application/pdf
+     - 1.4
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/pdf-handbuilt-test-corpus/T02-01_007_document-catalog-type-key-value-pair-missing.pdf>`__
 
 --------
 Analyses
@@ -111,6 +121,7 @@ Related errors by source files
 
 	Ghostscript:	A closing mark (] or >>) had no matching mark, ignoring the closing mark
 	Ghostscript:	A dictionary is missing a required /Type key.
+	ghostscript:	Adobe PSL 1.2e for Canon
 	Ghostscript:	A Form XObject had a BBox with a width or height of 0
 	Ghostscript:	An embedded font is invalid
 	ghostscript:	Annotation has a scale factor of zero and was ignored
@@ -163,7 +174,6 @@ Related errors by source files
 	Ghostscript:	startxref offset invalid
 	Ghostscript:	text operator outside text block
 	ghostscript:	The file was produced by: macOS Versio 10.14.6 (Build 18G1012) Quartz PDFContext <<<<
-	ghostscript:	**** The file was produced by: \\n   **** >>>> Adobe PSL 1.2e for Canon\\u0000 <<<<
 	Ghostscript:	The string data prameter for a /Indexed colour space lookup is too short
 	Ghostscript:	unbalanced or unescaped character '(' in string
 	Ghostscript:	/undefined in --runpdf--
@@ -171,6 +181,7 @@ Related errors by source files
 	Ghostscript:	xref entry not exactly .* bytes
 	Ghostscript:	xref entry not valid format
 	Ghostscript:	xref table was repaired
+	JHOVE:	Document catalog has no Type key or it has a null value.
 	JHOVE:	Improperly nested dictionary delimiters
 	JHOVE:	Invalid object definition
 	JHOVE:	No document catalog dictionary

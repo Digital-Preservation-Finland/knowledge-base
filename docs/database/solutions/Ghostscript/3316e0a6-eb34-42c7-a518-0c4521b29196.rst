@@ -96,6 +96,11 @@ Classification
      - Govdocs1 set
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/504076.pdf>`__
    * - application/pdf
+     - 1.4
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-66/Wiki%20SI%20563%202021.pdf>`__
+   * - application/pdf
      - 1.2
      - 
      - Govdocs1 set
@@ -234,6 +239,8 @@ Related errors by source files
 
 	Ghostscript:	A closing mark (] or >>) had no matching mark, ignoring the closing mark
 	Ghostscript:	A dictionary is missing a required /Type key.
+	ghostscript:	Adobe PSL 1.2e for Canon
+	Ghostscript:	A Form XObject had a BBox with a width or height of
 	Ghostscript:	A Form XObject had a BBox with a width or height of 0
 	Ghostscript:	An embedded font is invalid
 	ghostscript:	Annotation has a scale factor of zero and was ignored
@@ -286,7 +293,6 @@ Related errors by source files
 	Ghostscript:	startxref offset invalid
 	Ghostscript:	text operator outside text block
 	ghostscript:	The file was produced by: macOS Versio 10.14.6 (Build 18G1012) Quartz PDFContext <<<<
-	ghostscript:	**** The file was produced by: \\n   **** >>>> Adobe PSL 1.2e for Canon\\u0000 <<<<
 	Ghostscript:	The string data prameter for a /Indexed colour space lookup is too short
 	Ghostscript:	unbalanced or unescaped character '(' in string
 	Ghostscript:	/undefined in --runpdf--
@@ -295,7 +301,9 @@ Related errors by source files
 	Ghostscript:	xref entry not valid format
 	Ghostscript:	xref table was repaired
 	JHOVE:	Improperly nested dictionary delimiters
+	jhove:	Invalid character in hex string
 	JHOVE:	Invalid object definition
+	jhove:	Lexical error
 	JHOVE:	No document catalog dictionary
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

@@ -33,6 +33,11 @@ Classification
    * - application/pdf
      - 1.4
      - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-28/585_1.pdf>`__
+   * - application/pdf
+     - 1.4
+     - 
      - Govdocs1 set
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/219789.pdf>`__
    * - application/pdf
@@ -45,6 +50,11 @@ Classification
      - 
      - Govdocs1 set
      - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/367594.pdf>`__
+   * - application/pdf
+     - 1.2
+     - 
+     - Govdocs1 set
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/020747.pdf>`__
    * - application/pdf
      - 1.5
      - 
@@ -80,11 +90,6 @@ Classification
      - 
      - 
      - :ref:`corpus <file-scraper/c4399821-916e-4db9-a036-07f9b1c9d98e>`
-   * - application/pdf
-     - 1.2
-     - 
-     - Govdocs1 set
-     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/govdocs1-error-pdfs/error_set_2/020747.pdf>`__
 
 --------
 Analyses
@@ -307,6 +312,7 @@ Related errors by source files
 
 	Ghostscript:	A closing mark (] or >>) had no matching mark, ignoring the closing mark
 	Ghostscript:	A dictionary is missing a required /Type key.
+	ghostscript:	Adobe PSL 1.2e for Canon
 	Ghostscript:	A Form XObject had a BBox with a width or height of 0
 	Ghostscript:	An embedded font is invalid
 	ghostscript:	Annotation has a scale factor of zero and was ignored
@@ -359,7 +365,6 @@ Related errors by source files
 	Ghostscript:	startxref offset invalid
 	Ghostscript:	text operator outside text block
 	ghostscript:	The file was produced by: macOS Versio 10.14.6 (Build 18G1012) Quartz PDFContext <<<<
-	ghostscript:	**** The file was produced by: \\n   **** >>>> Adobe PSL 1.2e for Canon\\u0000 <<<<
 	Ghostscript:	The string data prameter for a /Indexed colour space lookup is too short
 	Ghostscript:	unbalanced or unescaped character '(' in string
 	Ghostscript:	/undefined in --runpdf--
@@ -369,6 +374,8 @@ Related errors by source files
 	Ghostscript:	xref table was repaired
 	JHOVE:	Improperly formed date
 	JHOVE:	Improperly nested dictionary delimiters
+	jhove:	Invalid character in hex string
+	JHOVE:	Invalid dictionary data for page
 	JHOVE:	Invalid object definition
 	JHOVE:	No document catalog dictionary
 
