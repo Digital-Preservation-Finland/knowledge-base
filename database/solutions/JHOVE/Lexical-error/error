@@ -1,5 +1,7 @@
 {
   "files": [
+    "corpus/file/8da3902f-4e63-4034-ae85-26843e6107be",
+    "corpus/file/8fa25f09-6ff7-4958-89bc-7c2ece356d33",
     "database/sources/application_pdf/1.4"
   ],
   "analyses": [
@@ -7,7 +9,7 @@
   ],
   "validator": "jhove",
   "validatorVersion": [
-    ""
+    "1.32.1"
   ],
   "errorMessage": "Lexical error",
   "type": "",

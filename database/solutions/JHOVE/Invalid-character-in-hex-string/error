@@ -1,5 +1,11 @@
 {
   "files": [
+    "corpus/file/263574f9-c56c-4e9d-ad51-9c7b49c49f6c",
+    "corpus/file/5c272285-1c98-4630-b10c-e7a7a8c9b2f1",
+    "corpus/file/73e29617-c7ed-4e10-9465-4ba453c90fb7",
+    "corpus/file/bd2e3c60-46f0-40d3-a0a0-aa89c68f76e3",
+    "corpus/file/c718be81-ad96-4564-b890-ebcf1a79e1f8",
+    "corpus/file/fd5ae582-b299-4b92-8e61-e0b31db45dc1",
     "database/sources/application_pdf/1.4"
   ],
   "analyses": [
@@ -7,7 +13,7 @@
   ],
   "validator": "jhove",
   "validatorVersion": [
-    ""
+    "1.32.1"
   ],
   "errorMessage": "Invalid character in hex string",
   "type": "",

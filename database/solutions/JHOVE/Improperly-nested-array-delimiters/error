@@ -1,5 +1,6 @@
 {
   "files": [
+    "corpus/file/7e911296-aa9d-4339-8460-23a9fe381de2",
     "database/sources/application_pdf/1.4"
   ],
   "analyses": [
@@ -7,7 +8,8 @@
   ],
   "validator": "jhove",
   "validatorVersion": [
-    ""
+    "",
+    "1.32.1"
   ],
   "errorMessage": "Improperly nested array delimiters",
   "type": "",
