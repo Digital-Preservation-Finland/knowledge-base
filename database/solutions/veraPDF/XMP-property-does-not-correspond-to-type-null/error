@@ -1,7 +1,10 @@
 {
   "files": [
-    "corpus/file/b6ebdb73-1207-40c8-ade3-946cf2616cc7",
-    "corpus/file/7e14a514-2941-44d7-84de-9b0f73feb6ad"
+    "corpus/file/5c272285-1c98-4630-b10c-e7a7a8c9b2f1",
+    "corpus/file/7e14a514-2941-44d7-84de-9b0f73feb6ad",
+    "corpus/file/8da3902f-4e63-4034-ae85-26843e6107be",
+    "corpus/file/9851beaf-6fd1-46f3-b324-80fd1dff1517",
+    "corpus/file/b6ebdb73-1207-40c8-ade3-946cf2616cc7"
   ],
   "analyses": [],
   "validator": "veraPDF",
