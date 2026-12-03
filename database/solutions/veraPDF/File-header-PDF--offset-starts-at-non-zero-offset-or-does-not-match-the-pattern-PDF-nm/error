@@ -8,7 +8,8 @@
   "analyses": [],
   "validator": "veraPDF",
   "validatorVersion": [
-    "1.28.2"
+    "1.28.2",
+    "1.30.4"
   ],
   "errorMessage": "File header .*%PDF-*.* (offset = .*) starts at non-zero offset or does not match the pattern %PDF-n.m",
   "type": "",

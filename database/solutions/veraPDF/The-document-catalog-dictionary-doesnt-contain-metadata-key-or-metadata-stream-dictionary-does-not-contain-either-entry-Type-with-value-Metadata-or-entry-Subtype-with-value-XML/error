@@ -8,7 +8,8 @@
   "analyses": [],
   "validator": "veraPDF",
   "validatorVersion": [
-    "1.28.2"
+    "1.28.2",
+    "1.30.4"
   ],
   "errorMessage": "The document catalog dictionary doesn't contain metadata key or metadata stream dictionary does not contain either entry Type with value /Metadata or entry Subtype with value /XML",
   "type": "",

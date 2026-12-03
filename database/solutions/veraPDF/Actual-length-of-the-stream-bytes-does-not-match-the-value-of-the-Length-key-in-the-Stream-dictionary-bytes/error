@@ -8,7 +8,8 @@
   "analyses": [],
   "validator": "veraPDF",
   "validatorVersion": [
-    "1.28.2"
+    "1.28.2",
+    "1.30.4"
   ],
   "errorMessage": "Actual length of the stream (.* byte(s)) does not match the value of the Length key in the Stream dictionary (.* byte(s))",
   "type": "",

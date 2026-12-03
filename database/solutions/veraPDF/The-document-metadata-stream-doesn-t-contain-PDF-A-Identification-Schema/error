@@ -5,7 +5,8 @@
   "analyses": [],
   "validator": "veraPDF",
   "validatorVersion": [
-    "1.28.2"
+    "1.28.2",
+    "1.30.4"
   ],
   "errorMessage": "The document metadata stream doesn't contain PDF/A Identification Schema",
   "type": "",

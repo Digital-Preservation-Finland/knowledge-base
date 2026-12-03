@@ -9,7 +9,8 @@
   "analyses": [],
   "validator": "veraPDF",
   "validatorVersion": [
-    "1.28.2"
+    "1.28.2",
+    "1.30.4"
   ],
   "errorMessage": "DeviceGray colour space is used without output intent profile",
   "type": "",

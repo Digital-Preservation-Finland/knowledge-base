@@ -213,7 +213,7 @@
       1     877   10212 database/solutions/Ghostscript/Invalid-ICC-colour-profile-using-alternate/error
       1     173    2104 database/solutions/Ghostscript/Invalid-number-format-scientific-notation/error
       1     105    1433 database/solutions/Ghostscript/invalid-object-number/error
-      1     744   11176 database/solutions/Ghostscript/invalid-operator-used-in-text-block/error
+      1     744   11125 database/solutions/Ghostscript/invalid-operator-used-in-text-block/error
       1     123    1598 database/solutions/Ghostscript/Invalid-xref-entry-incorrect-format/error
       1     540    6813 database/solutions/Ghostscript/loca-length-is-greater-than-numGlyphs-in-the-font/error
       1     170    3100 database/solutions/Ghostscript/malformed-number/error
@@ -387,33 +387,33 @@
       1      16     419 database/solutions/Validator.nu/error-The-itemprop-attribute-was-specified-but-the-element-is-not-a-property-of-any-item/error
       1     171    3476 database/solutions/Validator.nu/error-Unclosed-element/error
       1      40     754 database/solutions/Validator.nu/Start-tag-seen-without-seeing-a-doctype-first-Expected-DOCTYPE-html/error
-      1    9729  118163 database/solutions/veraPDF/A-CIDSet-entry-in-the-Font-descriptor-is-missing-or-does-not-correctly-identify-all-glyphs-present-in-the-embedded-font-subset-and-used-for-rendering/error
-      1     685    8696 database/solutions/veraPDF/Actual-length-of-the-stream-bytes-does-not-match-the-value-of-the-Length-key-in-the-Stream-dictionary-bytes/error
-      1    9732  118184 database/solutions/veraPDF/Annotation-flags-are-either-missing-or-set-the-annotation-to-be-hiddeninvisible-or-non-printable-F-null-Print-null-Hidden-null-Invisible-null-NoView-null/error
-      1    9724  118154 database/solutions/veraPDF/Annotations-color-C-present-true-or-interior-color-IC-present-false-is-used-without-specifying-RGB-based-destination-output-profile/error
-      1    9722  118169 database/solutions/veraPDF/A-property-is-either-not-defined-in-XMP-Specification-or-is-not-defined-in-any-of-the-extension-schemas/error
-      1      78    2922 database/solutions/veraPDF/can-not-locate-xref-table/error
-      1     672    8687 database/solutions/veraPDF/DeviceGray-colour-space-is-used-without-output-intent-profile/error
-      1     536    7713 database/solutions/veraPDF/DeviceRGB-colour-space-is-used-without-RGB-output-intent-profile/error
+      1    9729  118172 database/solutions/veraPDF/A-CIDSet-entry-in-the-Font-descriptor-is-missing-or-does-not-correctly-identify-all-glyphs-present-in-the-embedded-font-subset-and-used-for-rendering/error
+      1     685    8705 database/solutions/veraPDF/Actual-length-of-the-stream-bytes-does-not-match-the-value-of-the-Length-key-in-the-Stream-dictionary-bytes/error
+      1    9732  118193 database/solutions/veraPDF/Annotation-flags-are-either-missing-or-set-the-annotation-to-be-hiddeninvisible-or-non-printable-F-null-Print-null-Hidden-null-Invisible-null-NoView-null/error
+      1    9724  118163 database/solutions/veraPDF/Annotations-color-C-present-true-or-interior-color-IC-present-false-is-used-without-specifying-RGB-based-destination-output-profile/error
+      1    9722  118178 database/solutions/veraPDF/A-property-is-either-not-defined-in-XMP-Specification-or-is-not-defined-in-any-of-the-extension-schemas/error
+      1      78    2931 database/solutions/veraPDF/can-not-locate-xref-table/error
+      1     672    8696 database/solutions/veraPDF/DeviceGray-colour-space-is-used-without-output-intent-profile/error
+      1     536    7722 database/solutions/veraPDF/DeviceRGB-colour-space-is-used-without-RGB-output-intent-profile/error
       1      78    1943 database/solutions/veraPDF/End-of-file-is-reached/error
-      1     541    7812 database/solutions/veraPDF/Extra-spacings-or-missing-EOL-characters-around-indirect-objectgeneration-number-or-keywords-obj-and-endobj/error
+      1     541    7821 database/solutions/veraPDF/Extra-spacings-or-missing-EOL-characters-around-indirect-objectgeneration-number-or-keywords-obj-and-endobj/error
       1     181    2823 database/solutions/veraPDF/File-header-PDF-1-offset-starts-at-non-zero-offset-or-does-not-match-the-pattern-PDF-1n-where-n-is-a-single-digit-number-between-0-and-7/error
-      1     680    8676 database/solutions/veraPDF/File-header-PDF--offset-starts-at-non-zero-offset-or-does-not-match-the-pattern-PDF-nm/error
-      1     669    8558 database/solutions/veraPDF/Missing-ID-in-the-document-trailer/error
+      1     680    8685 database/solutions/veraPDF/File-header-PDF--offset-starts-at-non-zero-offset-or-does-not-match-the-pattern-PDF-nm/error
+      1     669    8567 database/solutions/veraPDF/Missing-ID-in-the-document-trailer/error
       1      98    2204 database/solutions/veraPDF/orgverapdfpdfontcmapCMapParser-getBfrangeEndFromBytes-WARNING-Incorrect-bfrange-in-toUnicode-CMap-bfrange-contains-more-than-code/error
-      1      74    1868 database/solutions/veraPDF/Pages-not-found/error
-      1     709    9117 database/solutions/veraPDF/Real-value-out-of-range/error
+      1      74    1877 database/solutions/veraPDF/Pages-not-found/error
+      1     709    9126 database/solutions/veraPDF/Real-value-out-of-range/error
       1     113    2373 database/solutions/veraPDF/String-length-exceeded/error
-      1     690    8754 database/solutions/veraPDF/The-document-catalog-dictionary-doesnt-contain-metadata-key-or-metadata-stream-dictionary-does-not-contain-either-entry-Type-with-value-Metadata-or-entry-Subtype-with-value-XML/error
-      1     486    7503 database/solutions/veraPDF/The-document-metadata-stream-doesn-t-contain-PDF-A-Identification-Schema/error
-      1     482    7461 database/solutions/veraPDF/The-document-uses-xref-streams/error
-      1     669    8709 database/solutions/veraPDF/The-font-program-is-not-embedded/error
-      1     553    7784 database/solutions/veraPDF/The-value-of-CreationDate-entry-from-the-document-Info-dictionary-and-its-matching-XMP-property-xmpCreateDate-are-not-equivalent-Info-CreationDate-D-XMP-xmpCreateDate/error
-      1    5305   73221 database/solutions/veraPDF/The-value-of-entry-from-the-document-Info-dictionary-and-its-matching-XMP-property-are-not-equivalent/error
-      1     553    7774 database/solutions/veraPDF/The-value-of-ModDate-entry-from-the-document-Info-dictionary-and-its-matching-XMP-property-xmpModifyDate-are-not-equivalent-Info-ModDate-D-XMP-xmpModifyDate/error
-      1    9710  118156 database/solutions/veraPDF/XMP-property-does-not-correspond-to-type/error
-      1    9711  118212 database/solutions/veraPDF/XMP-property-does-not-correspond-to-type-null/error
-      1     493    8273 database/solutions/veraPDF/XMP-property-is-either-not-predefined-or-is-not-defined-in-any-XMP-extension-schema/error
+      1     690    8763 database/solutions/veraPDF/The-document-catalog-dictionary-doesnt-contain-metadata-key-or-metadata-stream-dictionary-does-not-contain-either-entry-Type-with-value-Metadata-or-entry-Subtype-with-value-XML/error
+      1     486    7512 database/solutions/veraPDF/The-document-metadata-stream-doesn-t-contain-PDF-A-Identification-Schema/error
+      1     482    7470 database/solutions/veraPDF/The-document-uses-xref-streams/error
+      1     669    8718 database/solutions/veraPDF/The-font-program-is-not-embedded/error
+      1     553    7844 database/solutions/veraPDF/The-value-of-CreationDate-entry-from-the-document-Info-dictionary-and-its-matching-XMP-property-xmpCreateDate-are-not-equivalent-Info-CreationDate-D-XMP-xmpCreateDate/error
+      1    5305   73230 database/solutions/veraPDF/The-value-of-entry-from-the-document-Info-dictionary-and-its-matching-XMP-property-are-not-equivalent/error
+      1     553    7783 database/solutions/veraPDF/The-value-of-ModDate-entry-from-the-document-Info-dictionary-and-its-matching-XMP-property-xmpModifyDate-are-not-equivalent-Info-ModDate-D-XMP-xmpModifyDate/error
+      1    9710  118165 database/solutions/veraPDF/XMP-property-does-not-correspond-to-type/error
+      1    9711  118221 database/solutions/veraPDF/XMP-property-does-not-correspond-to-type-null/error
+      1     493    8282 database/solutions/veraPDF/XMP-property-is-either-not-predefined-or-is-not-defined-in-any-XMP-extension-schema/error
       1      15     328 database/solutions/Warchaeology/missing-line-separator-at-end-of-http-headers/error
       1      12     415 database/solutions/Warchaeology/payload-wrong-digest-expected-computed/error
       1      32     506 database/solutions/warctools/Compressed-file-ended-before-the-end-of-stream-marker-was-reached/error

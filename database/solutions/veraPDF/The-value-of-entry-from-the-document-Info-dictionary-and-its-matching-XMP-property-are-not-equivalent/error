@@ -7,7 +7,8 @@
   "analyses": [],
   "validator": "veraPDF",
   "validatorVersion": [
-    "1.28.2"
+    "1.28.2",
+    "1.30.4"
   ],
   "errorMessage": "The value of .* entry from the document Info dictionary and its matching XMP property .* are not equivalent",
   "type": "",

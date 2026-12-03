@@ -7,7 +7,8 @@
   "analyses": [],
   "validator": "veraPDF",
   "validatorVersion": [
-    "1.28.2"
+    "1.28.2",
+    "1.30.4"
   ],
   "errorMessage": "A property is either not defined in XMP Specification, or is not defined in any of the extension schemas",
   "type": "",
