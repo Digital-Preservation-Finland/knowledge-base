@@ -3,3 +3,6 @@
 ^Error in analyzing file$
 Given version .* for the mimetype .* is not supported
 Proper extractor was not found. The file was not analyzed.
+Given mimetype .* is not supported
+The Extractors produced conflicting values for charset
+The stream has conflicting version .*, so it is omitted.
