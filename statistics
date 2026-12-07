@@ -1,5 +1,5 @@
     166     237   28820 database/format.objects
-     12     991   10072 database/repair.objects
+     11     857    9104 database/repair.objects
       2       2    1255 database/files/application_epub+zip/2.0.1
       5       5    3115 database/files/application_epub+zip/3
       9       9    5669 database/files/application_json/generic
@@ -463,7 +463,7 @@
       1       1     182 database/solutions/mediainfo/No-audio-or-video-tracks-found/analysis
       1       1     320 database/solutions/python-image-library/SyntaxError-not-a-TIFF-file-header-bExifxaII-not-valid/analysis
       1      28     454 database/solutions/unknown/Unknown-list-type-in-Associated-Data-List-chunk-Type-INFO/analysis
-      1      37     612 database/solutions/Validator.nu/error-A-document-must-not-include-both-a-meta-element-with-an-httpequiv-attribute-whose-value-is-contenttype-and-a-meta-element-with-a-charset-attribute/analysis
+      1      49     665 database/solutions/Validator.nu/error-A-document-must-not-include-both-a-meta-element-with-an-httpequiv-attribute-whose-value-is-contenttype-and-a-meta-element-with-a-charset-attribute/analysis
       1       1     302 database/solutions/Validator.nu/error-An-img-element-which-has-an-alt-attribute-whose-value-is-the-empty-string-must-not-have-a-role-attribute-with-any-value-other-than-none-or-presentation/analysis
       1       1     209 database/solutions/Validator.nu/error-Attribute-caption-not-allowed-on-element-img-at-this-point/analysis
       1       1     201 database/solutions/Validator.nu/error-Bad-value-for-attribute-novalidate-on-element-form/analysis

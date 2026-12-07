@@ -157,16 +157,3 @@
   "softwareTestVersion": "Python 3.9.25",
   "operation": "repair"
 }
-{
-  "@id": "20dce0af-ef72-4f23-95c5-f170d8696997",
-  "heading": "List characters used for visual review",
-  "repair": "This is solution can be used to check characters in a decoded text. Each character is listed once making the list length brief. The grep command treat the data as text, matches any character and prints each to a line. The sort command sorts the single character lines and with the -u switch removes duplicate lines. less is used to review the result. Standard output from grep is passed to sort as standard input. And standard output from sort is passed to less.",
-  "execution": "grep -ao . <input text file> | sort -u | less",
-  "effects": [
-    "The command does not alter input text file. The appropriate character set can possibly be determined by examining the characters in the output listing."
-  ],
-  "justification": "Decoded characters need to be verified visually.",
-  "files": [],
-  "softwareTestVersion": "grep (GNU grep) 3.6, sort (GNU coreutils) 8.32",
-  "operation": "repair"
-}
