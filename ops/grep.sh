@@ -22,6 +22,10 @@ for pattern in "${@}" ; do
 			jq -c . database/solutions/*/*/error | grep "${pattern}"
 			;;
 
+		"--analyses")
+			jq -c . database/solutions/*/*/analysis | grep "${pattern}"
+			;;
+
 		"*")
 			thishelp
 	esac
