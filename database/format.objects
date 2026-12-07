@@ -1138,7 +1138,12 @@
   "fileFormat": "image/jpeg",
   "version": "2.2",
   "description": "",
-  "specification": []
+  "specification": [
+    {
+      "exiftool.org": "https://exiftool.org/TagNames/EXIF.html",
+      "exiv2": "https://exiv2.org/tags.html"
+    }
+  ]
 }
 {
   "@id": "corpus/format/87a2bb1c-4b50-4938-b372-4567f5887b0b",

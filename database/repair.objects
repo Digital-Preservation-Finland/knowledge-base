@@ -157,3 +157,14 @@
   "softwareTestVersion": "Python 3.9.25",
   "operation": "repair"
 }
+{
+  "@id": "c46a7577-d546-4b02-b86e-1fdc73209f6c",
+  "heading": "Rewrite Exif headers",
+  "repair": "Header fields are called tags. They can be modified by selecting them and overwriting their values. A tag is selected by its short form, for example the short form of Exif version tag 'Exif Version' is 'ExifVersion'. Short forms of set tags can be revealed with ``-s`` switch.",
+  "execution": "exiftool -<shorttag>=<value> <input file>",
+  "effects": ["The input file is moved and replaced with the modified file.", "ExifTool manual: https://exiftool.org/exiftool_pod.html"],
+  "justification": "The correct header value is determined separately.",
+  "files": [],
+  "softwareTestVersion": "ExifTool 13.10",
+  "operation": "repair"
+}

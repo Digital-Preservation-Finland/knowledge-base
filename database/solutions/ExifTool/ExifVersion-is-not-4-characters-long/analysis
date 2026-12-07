@@ -1,0 +1,13 @@
+{
+  "@id": "f8a64364-c529-4a68-87cb-01b94ae7c762",
+  "repairs": [
+    "c46a7577-d546-4b02-b86e-1fdc73209f6c"
+  ],
+  "heading": "Invalid Exif version number",
+  "analysis": [
+    "Exif version consists from four characters in the header, like '0220' for version 2.2 or '0221' for version 2.2.1 as described in the specification for version 3.1. ExifVersion tag ID is 9000 in hexes."
+  ],
+  "significantProperties": [],
+  "softwareProblem": "no",
+  "fixable": "yes"
+}

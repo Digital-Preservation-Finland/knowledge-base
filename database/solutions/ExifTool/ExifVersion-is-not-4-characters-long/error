@@ -2,13 +2,15 @@
   "files": [
     "corpus/file/6dcab94d-3470-4337-8818-56141811a190"
   ],
-  "analyses": [],
+  "analyses": [
+    "f8a64364-c529-4a68-87cb-01b94ae7c762"
+  ],
   "validator": "ExifTool",
   "validatorVersion": [
     "13.10"
   ],
   "errorMessage": "ExifVersion '.*' is not 4 characters long",
-  "type": "",
+  "type": "exact",
   "outputExample": [
     "ExifVersion '022' is not 4 characters long"
   ],

@@ -19,7 +19,7 @@ Classification
      - **Error message type**
    * - ExifTool
      - 13.10
-     - 
+     - exact
 
 
 .. list-table::
@@ -32,7 +32,7 @@ Classification
      - **Source**
    * - image/jpeg
      - 2.2
-     - 
+     - `exiftool.org <https://exiftool.org/TagNames/EXIF.html>`__, `exiv2 <https://exiv2.org/tags.html>`__
      - 
      - :ref:`corpus <corpus/file/6dcab94d-3470-4337-8818-56141811a190>`
 
@@ -40,11 +40,15 @@ Classification
 Analyses
 --------
 
-No investigations yet.
+Invalid Exif version number
+===========================
 
-.. note::
 
-	To help, share and save knowledge about fixing validation errors, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+
+Exif version consists from four characters in the header, like '0220' for version 2.2 or '0221' for version 2.2.1 as described in the specification for version 3.1. ExifVersion tag ID is 9000 in hexes.
+
+Is it a bug in the validating software? - no
+
 
 ------------------
 Possible solutions
@@ -52,11 +56,37 @@ Possible solutions
 .. contents::
    :local:
 
-No remediation determined. All solutions are listed :ref:`here <solutions-list>`.
 
-.. note::
+Rewrite Exif headers
+====================
 
-	To update or provide a solution, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+The suggestion
+~~~~~~~~~~~~~~
+
+Header fields are called tags. They can be modified by selecting them and overwriting their values. A tag is selected by its short form, for example the short form of Exif version tag 'Exif Version' is 'ExifVersion'. Short forms of set tags can be revealed with ``-s`` switch.
+
+Execution
+~~~~~~~~~~~~~~~~~
+
+	``exiftool -<shorttag>=<value> <input file>``
+
+Tested with: ExifTool 13.10
+
+Effects
+~~~~~~~
+
+The input file is moved and replaced with the modified file.
+
+ExifTool manual: https://exiftool.org/exiftool_pod.html
+
+Justification
+~~~~~~~~~~~~~
+
+The correct header value is determined separately.
+
+Migrated files
+~~~~~~~~~~~~~~
+
 --------------
 Output example
 --------------
