@@ -1,4 +1,4 @@
-    166     237   28916 database/format.objects
+    167     238   29071 database/format.objects
      12     929    9801 database/repair.objects
       2       2    1255 database/files/application_epub+zip/2.0.1
       5       5    3115 database/files/application_epub+zip/3
@@ -104,7 +104,7 @@
      23      33   17011 database/files/image_png/1.2
       1       1     624 database/files/image_png/generic
       4      12    3218 database/files/image_tiff/1.1
-     13      47   10621 database/files/image_tiff/6.0
+     14      49   11395 database/files/image_tiff/6.0
       2       2    1266 database/files/image_tiff/generic
       1       1     641 database/files/image_vnd.microsoft.icon/generic
       6      12    3690 database/files/image_webp/generic
@@ -246,23 +246,26 @@
       1     123    1083 database/solutions/Ghostscript/Xref-entry-for-object-0-not-a-free/error
       1      18     343 database/solutions/Ghostscript/Xref-entry-for-object-not-a-free-entry/error
       1     124    1592 database/solutions/Ghostscript/xref-entry-not-exactly-bytes/error
-      1     123    1588 database/solutions/Ghostscript/xref-entry-not-valid-format/error
+      1     123    1639 database/solutions/Ghostscript/xref-entry-not-valid-format/error
       1      95    7455 database/solutions/Ghostscript/xref-table-was-repaired/error
-      1      11     417 database/solutions/ImageMagick/Bogus-marker-length/error
-      1       9     447 database/solutions/ImageMagick/corrupt-image/error
-      1      34     489 database/solutions/ImageMagick/Error-in-analyzing-file/error
-      1      36     510 database/solutions/ImageMagick/Extractor-produce-any-output/error
+      1      11     429 database/solutions/ImageMagick/Bogus-marker-length/error
+      1       9     459 database/solutions/ImageMagick/corrupt-image/error
+      1      34    1375 database/solutions/ImageMagick/Error-in-analyzing-file/error
+      1      36    1396 database/solutions/ImageMagick/Extractor-produce-any-output/error
       1      35     540 database/solutions/ImageMagick/Failed-to-allocate-memory-for-to-read-TIFF-directory-elements-of-bytes-each/error
-      1      11     458 database/solutions/ImageMagick/IHDR-CRC-error/error
-      1      11     468 database/solutions/ImageMagick/improper-image-header/error
+      1      11     470 database/solutions/ImageMagick/IHDR-CRC-error/error
+      1      11     480 database/solutions/ImageMagick/improper-image-header/error
       1      14     539 database/solutions/ImageMagick/Incompatible-type-for-RichTIFFIPTC/error
-      1       9     416 database/solutions/ImageMagick/Inputoutput-error/error
-      1      15     544 database/solutions/ImageMagick/insufficient-image-data-in-file/error
-      1      15     425 database/solutions/ImageMagick/negative-or-zero-image-size/error
+      1       9     428 database/solutions/ImageMagick/Inputoutput-error/error
+      1      15     556 database/solutions/ImageMagick/insufficient-image-data-in-file/error
+      1      32     478 database/solutions/ImageMagick/Malformed-JP2-file-format-second-box-must-be-file-type-box/error
+      1      15     437 database/solutions/ImageMagick/negative-or-zero-image-size/error
       1      80     978 database/solutions/ImageMagick/Not-enough-data-for-scanline-expected-a-request-for-at-most-bytes-got-a-request-for-bytes/error
       1      11     347 database/solutions/ImageMagick/Read-error-on-strip/error
-      1       9     404 database/solutions/ImageMagick/Read-Exception/error
-      1      27     454 database/solutions/ImageMagick/Stream-error-while-reading-JP2-Header-box-box-length-is-inconsistent/error
+      1       9     416 database/solutions/ImageMagick/Read-Exception/error
+      1      32     514 database/solutions/ImageMagick/Sanity-check-on-directory-count-failed-zero-tag-directories-not-supported/error
+      1      27     466 database/solutions/ImageMagick/Stream-error-while-reading-JP2-Header-box-box-length-is-inconsistent/error
+      1      31     478 database/solutions/ImageMagick/Too-large-strip-byte-count-strip-Limiting-to/error
       1    2108   50164 database/solutions/JHOVE/Annotation-object-is-not-a-dictionary/error
       1     230    5306 database/solutions/JHOVE/Chunk-ID-character-outside-printable-ASCII-range/error
       1      63    1746 database/solutions/JHOVE/Chunk-ID-contains-space-before-printable-characters-BKj/error
@@ -316,6 +319,7 @@
       1     156    3641 database/solutions/JHOVE/PKG-006-ERROR/error
       1      45    1561 database/solutions/JHOVE/Premature-EOF/error
       1    1817   41234 database/solutions/JHOVE/Problem-with-page-label-structure/error
+      1     944   26213 database/solutions/JHOVE/ProjectedCSType-value-out-of-range/error
       1     161    3369 database/solutions/JHOVE/RSC-005-ERROR/error
       1     165    3529 database/solutions/JHOVE/RSC-017-WARN/error
       1    5117   52620 database/solutions/JHOVE/SAXParseException-Element-type-must-be-declared/error
@@ -324,6 +328,7 @@
       1    3853   67996 database/solutions/JHOVE/Tag-out-of-sequence/error
       1    2938   70306 database/solutions/JHOVE/TileLength-not-a-multiple-of-16/error
       1    3858   67972 database/solutions/JHOVE/Type-mismatch-for-tag-expecting-or-saw/error
+      1      49    1433 database/solutions/JHOVE/Type-mismatch-for-tag-expecting-saw/error
       1      26     387 database/solutions/JHOVE/Undocumented-TIFF-tag/error
       1     210    5060 database/solutions/JHOVE/Unexpected-end-of-file/error
       1     385   12625 database/solutions/JHOVE/Unexpected-exception-java/error
@@ -335,23 +340,28 @@
       1     102    2271 database/solutions/JHOVE/Unrecognized-or-missing-DOCTYPE-declaration-validation-continuing-as-HTML-32/error
       1    3852   67953 database/solutions/JHOVE/Value-offset-not-word-aligned/error
       1      19    1595 database/solutions/jpylyzer/containsColourSpecificationBoxFalse/error
-      1      19    1596 database/solutions/jpylyzer/containsContiguousCodestreamBoxFalse/error
+      1      19    1647 database/solutions/jpylyzer/containsContiguousCodestreamBoxFalse/error
+      1      10    1139 database/solutions/jpylyzer/containsFileTypeBox-False/error
       1      19    1587 database/solutions/jpylyzer/containsImageHeaderBoxFalse/error
+      1      10    1140 database/solutions/jpylyzer/containsJP2HeaderBox-False/error
       1      19    1598 database/solutions/jpylyzer/firstJP2HeaderBoxIsImageHeaderBoxFalse/error
-      1      19    1592 database/solutions/jpylyzer/locationJP2HeaderBoxIsValidFalse/error
-      1      21    1587 database/solutions/jpylyzer/warningignoring-unknown-box/error
+      1      19    1643 database/solutions/jpylyzer/locationJP2HeaderBoxIsValidFalse/error
+      1      10    1142 database/solutions/jpylyzer/secondBoxIsFileTypeBox-False/error
+      1      21    1638 database/solutions/jpylyzer/warningignoring-unknown-box/error
       1      36     742 database/solutions/libreoffice/E-ltstringvalue-assertion-string-void-failed/error
-      1       5     478 database/solutions/lxml/Corrupted-ZIP-archive/error
+      1      29     464 database/solutions/lxml/Bytes/error
+      1       5     733 database/solutions/lxml/Corrupted-ZIP-archive/error
       1      28     583 database/solutions/lxml/Element-Missing-child-elements-Expected-is/error
-      1      27     601 database/solutions/lxml/Failed-document-is-not-well-formed/error
+      1      27     754 database/solutions/lxml/Failed-document-is-not-well-formed/error
       1      58    1549 database/solutions/lxml/failed-to-load-external-entity/error
       1      60    1556 database/solutions/lxml/Failed-to-locate-a-schema-at-location/error
       1      23    1054 database/solutions/lxml/Found-encoding-declaration-ASCII-from-the-file-but-UTF-8-was-expected/error
-      1      26    1072 database/solutions/lxml/Found-encoding-declaration-from-the-file-which-is-not-compatible-with/error
+      1      26    1123 database/solutions/lxml/Found-encoding-declaration-from-the-file-which-is-not-compatible-with/error
       1      30     456 database/solutions/lxml/Input-is-not-proper-UTF-8-indicate-encoding/error
-      1     146    2642 database/solutions/lxml/Namespace-prefix-xsd-on-is-not-defined/error
+      1     146    2693 database/solutions/lxml/Namespace-prefix-xsd-on-is-not-defined/error
       1      62    1635 database/solutions/lxml/No-matching-global-declaration-available-for-the-validation-root/error
       1      50     595 database/solutions/lxml/Opening-and-ending-tag-mismatch/error
+      1      32     457 database/solutions/lxml/Premature-end-of-data-in-tag-body-line/error
       1      60    1466 database/solutions/lxml/Schema-definition-probably-missing-from-XML-catalog/error
       1      26     403 database/solutions/lxml/Start-tag-expected-not-found-line-column/error
       1      13     303 database/solutions/lxml/The-metaxml-of-ODF-file-is-invalid/error
@@ -360,11 +370,12 @@
       1     144    2632 database/solutions/lxml/WXS-schema-failed-to-compile/error
       1      13     390 database/solutions/mediainfo/File-contains-a-truncated-track/error
       1       6     317 database/solutions/mediainfo/No-audio-or-video-tracks-found/error
-      1      11     739 database/solutions/Pillow/cannot-identify-image-file/error
-      1      12     479 database/solutions/Pillow/could-not-create-decoder-object/error
-      1      32     455 database/solutions/Pillow/Image-size-pixels-exceeds-limit-of-pixels-could-be-decompression-bomb-DOS-attack/error
-      1       8     299 database/solutions/Pillow/Truncated-File-Read/error
-      1      10     314 database/solutions/PNGcheck/Pngcheck-returned-invalid-return/error
+      1      11     748 database/solutions/Pillow/cannot-identify-image-file/error
+      1      12     488 database/solutions/Pillow/could-not-create-decoder-object/error
+      1      32     464 database/solutions/Pillow/Image-size-pixels-exceeds-limit-of-pixels-could-be-decompression-bomb-DOS-attack/error
+      1      11     343 database/solutions/Pillow/Missing-dimensions/error
+      1       8     308 database/solutions/Pillow/Truncated-File-Read/error
+      1      10     417 database/solutions/PNGcheck/Pngcheck-returned-invalid-return/error
       1      11     393 database/solutions/python-image-library/SyntaxError-not-a-TIFF-file-header-bExifxaII-not-valid/error
       1      11     365 database/solutions/unknown/Unknown-list-type-in-Associated-Data-List-chunk-Type-INFO/error
       1      55     802 database/solutions/Validator.nu/Element-not-allowed-as-child-of-element-in-this-context/error
@@ -395,9 +406,9 @@
       1      78    2931 database/solutions/veraPDF/can-not-locate-xref-table/error
       1     672    8696 database/solutions/veraPDF/DeviceGray-colour-space-is-used-without-output-intent-profile/error
       1     536    7722 database/solutions/veraPDF/DeviceRGB-colour-space-is-used-without-RGB-output-intent-profile/error
-      1      78    1943 database/solutions/veraPDF/End-of-file-is-reached/error
+      1      78    1952 database/solutions/veraPDF/End-of-file-is-reached/error
       1     541    7821 database/solutions/veraPDF/Extra-spacings-or-missing-EOL-characters-around-indirect-objectgeneration-number-or-keywords-obj-and-endobj/error
-      1     181    2823 database/solutions/veraPDF/File-header-PDF-1-offset-starts-at-non-zero-offset-or-does-not-match-the-pattern-PDF-1n-where-n-is-a-single-digit-number-between-0-and-7/error
+      1     181    2832 database/solutions/veraPDF/File-header-PDF-1-offset-starts-at-non-zero-offset-or-does-not-match-the-pattern-PDF-1n-where-n-is-a-single-digit-number-between-0-and-7/error
       1     680    8685 database/solutions/veraPDF/File-header-PDF--offset-starts-at-non-zero-offset-or-does-not-match-the-pattern-PDF-nm/error
       1     669    8567 database/solutions/veraPDF/Missing-ID-in-the-document-trailer/error
       1      98    2204 database/solutions/veraPDF/orgverapdfpdfontcmapCMapParser-getBfrangeEndFromBytes-WARNING-Incorrect-bfrange-in-toUnicode-CMap-bfrange-contains-more-than-code/error
@@ -414,9 +425,16 @@
       1    9710  118165 database/solutions/veraPDF/XMP-property-does-not-correspond-to-type/error
       1    9711  118221 database/solutions/veraPDF/XMP-property-does-not-correspond-to-type-null/error
       1     493    8282 database/solutions/veraPDF/XMP-property-is-either-not-predefined-or-is-not-defined-in-any-XMP-extension-schema/error
-      1      15     328 database/solutions/Warchaeology/missing-line-separator-at-end-of-http-headers/error
-      1      12     415 database/solutions/Warchaeology/payload-wrong-digest-expected-computed/error
+      1      60     676 database/solutions/Warchaeology/content-length-mismatch-header/error
+      1      62     684 database/solutions/Warchaeology/gowarc-missing-carriage-return-at-line/error
+      1      62     684 database/solutions/Warchaeology/gowarc-missing-carriage-return-on-line/error
+      1       8     309 database/solutions/Warchaeology/gowarc-missing-required-field/error
+      1      15     336 database/solutions/Warchaeology/missing-line-separator-at-end-of-http-headers/error
+      1      12     423 database/solutions/Warchaeology/payload-wrong-digest-expected-computed/error
+      1      65     692 database/solutions/Warchaeology/too-few-bytes-in-end-of-record-marker-Expected/error
       1      32     506 database/solutions/warctools/Compressed-file-ended-before-the-end-of-stream-marker-was-reached/error
+      1      21     709 database/solutions/warctools/ignored-line/error
+      1      84    1106 database/solutions/warctools/incorrect-newline-in-version/error
       1      49     433 database/solutions/dpx-validator/Different-file-sizes-from-header-and-filesystem/analysis
       1      42     555 database/solutions/dpx-validator/Encryption-key-in-header-not-set-to-NULL-or-undefined/analysis
       1      65     508 database/solutions/dpx-validator/Offset-to-image-is-more-than-file-size/analysis

@@ -1,0 +1,19 @@
+{
+  "files": [
+    "corpus/file/95040a99-efbf-4e85-989e-e54f46e304f8"
+  ],
+  "analyses": [],
+  "validator": "ImageMagick",
+  "validatorVersion": [
+    "6.9.13-61"
+  ],
+  "errorMessage": "Sanity check on directory count failed, zero tag directories not supported",
+  "type": "",
+  "outputExample": [
+    "Error in analyzing file",
+    "Sanity check on directory count failed, zero tag directories not supported. `TIFFFetchDirectory' @ error/tiff.c/TIFFErrors/509",
+    "Extractor didn't produce any output streams."
+  ],
+  "notes": [],
+  "@id": "62cd35f8-0956-4dc4-9007-c87da6f501e5"
+}

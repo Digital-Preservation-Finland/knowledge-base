@@ -461,3 +461,35 @@
   },
   "pronom": []
 }
+{
+  "@id": "corpus/file/43615e9c-5bec-4699-9faf-373d69567cda",
+  "source": "source/98ade9ea-d847-4ef5-aca7-cf4f8b4bef93",
+  "wellFormed": true,
+  "description": "",
+  "checksum": {
+    "md5": "1ee0534061b18d513e155babe5625644",
+    "blake2b": "8103b437f7e3e866c32eef9824a14ad5d3e44d05fdcae8331608e82fa678efb43682cbc01c1e28cd75fe02976a71d811eb98a6c92a8af49cf31ffe236ea3ed15"
+  },
+  "location": [
+    {
+      "corpus": "https://github.com/Digital-Preservation-Finland/file-scraper/blob/v3.3.0/tests/data/image_tiff/valid_6.0_exif_2.2_near_eof.tif"
+    }
+  ],
+  "metadata": {
+    "0": {
+      "index": 0,
+      "mimetype": "image/tiff",
+      "version": "6.0",
+      "stream_type": "image",
+      "bps_unit": "integer",
+      "bps_value": "8",
+      "colorspace": "rgb",
+      "compression": "no",
+      "height": "171",
+      "samples_per_pixel": "3",
+      "width": "256",
+      "byte_order": "little endian",
+      "icc_profile_name": "(:unav)"
+    }
+  }
+}

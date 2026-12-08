@@ -1,0 +1,19 @@
+{
+  "files": [
+    "corpus/file/a86e7a9e-e099-489a-b399-3eb1a500d7c9"
+  ],
+  "analyses": [],
+  "validator": "ImageMagick",
+  "validatorVersion": [
+    "6.9.13-61"
+  ],
+  "errorMessage": "Too large strip byte count .*, strip .*. Limiting to",
+  "type": "",
+  "outputExample": [
+    "Error in analyzing file",
+    "Too large strip byte count 3355443231, strip 0. Limiting to 85456. `TIFFFillStrip' @ error/tiff.c/TIFFErrors/509",
+    "Extractor didn't produce any output streams."
+  ],
+  "notes": [],
+  "@id": "c8f878d2-4449-40eb-bd3d-1551ec22020e"
+}

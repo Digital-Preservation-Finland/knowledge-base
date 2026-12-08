@@ -5,7 +5,8 @@
   "analyses": [],
   "validator": "Warchaeology",
   "validatorVersion": [
-    "4.1.4"
+    "4.1.4",
+    "5.0.0"
   ],
   "errorMessage": "payload: wrong digest: expected .* computed",
   "type": "",

@@ -1,6 +1,8 @@
 {
   "files": [
-    "corpus/file/aad28cd5-cfb7-4cba-bf0c-354a95811f71"
+    "corpus/file/4a0b1b9a-6d4b-466a-982d-412f32c5c049",
+    "corpus/file/aad28cd5-cfb7-4cba-bf0c-354a95811f71",
+    "file-scraper/6e0e263e-b413-4f0b-a304-ed1b69324c82"
   ],
   "analyses": [],
   "validator": "PNGcheck",

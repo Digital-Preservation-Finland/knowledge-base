@@ -1,0 +1,19 @@
+{
+  "files": [
+    "corpus/file/8c8159e9-97ac-48ae-a649-523425165481"
+  ],
+  "analyses": [],
+  "validator": "ImageMagick",
+  "validatorVersion": [
+    "6.9.13-61"
+  ],
+  "errorMessage": "Malformed JP2 file format: second box must be file type box",
+  "type": "",
+  "outputExample": [
+    "Error in analyzing file",
+    "Malformed JP2 file format: second box must be file type box\n `OpenJP2' @ error/jp2.c/JP2ErrorHandler/197",
+    "Extractor didn't produce any output streams."
+  ],
+  "notes": [],
+  "@id": "992ad746-59be-43c1-8567-0a2f7c54bb13"
+}

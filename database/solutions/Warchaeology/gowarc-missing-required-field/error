@@ -1,0 +1,17 @@
+{
+  "files": [
+    "corpus/file/9821c146-4b93-4d55-9013-3b8b6aee718e"
+  ],
+  "analyses": [],
+  "validator": "Warchaeology",
+  "validatorVersion": [
+    "5.0.0"
+  ],
+  "errorMessage": "gowarc. missing required field",
+  "type": "",
+  "outputExample": [
+    "gowarc: missing required field: WARC-Date"
+  ],
+  "notes": [],
+  "@id": "78de552b-1aa2-4dc7-8033-24d94276ea20"
+}

@@ -1,0 +1,24 @@
+{
+  "files": [
+    "corpus/file/3b5e39f7-d60c-4249-bb75-aa9101766866"
+  ],
+  "analyses": [],
+  "validator": "Warchaeology",
+  "validatorVersion": [
+    "5.0.0"
+  ],
+  "errorMessage": "content length mismatch: header",
+  "type": "",
+  "outputExample": [
+    "gowarc: missing carriage return on line \"WARC/1.0\" at line 1",
+    "gowarc: missing carriage return at line 2",
+    "gowarc: missing carriage return at line 3",
+    "gowarc: missing carriage return at line 4",
+    "gowarc: missing carriage return at line 5",
+    "gowarc: missing carriage return at line 6",
+    "content length mismatch: header 83, actual 81",
+    "too few bytes in end of record marker. Expected \"\\r\\n\\r\\n\", was \"\""
+  ],
+  "notes": [],
+  "@id": "bcae2131-eea2-4825-abe8-2ff482c21a59"
+}

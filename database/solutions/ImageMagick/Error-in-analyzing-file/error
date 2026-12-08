@@ -1,11 +1,29 @@
 {
   "files": [
-    "corpus/file/47e3c01c-0c09-414f-96de-f7ef63ee2677"
+    "corpus/file/47e3c01c-0c09-414f-96de-f7ef63ee2677",
+    "corpus/file/4a0b1b9a-6d4b-466a-982d-412f32c5c049",
+    "corpus/file/64ffd610-755a-4b5b-8896-d152257dd24e",
+    "corpus/file/79f4b2b7-9eac-4352-a188-91c1e50ceeab",
+    "corpus/file/866f401f-f48d-4c94-802c-39a56bfa6017",
+    "corpus/file/8c8159e9-97ac-48ae-a649-523425165481",
+    "corpus/file/8fbb8c2c-8c86-40ea-9343-cebe426e6309",
+    "corpus/file/95040a99-efbf-4e85-989e-e54f46e304f8",
+    "corpus/file/a86e7a9e-e099-489a-b399-3eb1a500d7c9",
+    "corpus/file/aad28cd5-cfb7-4cba-bf0c-354a95811f71",
+    "corpus/file/b2c7ca67-2919-46d7-8d3c-86926605ef80",
+    "file-scraper/09c3deaa-0d7d-48b2-b651-422995356f6b",
+    "file-scraper/1d48d922-47b3-4edf-a383-b0d86c3ebd84",
+    "file-scraper/6e0e263e-b413-4f0b-a304-ed1b69324c82",
+    "file-scraper/6f442eac-99b3-4d19-946f-d91c6472129f",
+    "file-scraper/8e5c274c-f866-47e4-8d94-7f2b9ec9368b",
+    "file-scraper/ef8f4899-2396-4b46-adfc-bc96f84d2cdd",
+    "file-scraper/f7583972-f036-43a3-ab4a-a1583c41b0ea"
   ],
   "analyses": [],
   "validator": "ImageMagick",
   "validatorVersion": [
-    "6.9.13-25"
+    "6.9.13-25",
+    "6.9.13-61"
   ],
   "errorMessage": "Error in analyzing file",
   "type": "",

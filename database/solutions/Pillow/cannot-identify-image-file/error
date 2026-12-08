@@ -12,7 +12,8 @@
   "analyses": [],
   "validator": "Pillow",
   "validatorVersion": [
-    "10.0.1"
+    "10.0.1",
+    "11.3.0"
   ],
   "errorMessage": "cannot identify image file",
   "type": "",

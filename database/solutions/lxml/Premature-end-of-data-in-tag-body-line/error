@@ -1,0 +1,19 @@
+{
+  "files": [
+    "corpus/file/45f588ed-07f9-40f8-b3bb-632ea2758897"
+  ],
+  "analyses": [],
+  "validator": "lxml",
+  "validatorVersion": [
+    "4.6.5.0"
+  ],
+  "errorMessage": "Premature end of data in tag body line",
+  "type": "",
+  "outputExample": [
+    "Failed: document is not well-formed.",
+    "Premature end of data in tag body line 6, line 6, column 9 (invalid_1.0_unknown_encoding.xml, line 6)",
+    "Extractor didn't produce any output streams."
+  ],
+  "notes": [],
+  "@id": "ed04478e-5a40-45d6-a19c-61b86ec35987"
+}

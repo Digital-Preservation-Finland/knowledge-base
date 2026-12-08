@@ -1,0 +1,19 @@
+{
+  "files": [
+    "corpus/file/a86e7a9e-e099-489a-b399-3eb1a500d7c9"
+  ],
+  "analyses": [],
+  "validator": "Pillow",
+  "validatorVersion": [
+    "11.3.0"
+  ],
+  "errorMessage": "Missing dimensions",
+  "type": "",
+  "outputExample": [
+    "Error in analyzing file.",
+    "Missing dimensions",
+    "Extractor didn't produce any output streams."
+  ],
+  "notes": [],
+  "@id": "52c98e05-b038-4308-ad00-15e38a97867b"
+}

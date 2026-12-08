@@ -1,0 +1,19 @@
+{
+  "files": [
+    "corpus/file/3b5e39f7-d60c-4249-bb75-aa9101766866"
+  ],
+  "analyses": [],
+  "validator": "warctools",
+  "validatorVersion": [
+    "(:unac)"
+  ],
+  "errorMessage": "incorrect newline in version",
+  "type": "",
+  "outputExample": [
+    "Warctools returned invalid return code: 255\nwarc errors at /corpus/file-scraper/tests/data/application_warc/invalid_1.0_no_carriage_return.warc (offset not available)\n[('incorrect newline in version', b'\\n'), ('incorrect newline in header', b'\\n'), ('incorrect newline in header', b'\\n'), ('incorrect newline in header', b'\\n'), ('incorrect newline in header', b'\\n'), ('incorrect newline in header', b'\\n')]\n",
+    "warc errors at /corpus/file-scraper/tests/data/application_warc/invalid_1.0_no_carriage_return.warc (offset not available)\n[('incorrect newline in version', b'\\n'), ('incorrect newline in header', b'\\n'), ('incorrect newline in header', b'\\n'), ('incorrect newline in header', b'\\n'), ('incorrect newline in header', b'\\n'), ('incorrect newline in header', b'\\n')]\n",
+    "Extractor didn't produce any output streams."
+  ],
+  "notes": [],
+  "@id": "3cf14989-90d3-46a7-9146-b3b08c3c5374"
+}

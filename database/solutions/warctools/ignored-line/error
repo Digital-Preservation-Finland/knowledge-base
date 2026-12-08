@@ -1,0 +1,21 @@
+{
+  "files": [
+    "corpus/file/29bf4fa6-d087-42e0-8ba1-8b7c6f8b4baf",
+    "file-scraper/4fbf3a98-390d-4f0b-9cd6-300f733fa93a",
+    "file-scraper/b2dba2c5-c384-425a-9643-7d1f22fd00d1"
+  ],
+  "analyses": [],
+  "validator": "warctools",
+  "validatorVersion": [
+    "(:unac)"
+  ],
+  "errorMessage": "ignored line",
+  "type": "",
+  "outputExample": [
+    "Warctools returned invalid return code: 255\nwarc errors at /corpus/file-scraper/tests/data/application_warc/invalid_0.17_too_short_content_length.warc:284\n[('ignored line', b' world\\r\\n')]\n",
+    "warc errors at /corpus/file-scraper/tests/data/application_warc/invalid_0.17_too_short_content_length.warc:284\n",
+    "Extractor didn't produce any output streams."
+  ],
+  "notes": [],
+  "@id": "e9b67a19-4587-4bcc-a450-b21ff7fdbfbd"
+}
