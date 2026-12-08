@@ -18,7 +18,7 @@ Classification
      - **Validator version**
      - **Error message type**
    * - Pillow
-     - 10.0.1
+     - 10.0.1, 11.3.0
      - 
 
 
@@ -97,6 +97,8 @@ Related errors by source files
 ::
 
 	ImageMagick:	corrupt image
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
 	ImageMagick:	insufficient image data in file
 	Pillow:	could not create decoder object
 

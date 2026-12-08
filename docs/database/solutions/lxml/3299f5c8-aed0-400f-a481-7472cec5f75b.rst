@@ -34,6 +34,11 @@ Classification
      - 1.0
      - 
      - 
+     - :ref:`corpus <corpus/file/958d9235-0532-4cfa-b929-6378b572f285>`
+   * - text/xml
+     - 1.0
+     - 
+     - 
      - :ref:`corpus <file-scraper/1b8d91f5-3c34-4cc7-87db-416748ad6d38>`
    * - text/xml
      - 1.0
@@ -110,6 +115,7 @@ Related errors by source files
 
 ::
 
+	lxml:	Failed: document is not well-formed.
 	lxml:	Namespace prefix xsd on .* is not defined
 	lxml:	The XML document .* is not a schema document.
 	lxml:	WXS schema .* failed to compile

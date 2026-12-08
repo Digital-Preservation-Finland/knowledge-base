@@ -105,11 +105,16 @@ Related errors by source files
 
 ::
 
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
 	ImageMagick:	Failed to allocate memory for to read TIFF directory (.* elements of .* bytes each)
+	ImageMagick:	Sanity check on directory count failed, zero tag directories not supported
+	ImageMagick:	Too large strip byte count .*, strip .*. Limiting to
 	JHOVE:	IFD offset not word-aligned
 	JHOVE:	Premature EOF
 	JHOVE:	Tag .* out of sequence
 	JHOVE:	Unknown data type
 	Pillow:	cannot identify image file
+	Pillow:	Missing dimensions
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

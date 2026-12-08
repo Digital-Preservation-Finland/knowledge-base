@@ -81,6 +81,8 @@ Related errors by source files
 
 ::
 
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
 	ImageMagick:	Stream error while reading JP2 Header box: box length is inconsistent.
 	jpylyzer:	<containsColourSpecificationBox>False
 	jpylyzer:	<containsContiguousCodestreamBox>False

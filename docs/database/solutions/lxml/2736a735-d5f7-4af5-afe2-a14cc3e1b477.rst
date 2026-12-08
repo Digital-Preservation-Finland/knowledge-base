@@ -82,6 +82,7 @@ Related errors by source files
 
 ::
 
+	lxml:	Bytes: 
 	lxml:	Failed: document is not well-formed.
 	lxml:	Input is not proper UTF-8, indicate encoding !
 

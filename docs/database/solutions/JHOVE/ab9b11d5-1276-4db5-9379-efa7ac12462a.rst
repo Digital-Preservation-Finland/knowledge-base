@@ -427,13 +427,18 @@ Related errors by source files
 
 ::
 
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
 	ImageMagick:	Input/output error
+	ImageMagick:	Too large strip byte count .*, strip .*. Limiting to
 	JHOVE:	Premature EOF
 	JHOVE:	Tag .* out of sequence
 	JHOVE:	Type mismatch for tag .*; expecting .* or .*, saw
+	JHOVE:	Type mismatch for tag .*; expecting .*, saw
 	JHOVE:	Unknown data type
 	JHOVE:	Unknown TIFF IFD tag
 	JHOVE:	Value offset not word-aligned:
 	Pillow:	cannot identify image file
+	Pillow:	Missing dimensions
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

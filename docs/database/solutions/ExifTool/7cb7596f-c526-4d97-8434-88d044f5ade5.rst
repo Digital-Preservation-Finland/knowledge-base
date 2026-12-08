@@ -37,7 +37,7 @@ Classification
      - :ref:`corpus <corpus/file/da4ba779-78ea-4f45-9d79-8e1a44f4b197>`
    * - image/jpeg
      - 2.2
-     - 
+     - `exiftool.org <https://exiftool.org/TagNames/EXIF.html>`__, `exiv2 <https://exiv2.org/tags.html>`__
      - 
      - :ref:`corpus <corpus/file/6dcab94d-3470-4337-8818-56141811a190>`
 

@@ -422,9 +422,12 @@ Related errors by source files
 
 ::
 
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
 	ImageMagick:	Input/output error
 	JHOVE:	Tag .* out of sequence
 	JHOVE:	Type mismatch for tag .*; expecting .* or .*, saw
+	JHOVE:	Type mismatch for tag .*; expecting .*, saw
 	JHOVE:	Unknown data type
 	JHOVE:	Unknown TIFF IFD tag
 	JHOVE:	Value offset not word-aligned:

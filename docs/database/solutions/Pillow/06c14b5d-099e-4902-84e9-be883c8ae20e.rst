@@ -18,7 +18,7 @@ Classification
      - **Validator version**
      - **Error message type**
    * - Pillow
-     - 10.0.1
+     - 10.0.1, 11.3.0
      - 
 
 
@@ -116,17 +116,21 @@ Related errors by source files
 
 ::
 
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
 	ImageMagick:	Failed to allocate memory for to read TIFF directory (.* elements of .* bytes each)
 	ImageMagick:	IHDR: CRC error
 	ImageMagick:	improper image header
 	ImageMagick:	Input/output error
 	ImageMagick:	negative or zero image size
+	ImageMagick:	Sanity check on directory count failed, zero tag directories not supported
 	ImageMagick:	Stream error while reading JP2 Header box: box length is inconsistent.
 	JHOVE:	IFD offset not word-aligned
 	JHOVE:	Invalid GIF header
 	JHOVE:	Premature EOF
 	JHOVE:	Tag .* out of sequence
 	JHOVE:	Type mismatch for tag .*; expecting .* or .*, saw
+	JHOVE:	Type mismatch for tag .*; expecting .*, saw
 	JHOVE:	Unknown data block type
 	JHOVE:	Unknown data type
 	JHOVE:	Unknown TIFF IFD tag
@@ -138,5 +142,6 @@ Related errors by source files
 	jpylyzer:	<locationJP2HeaderBoxIsValid>False
 	jpylyzer:	<warning>ignoring unknown box
 	Pillow:	cannot identify image file
+	PNGcheck:	Pngcheck returned invalid return code:
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

@@ -31,6 +31,11 @@ Classification
      - **Description**
      - **Source**
    * - image/jp2
+     - (:unav)
+     - 
+     - 
+     - :ref:`corpus <corpus/file/8c8159e9-97ac-48ae-a649-523425165481>`
+   * - image/jp2
      - (:unap)
      - 
      - 
@@ -81,12 +86,18 @@ Related errors by source files
 
 ::
 
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
+	ImageMagick:	Malformed JP2 file format: second box must be file type box
 	ImageMagick:	Stream error while reading JP2 Header box: box length is inconsistent.
 	jpylyzer:	<containsColourSpecificationBox>False
 	jpylyzer:	<containsContiguousCodestreamBox>False
+	jpylyzer:	<containsFileTypeBox>False
 	jpylyzer:	<containsImageHeaderBox>False
+	jpylyzer:	<containsJP2HeaderBox>False
 	jpylyzer:	<firstJP2HeaderBoxIsImageHeaderBox>False
 	jpylyzer:	<locationJP2HeaderBoxIsValid>False
+	jpylyzer:	<secondBoxIsFileTypeBox>False
 	jpylyzer:	<warning>ignoring unknown box
 	Pillow:	cannot identify image file
 

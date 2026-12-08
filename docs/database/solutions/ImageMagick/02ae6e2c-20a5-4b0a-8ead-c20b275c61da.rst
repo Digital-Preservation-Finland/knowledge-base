@@ -18,7 +18,7 @@ Classification
      - **Validator version**
      - **Error message type**
    * - ImageMagick
-     - 6.9.13-25
+     - 6.9.13-25, 6.9.13-61
      - 
 
 
@@ -87,6 +87,8 @@ Related errors by source files
 ::
 
 	ImageMagick:	corrupt image
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
 	JHOVE:	Unknown data block type
 	Pillow:	could not create decoder object
 	Pillow:	Image size (.* pixels) exceeds limit of .* pixels, could be decompression bomb DOS attack.

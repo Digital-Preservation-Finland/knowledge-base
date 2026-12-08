@@ -1,0 +1,106 @@
+.. _bcae2131-eea2-4825-abe8-2ff482c21a59:
+
+===============================
+content length mismatch: header
+===============================
+
+.. contents::
+   :depth: 2
+
+--------------
+Classification
+--------------
+
+.. list-table::
+   :align: center
+
+   * - **Validator**
+     - **Validator version**
+     - **Error message type**
+   * - Warchaeology
+     - 5.0.0
+     - 
+
+
+.. list-table::
+   :align: center
+
+   * - **File format**
+     - **Version**
+     - **Documentation**
+     - **Description**
+     - **Source**
+   * - application/warc
+     - (:unav)
+     - 
+     - 
+     - :ref:`corpus <corpus/file/3b5e39f7-d60c-4249-bb75-aa9101766866>`
+
+--------
+Analyses
+--------
+
+No investigations yet.
+
+.. note::
+
+	To help, share and save knowledge about fixing validation errors, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+
+------------------
+Possible solutions
+------------------
+.. contents::
+   :local:
+
+No remediation determined. All solutions are listed :ref:`here <solutions-list>`.
+
+.. note::
+
+	To update or provide a solution, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+--------------
+Output example
+--------------
+
+::
+
+
+	gowarc: missing carriage return on line "WARC/1.0" at line 1
+	gowarc: missing carriage return at line 2
+	gowarc: missing carriage return at line 3
+	gowarc: missing carriage return at line 4
+	gowarc: missing carriage return at line 5
+	gowarc: missing carriage return at line 6
+	content length mismatch: header 83, actual 81
+	too few bytes in end of record marker. Expected "\r\n\r\n", was ""
+
+
+------------------
+Notes on the error
+------------------
+
+
+
+
+------------------------------
+Related errors by source files
+------------------------------
+
+::
+
+	JHOVE:	Document must have implicit or explicit HEAD element
+	JHOVE:	Parsing error
+	JHOVE:	Unrecognized or missing DOCTYPE declaration; validation continuing as HTML 3.2
+	Validator.nu:	error: Bad element name .*: Code point “U+003A” is not allowed
+	Validator.nu:	error: Element .* is missing a required instance of child element .*.
+	Validator.nu:	error: End tag for .* seen, but there were unclosed elements.
+	Validator.nu:	error: Non-space characters found without seeing a doctype first. Expected “<!DOCTYPE html>”.
+	Validator.nu:	error: Start tag .* seen but an element of the same type was already open.
+	Validator.nu:	error: Stray start tag .*.
+	Validator.nu:	error: Unclosed element .*.
+	Warchaeology:	content length mismatch: header
+	Warchaeology:	gowarc. missing carriage return at line
+	Warchaeology:	gowarc. missing carriage return on line
+	Warchaeology:	too few bytes in end of record marker. Expected
+	warctools:	incorrect newline in version
+
+Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

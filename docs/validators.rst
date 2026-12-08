@@ -163,10 +163,13 @@ ImageMagick
  - :ref:`246321c6-b9b6-4599-aae6-16e78d9be7e8`
  - :ref:`42d62f16-3aee-46f9-a147-d24cb467645a`
  - :ref:`48ffc2d9-42f8-4f90-ad08-7014609b52c7`
+ - :ref:`62cd35f8-0956-4dc4-9007-c87da6f501e5`
  - :ref:`68485d78-f01f-49ff-9958-70e8af81c902`
  - :ref:`6e87213f-8933-4125-9c08-de09669038b2`
  - :ref:`9490fea9-8cfa-4034-99d1-1a4ea7d0b30a`
  - :ref:`9566a19b-b4bd-4ad2-9c00-6933fbbf16bb`
+ - :ref:`992ad746-59be-43c1-8567-0a2f7c54bb13`
+ - :ref:`c8f878d2-4449-40eb-bd3d-1551ec22020e`
  - :ref:`ceccdef3-c125-4d37-aa70-fc1a784f45af`
  - :ref:`e83c76f0-3fb5-411d-a094-8e203a5cfdcc`
  - :ref:`fc45fa83-2956-465d-8e23-1d61a5fedf0d`
@@ -181,6 +184,7 @@ JHOVE
  - :ref:`0a3cc386-f7bc-4de5-a363-1edb068766ce`
  - :ref:`0c63dc4a-0b25-4cf2-a70c-b9e4d3ed1095`
  - :ref:`0d30c081-dae7-4494-bb6e-96375acce442`
+ - :ref:`1055f57e-7495-4d85-92ad-23c9b4171a03`
  - :ref:`124168c3-08b0-4a46-9110-7aca57214493`
  - :ref:`13f5b264-0e54-4064-9afb-f5b0d1b9168e`
  - :ref:`15b21d1e-d76e-43b0-9cf0-783e28ad8502`
@@ -217,6 +221,7 @@ JHOVE
  - :ref:`8e32bc21-3eb1-413a-902f-d2c9d34a554a`
  - :ref:`8f548d12-ad6f-4130-a8d1-97fa57b43c65`
  - :ref:`91f9082c-0188-4be0-943d-8fe6962164db`
+ - :ref:`92a5c040-4a2d-4cae-b28a-272f48aac05f`
  - :ref:`952cdb00-f152-4fb7-9199-db42a461915a`
  - :ref:`984cfe30-5a0b-4576-a8b6-1ae047795b4e`
  - :ref:`991295b9-6f0b-42a5-a33c-7f39713a5600`
@@ -250,12 +255,15 @@ JHOVE
 jpylyzer
 --------
 
+ - :ref:`17cb3d98-d6b6-4ed8-b5dd-3331122af389`
  - :ref:`52a1a35a-24e0-4556-8ef5-904010c5e103`
+ - :ref:`77c80ad9-2ad5-47e5-a845-77a5f5cb53d1`
  - :ref:`93d22ec1-84a9-4aeb-a88b-005808bf1b6d`
  - :ref:`bb2dd496-0b63-415e-9845-174c8135580b`
  - :ref:`bb59ceb4-5653-42a7-8fe8-44614bad9dde`
  - :ref:`ceabdc86-421e-4893-aa48-46cf06f02cd2`
  - :ref:`e8a9d498-66ae-4b6b-b124-d82c9ad70d59`
+ - :ref:`efee8be0-2bd8-41d3-8e31-355b64a080bc`
 
 libmagic
 --------
@@ -279,6 +287,7 @@ lxml
  - :ref:`4bbff10f-8b99-4a43-ac07-d759fdc885b5`
  - :ref:`764f3bac-e19c-4137-8beb-9db73633c992`
  - :ref:`7cce1f8f-e71e-4b1e-a9c5-25d6e86e340f`
+ - :ref:`915e40cc-ee29-4add-8f5e-b6d178a39dee`
  - :ref:`9c0f3184-51cf-45bf-bd48-c888935de55b`
  - :ref:`a116a641-427a-456e-82dc-8cf33b9c49a0`
  - :ref:`a67f8233-4053-45f9-aad1-2da15f13d659`
@@ -287,6 +296,7 @@ lxml
  - :ref:`c3a9e53c-bbd4-423e-b8dc-d1e9c47235d2`
  - :ref:`d81508d7-8c47-49ba-a518-51d5932a34ae`
  - :ref:`e2d527d4-d55f-41d7-857f-85accf37a814`
+ - :ref:`ed04478e-5a40-45d6-a19c-61b86ec35987`
 
 mediainfo
 ---------
@@ -299,6 +309,7 @@ Pillow
 
  - :ref:`06c14b5d-099e-4902-84e9-be883c8ae20e`
  - :ref:`38b32525-9f0f-44ed-9093-3b7a3337eeb0`
+ - :ref:`52c98e05-b038-4308-ad00-15e38a97867b`
  - :ref:`af2cb831-274e-4e62-9198-a9101933aca7`
  - :ref:`cab4a05a-ed80-40ce-b2ff-8f6adffb88d0`
 
@@ -376,9 +387,16 @@ Warchaeology
 ------------
 
  - :ref:`20591d1f-f3cb-4277-88c5-9d3d31ed66d9`
+ - :ref:`2d484185-7af2-432e-910f-8dfd85200da3`
  - :ref:`522a8cc4-4c16-49b4-9148-48ffc9c12581`
+ - :ref:`7142a2de-7318-4745-9759-a052f584dc1b`
+ - :ref:`78de552b-1aa2-4dc7-8033-24d94276ea20`
+ - :ref:`bcae2131-eea2-4825-abe8-2ff482c21a59`
+ - :ref:`d6d82e3c-39e2-46f7-b7e0-7db19dd83f15`
 
 warctools
 ---------
 
+ - :ref:`3cf14989-90d3-46a7-9146-b3b08c3c5374`
  - :ref:`d9c87cdf-a919-494c-bd4a-2ef30fcb8e91`
+ - :ref:`e9b67a19-4587-4bcc-a450-b21ff7fdbfbd`

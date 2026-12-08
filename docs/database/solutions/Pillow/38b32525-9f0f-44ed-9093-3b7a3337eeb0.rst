@@ -18,7 +18,7 @@ Classification
      - **Validator version**
      - **Error message type**
    * - Pillow
-     - 10.0.1
+     - 10.0.1, 11.3.0
      - 
 
 
@@ -82,6 +82,8 @@ Related errors by source files
 ::
 
 	ImageMagick:	Bogus marker length
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
 	JHOVE:	Unexpected end of file
 	Pillow:	Truncated File Read
 

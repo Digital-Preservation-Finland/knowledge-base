@@ -93,10 +93,14 @@ Related errors by source files
 ::
 
 	ExifTool:	MIME type image/x-adobe-dng with version 1.7 is not supported.
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
 	ImageMagick:	Input/output error
+	JHOVE:	ProjectedCSType value out of range
 	JHOVE:	Tag .* out of sequence
 	JHOVE:	TileLength not a multiple of
 	JHOVE:	Type mismatch for tag .*; expecting .* or .*, saw
+	JHOVE:	Type mismatch for tag .*; expecting .*, saw
 	JHOVE:	Undocumented TIFF tag
 	JHOVE:	Unknown data type
 	JHOVE:	Unknown TIFF IFD tag

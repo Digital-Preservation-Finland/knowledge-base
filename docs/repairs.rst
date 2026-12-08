@@ -495,5 +495,42 @@ Migrated files
 
    None found
 
+----
+
+.. _c46a7577-d546-4b02-b86e-1fdc73209f6c:
+
+
+Rewrite Exif headers
+====================
+
+The suggestion
+~~~~~~~~~~~~~~
+
+Header fields are called tags. They can be modified by selecting them and overwriting their values. A tag is selected by its short form, for example the short form of Exif version tag 'Exif Version' is 'ExifVersion'. Short forms of set tags can be revealed with ``-s`` switch.
+
+Execution
+~~~~~~~~~~~~~~~~~
+
+	``exiftool -<shorttag>=<value> <input file>``
+
+Tested with: ExifTool 13.10
+
+Effects
+~~~~~~~
+
+The input file is moved and replaced with the modified file.
+
+ExifTool manual: https://exiftool.org/exiftool_pod.html
+
+Justification
+~~~~~~~~~~~~~
+
+The correct header value is determined separately.
+
+Migrated files
+~~~~~~~~~~~~~~
+
+   None found
+
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

@@ -81,7 +81,10 @@ Related errors by source files
 
 ::
 
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
 	ImageMagick:	Failed to allocate memory for to read TIFF directory (.* elements of .* bytes each)
+	ImageMagick:	Sanity check on directory count failed, zero tag directories not supported
 	JHOVE:	IFD offset not word-aligned
 	JHOVE:	Premature EOF
 	Pillow:	cannot identify image file

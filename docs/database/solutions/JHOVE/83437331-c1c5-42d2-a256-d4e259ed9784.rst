@@ -101,6 +101,8 @@ Related errors by source files
 
 ::
 
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
 	ImageMagick:	improper image header
 	JHOVE:	Invalid GIF header
 	Pillow:	cannot identify image file

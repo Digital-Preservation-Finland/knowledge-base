@@ -18,7 +18,7 @@ Classification
      - **Validator version**
      - **Error message type**
    * - ImageMagick
-     - 6.9.13-25
+     - 6.9.13-25, 6.9.13-61
      - 
 
 
@@ -82,6 +82,8 @@ Related errors by source files
 
 ::
 
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
 	ImageMagick:	Stream error while reading JP2 Header box: box length is inconsistent.
 	jpylyzer:	<containsColourSpecificationBox>False
 	jpylyzer:	<containsContiguousCodestreamBox>False

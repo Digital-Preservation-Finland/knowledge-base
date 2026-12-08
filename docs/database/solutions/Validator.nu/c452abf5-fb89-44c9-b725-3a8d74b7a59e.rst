@@ -113,5 +113,11 @@ Related errors by source files
 	Validator.nu:	error: Start tag .* seen but an element of the same type was already open.
 	Validator.nu:	error: Stray start tag .*.
 	Validator.nu:	error: Unclosed element .*.
+	Warchaeology:	content length mismatch: header
+	Warchaeology:	gowarc. missing carriage return at line
+	Warchaeology:	gowarc. missing carriage return on line
+	Warchaeology:	gowarc. missing required field
+	Warchaeology:	too few bytes in end of record marker. Expected
+	warctools:	incorrect newline in version
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.
