@@ -297,7 +297,7 @@
       1      47    6109 database/solutions/JHOVE/Invalid-object-definition/error
       1      45    1441 database/solutions/JHOVE/Invalid-object-number-in-stream/error
       1      46    1442 database/solutions/JHOVE/Invalid-object-number-or-object-stream/error
-      1      29     521 database/solutions/JHOVE/Invalid-outline-dictionary-item/error
+      1      29     566 database/solutions/JHOVE/Invalid-outline-dictionary-item/error
       1      30     439 database/solutions/JHOVE/Invalid-page-dictionary/error
       1     157    4410 database/solutions/JHOVE/Invalid-page-tree-node/error
       1      62    1707 database/solutions/JHOVE/Invalid-Prev-offset-in-trailer-dictionary/error
@@ -465,6 +465,7 @@
       1       4     257 database/solutions/JHOVE/Invalid-cross-reference-table/analysis
       1       4     256 database/solutions/JHOVE/Invalid-destination-object/analysis
       1       4     257 database/solutions/JHOVE/Invalid-object-definition/analysis
+      1       7     275 database/solutions/JHOVE/Invalid-outline-dictionary-item/analysis
       1      26     459 database/solutions/JHOVE/Lexical-error/analysis
       1      39     472 database/solutions/JHOVE/Malformed-dictionary-Vector-must-contain-an-even-number-of-objects-but-has-17/analysis
       1       4     258 database/solutions/JHOVE/Missing-startxref-keyword-or-value/analysis

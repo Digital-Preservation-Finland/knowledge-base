@@ -4,13 +4,15 @@
     "corpus/file/862861e9-0a83-452e-944e-9e1744649e3a",
     "corpus/file/e971064b-f7c3-4af3-abf7-4b7b17ef5797"
   ],
-  "analyses": [],
+  "analyses": [
+    "b3184334-ca8a-4329-9f71-2839a298fa4c"
+  ],
   "validator": "JHOVE",
   "validatorVersion": [
     "1.32.1"
   ],
   "errorMessage": "Invalid outline dictionary item",
-  "type": "",
+  "type": "general",
   "outputExample": [],
   "notes": [
     "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."

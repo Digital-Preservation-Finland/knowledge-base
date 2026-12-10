@@ -19,7 +19,7 @@ Classification
      - **Error message type**
    * - JHOVE
      - 1.32.1
-     - 
+     - general
 
 
 .. list-table::
@@ -50,11 +50,15 @@ Classification
 Analyses
 --------
 
-No investigations yet.
+PDF-HUL-131
+===========
 
-.. note::
 
-	To help, share and save knowledge about fixing validation errors, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+
+Check OPF's description of the problem: https://github.com/openpreserve/jhove/wiki/PDF-hul-Messages#pdf-hul-131.
+
+Is it a bug in the validating software? - no
+
 
 ------------------
 Possible solutions
@@ -62,11 +66,6 @@ Possible solutions
 .. contents::
    :local:
 
-No remediation determined. All solutions are listed :ref:`here <solutions-list>`.
-
-.. note::
-
-	To update or provide a solution, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
 --------------
 Output example
 --------------
