@@ -274,26 +274,26 @@
       1     175    3653 database/solutions/JHOVE/Document-catalog-dictionary-object-number-and-trailer-root-ref-number-are-inconsistent/error
       1      57    1480 database/solutions/JHOVE/Document-catalog-has-no-Type-key-or-it-has-a-null/error
       1    3856   68026 database/solutions/JHOVE/Document-must-have-implicit-or-explicit-HEAD-element/error
-      1      33     439 database/solutions/JHOVE/Expected-dictionary-for-font-entry-in-page-resource/error
+      1      33     438 database/solutions/JHOVE/Expected-dictionary-for-font-entry-in-page-resource/error
       1     226    7434 database/solutions/JHOVE/File-does-not-begin-with-SPIFF-Exif-or-JFIF-segment/error
       1      39    1263 database/solutions/JHOVE/File-does-not-start-with-RIFF-header/error
       1      47    1524 database/solutions/JHOVE/IFD-offset-not-word-aligned/error
       1      28     613 database/solutions/JHOVE/Improperly-formed-date/error
       1       4     380 database/solutions/JHOVE/Improperly-nested-array-delimiters/error
       1      41    2190 database/solutions/JHOVE/Improperly-nested-dictionary-delimiters/error
-      1      28     466 database/solutions/JHOVE/Invalid-Annotation-property/error
+      1      28     467 database/solutions/JHOVE/Invalid-Annotation-property/error
       1       5     626 database/solutions/JHOVE/Invalid-character-in-hex-string/error
       1       2     283 database/solutions/JHOVE/Invalid-Checksum/error
       1      56    1757 database/solutions/JHOVE/Invalid-chunk-size/error
       1      47    1818 database/solutions/JHOVE/Invalid-cross-reference-table/error
       1      31     522 database/solutions/JHOVE/Invalid-date-in-page-number-tree/error
-      1      28     719 database/solutions/JHOVE/Invalid-destination-object/error
+      1      28     720 database/solutions/JHOVE/Invalid-destination-object/error
       1     564   15959 database/solutions/JHOVE/Invalid-dictionary-data-for-page/error
       1      36    1314 database/solutions/JHOVE/Invalid-GIF-header/error
       1      29     562 database/solutions/JHOVE/Invalid-ID-in-trailer/error
       1      32     591 database/solutions/JHOVE/Invalid-indirect-destination-referenced-object/error
       1      39    1349 database/solutions/JHOVE/Invalid-Names-dictionary/error
-      1      28     558 database/solutions/JHOVE/Invalid-name-tree/error
+      1      28     559 database/solutions/JHOVE/Invalid-name-tree/error
       1      47    6109 database/solutions/JHOVE/Invalid-object-definition/error
       1      45    1441 database/solutions/JHOVE/Invalid-object-number-in-stream/error
       1      46    1442 database/solutions/JHOVE/Invalid-object-number-or-object-stream/error
@@ -319,7 +319,7 @@
       1     156    3641 database/solutions/JHOVE/PKG-006-ERROR/error
       1      45    1561 database/solutions/JHOVE/Premature-EOF/error
       1      30     472 database/solutions/JHOVE/Problem-with-page-label-structure/error
-      1      30     422 database/solutions/JHOVE/ProjectedCSType-value-out-of-range/error
+      1      30     421 database/solutions/JHOVE/ProjectedCSType-value-out-of-range/error
       1     161    3369 database/solutions/JHOVE/RSC-005-ERROR/error
       1     165    3529 database/solutions/JHOVE/RSC-017-WARN/error
       1      32     440 database/solutions/JHOVE/SAXParseException-Element-type-must-be-declared/error
@@ -420,7 +420,7 @@
       1     482    7470 database/solutions/veraPDF/The-document-uses-xref-streams/error
       1     669    8718 database/solutions/veraPDF/The-font-program-is-not-embedded/error
       1     553    7844 database/solutions/veraPDF/The-value-of-CreationDate-entry-from-the-document-Info-dictionary-and-its-matching-XMP-property-xmpCreateDate-are-not-equivalent-Info-CreationDate-D-XMP-xmpCreateDate/error
-      1      44     608 database/solutions/veraPDF/The-value-of-entry-from-the-document-Info-dictionary-and-its-matching-XMP-property-are-not-equivalent/error
+      1      44     607 database/solutions/veraPDF/The-value-of-entry-from-the-document-Info-dictionary-and-its-matching-XMP-property-are-not-equivalent/error
       1     553    7783 database/solutions/veraPDF/The-value-of-ModDate-entry-from-the-document-Info-dictionary-and-its-matching-XMP-property-xmpModifyDate-are-not-equivalent-Info-ModDate-D-XMP-xmpModifyDate/error
       1      32     592 database/solutions/veraPDF/XMP-property-does-not-correspond-to-type/error
       1      33     648 database/solutions/veraPDF/XMP-property-does-not-correspond-to-type-null/error

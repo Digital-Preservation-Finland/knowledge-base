@@ -78,7 +78,7 @@ Output example
 Notes on the error
 ------------------
 
-Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added.
+Output over 500 lines has been removed (the output was 1963 lines). Check manually by running (the) file with the validator. Shorter output should be added.
 
 
 ------------------------------

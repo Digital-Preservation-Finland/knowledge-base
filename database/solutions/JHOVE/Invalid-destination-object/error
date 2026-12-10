@@ -18,7 +18,7 @@
   "type": "",
   "outputExample": [],
   "notes": [
-    "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."
+    "Output over 500 lines has been removed (the output was 15129 lines). Check manually by running (the) file with the validator. Shorter output should be added."
   ],
   "@id": "2905c1b0-45d7-4bf6-a545-e9ad629015b9"
 }
