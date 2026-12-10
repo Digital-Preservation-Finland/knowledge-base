@@ -496,4 +496,4 @@
       1      24     403 database/solutions/veraPDF/orgverapdfpdfontcmapCMapParser-getBfrangeEndFromBytes-WARNING-Incorrect-bfrange-in-toUnicode-CMap-bfrange-contains-more-than-code/analysis
       1     217    1579 database/solutions/veraPDF/String-length-exceeded/analysis
     407   19513  365622 corpus/error.objects
-    418     557  303303 corpus/file.objects
+    418     557  303006 corpus/file.objects

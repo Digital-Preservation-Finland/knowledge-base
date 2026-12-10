@@ -3085,7 +3085,7 @@ too-long-string-pdf-a.pdf
 .. list-table::
 
    * - Location
-     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/data/too-long-string-pdf-a.pdf>`__
+     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/data/too-long-string-pdf-a.pdf>`__
    * - Description
      - 
    * - Well-formed
@@ -10899,7 +10899,7 @@ wma7.wma.wav
 .. list-table::
 
    * - Location
-     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/wma7.wma.wav>`__
+     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/wma7.wma.wav>`__
    * - Description
      - 
    * - Well-formed
@@ -10949,7 +10949,7 @@ wma9.wma.wav
 .. list-table::
 
    * - Location
-     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/wma9.wma.wav>`__
+     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/wma9.wma.wav>`__
    * - Description
      - 
    * - Well-formed
@@ -14450,7 +14450,7 @@ Eduskuntatalo-1_valid.dng
 .. list-table::
 
    * - Location
-     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/data/Eduskuntatalo-1_valid.dng>`__
+     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/data/Eduskuntatalo-1_valid.dng>`__
    * - Description
      - 
    * - Well-formed
@@ -14501,7 +14501,7 @@ Eduskuntatalo-1_invalid.dng
 .. list-table::
 
    * - Location
-     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/data/Eduskuntatalo-1_invalid.dng>`__
+     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/data/Eduskuntatalo-1_invalid.dng>`__
    * - Description
      - 
    * - Well-formed
@@ -21948,7 +21948,7 @@ cinepak_lpcm8.mov.mkv
 .. list-table::
 
    * - Location
-     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/cinepak_lpcm8.mov.mkv>`__
+     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/cinepak_lpcm8.mov.mkv>`__
    * - Description
      - 
    * - Well-formed
@@ -22030,7 +22030,7 @@ dv_lpcm8.mov.mkv
 .. list-table::
 
    * - Location
-     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/dv_lpcm8.mov.mkv>`__
+     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/dv_lpcm8.mov.mkv>`__
    * - Description
      - 
    * - Well-formed
@@ -22112,7 +22112,7 @@ h264_aac.mov.mkv
 .. list-table::
 
    * - Location
-     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/h264_aac.mov.mkv>`__
+     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/h264_aac.mov.mkv>`__
    * - Description
      - 
    * - Well-formed
@@ -22194,7 +22194,7 @@ h264_aac_no_ftyp_atom.mov.mkv
 .. list-table::
 
    * - Location
-     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/h264_aac_no_ftyp_atom.mov.mkv>`__
+     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/h264_aac_no_ftyp_atom.mov.mkv>`__
    * - Description
      - 
    * - Well-formed
@@ -22276,7 +22276,7 @@ h265_aac.mov.mkv
 .. list-table::
 
    * - Location
-     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/h265_aac.mov.mkv>`__
+     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/h265_aac.mov.mkv>`__
    * - Description
      - 
    * - Well-formed
@@ -22358,7 +22358,7 @@ prores_lpcm8.mov.mkv
 .. list-table::
 
    * - Location
-     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/prores_lpcm8.mov.mkv>`__
+     - `corpus <https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/prores_lpcm8.mov.mkv>`__
    * - Description
      - 
    * - Well-formed

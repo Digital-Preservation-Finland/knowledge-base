@@ -11397,7 +11397,7 @@
   },
   "location": [
     {
-      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/data/Eduskuntatalo-1_invalid.dng"
+      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/data/Eduskuntatalo-1_invalid.dng"
     }
   ],
   "metadata": {
@@ -11429,7 +11429,7 @@
   },
   "location": [
     {
-      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/data/Eduskuntatalo-1_valid.dng"
+      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/data/Eduskuntatalo-1_valid.dng"
     }
   ],
   "metadata": {
@@ -11461,7 +11461,7 @@
   },
   "location": [
     {
-      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/data/too-long-string-pdf-a.pdf"
+      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/data/too-long-string-pdf-a.pdf"
     }
   ],
   "metadata": {
@@ -11484,7 +11484,7 @@
   },
   "location": [
     {
-      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/cinepak_lpcm8.mov.mkv"
+      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/cinepak_lpcm8.mov.mkv"
     }
   ],
   "metadata": {
@@ -11550,7 +11550,7 @@
   },
   "location": [
     {
-      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/dv_lpcm8.mov.mkv"
+      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/dv_lpcm8.mov.mkv"
     }
   ],
   "metadata": {
@@ -11616,7 +11616,7 @@
   },
   "location": [
     {
-      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/h264_aac.mov.mkv"
+      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/h264_aac.mov.mkv"
     }
   ],
   "metadata": {
@@ -11682,7 +11682,7 @@
   },
   "location": [
     {
-      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/h264_aac_no_ftyp_atom.mov.mkv"
+      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/h264_aac_no_ftyp_atom.mov.mkv"
     }
   ],
   "metadata": {
@@ -11748,7 +11748,7 @@
   },
   "location": [
     {
-      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/h265_aac.mov.mkv"
+      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/h265_aac.mov.mkv"
     }
   ],
   "metadata": {
@@ -11814,7 +11814,7 @@
   },
   "location": [
     {
-      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/prores_lpcm8.mov.mkv"
+      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/prores_lpcm8.mov.mkv"
     }
   ],
   "metadata": {
@@ -11880,7 +11880,7 @@
   },
   "location": [
     {
-      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/wma7.wma.wav"
+      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/wma7.wma.wav"
     }
   ],
   "metadata": {
@@ -11914,7 +11914,7 @@
   },
   "location": [
     {
-      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/corpus/knowledge-base-data/migrated/wma9.wma.wav"
+      "corpus": "https://github.com/Digital-Preservation-Finland/knowledge-base-data/blob/master/migrated/wma9.wma.wav"
     }
   ],
   "metadata": {
