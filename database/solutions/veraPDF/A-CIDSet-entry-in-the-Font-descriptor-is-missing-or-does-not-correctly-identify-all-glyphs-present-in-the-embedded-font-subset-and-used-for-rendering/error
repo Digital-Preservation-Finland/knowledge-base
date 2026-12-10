@@ -12,6 +12,8 @@
   "errorMessage": "A CIDSet entry in the Font descriptor is missing or does not correctly identify all glyphs present in the embedded font subset and used for rendering",
   "type": "",
   "outputExample": [],
-  "notes": "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added.",
+  "notes": [
+    "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."
+  ],
   "@id": "e19a3737-f27f-4046-9f43-4bae5ed2f265"
 }

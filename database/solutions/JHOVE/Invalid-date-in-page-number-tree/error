@@ -12,6 +12,8 @@
   "errorMessage": "Invalid date in page number tree",
   "type": "",
   "outputExample": [],
-  "notes": "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added.",
+  "notes": [
+    "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."
+  ],
   "@id": "8f548d12-ad6f-4130-a8d1-97fa57b43c65"
 }

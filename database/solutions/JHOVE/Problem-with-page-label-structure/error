@@ -11,6 +11,8 @@
   "errorMessage": "Problem with page label structure",
   "type": "",
   "outputExample": [],
-  "notes": "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added.",
+  "notes": [
+    "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."
+  ],
   "@id": "eaed69e9-8246-4e6f-9eb6-ae66e5477281"
 }

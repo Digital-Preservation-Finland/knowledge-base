@@ -10,6 +10,8 @@
   "errorMessage": "SAXParseException: Element type .* must be declared",
   "type": "",
   "outputExample": [],
-  "notes": "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added.",
+  "notes": [
+    "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."
+  ],
   "@id": "1f3e98f8-afb5-4cb3-85b4-c054306d362b"
 }

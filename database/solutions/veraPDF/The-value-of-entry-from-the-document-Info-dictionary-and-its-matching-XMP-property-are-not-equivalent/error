@@ -13,6 +13,8 @@
   "errorMessage": "The value of .* entry from the document Info dictionary and its matching XMP property .* are not equivalent",
   "type": "",
   "outputExample": [],
-  "notes": "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added.",
+  "notes": [
+    "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."
+  ],
   "@id": "02d4299d-d05f-4cde-8703-095e2bed2d0a"
 }

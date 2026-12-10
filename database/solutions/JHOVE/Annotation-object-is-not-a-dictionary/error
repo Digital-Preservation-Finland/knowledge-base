@@ -11,6 +11,8 @@
   "errorMessage": "Annotation object is not a dictionary",
   "type": "",
   "outputExample": [],
-  "notes": "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added.",
+  "notes": [
+    "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."
+  ],
   "@id": "0c63dc4a-0b25-4cf2-a70c-b9e4d3ed1095"
 }

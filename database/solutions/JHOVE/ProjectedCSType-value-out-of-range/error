@@ -10,6 +10,8 @@
   "errorMessage": "ProjectedCSType value out of range",
   "type": "",
   "outputExample": [],
-  "notes": "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added.",
+  "notes": [
+    "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."
+  ],
   "@id": "92a5c040-4a2d-4cae-b28a-272f48aac05f"
 }

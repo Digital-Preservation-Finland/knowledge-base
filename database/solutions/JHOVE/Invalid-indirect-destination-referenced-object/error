@@ -13,6 +13,8 @@
   "errorMessage": "Invalid indirect destination - referenced object '",
   "type": "",
   "outputExample": [],
-  "notes": "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added.",
+  "notes": [
+    "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."
+  ],
   "@id": "1c37b3fb-ac3c-4562-b9cb-051c6c86c9f4"
 }

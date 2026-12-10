@@ -12,6 +12,8 @@
   "errorMessage": "Annotation.s color (C present = true) or interior color (IC present = false) is used without specifying RGB-based destination output profile",
   "type": "",
   "outputExample": [],
-  "notes": "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added.",
+  "notes": [
+    "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."
+  ],
   "@id": "879bd6ef-1023-4462-802e-e91a329454ac"
 }

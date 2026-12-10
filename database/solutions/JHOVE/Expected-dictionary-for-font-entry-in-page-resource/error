@@ -10,6 +10,8 @@
   "errorMessage": "Expected dictionary for font entry in page resource",
   "type": "",
   "outputExample": [],
-  "notes": "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added.",
+  "notes": [
+    "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."
+  ],
   "@id": "3e62e8f1-f7e1-4c4d-a1dd-5cdd00fb0e78"
 }

@@ -10,6 +10,8 @@
   "errorMessage": "SAXParseException: The content of element type ..html.. must match ..(head,body)..",
   "type": "",
   "outputExample": [],
-  "notes": "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added.",
+  "notes": [
+    "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."
+  ],
   "@id": "5db20d59-c29a-4fb7-8c30-d4dcd081480b"
 }

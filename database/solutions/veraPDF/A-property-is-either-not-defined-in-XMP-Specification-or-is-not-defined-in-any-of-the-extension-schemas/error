@@ -13,6 +13,8 @@
   "errorMessage": "A property is either not defined in XMP Specification, or is not defined in any of the extension schemas",
   "type": "",
   "outputExample": [],
-  "notes": "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added.",
+  "notes": [
+    "Output over 500 lines has been removed (the output was $len lines). Check manually by running (the) file with the validator. Shorter output should be added."
+  ],
   "@id": "6f19f90d-f9a3-400c-8e29-1ef6a9f5c167"
 }
