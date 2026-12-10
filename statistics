@@ -236,7 +236,7 @@
       1     194    1927 database/solutions/Ghostscript/stack-underflow/error
       1     171    3265 database/solutions/Ghostscript/startxref-offset-invalid/error
       1     197    2505 database/solutions/Ghostscript/text-operator-outside-text-block/error
-      1     111    1166 database/solutions/Ghostscript/The-file-was-produced-by-macOS-Versio-Build-G-Quartz-PDFContext/error
+      1     116    1201 database/solutions/Ghostscript/The-file-was-produced-by-macOS-Versio-Build-G-Quartz-PDFContext/error
       1      19     489 database/solutions/Ghostscript/The-file-was-produced-by-n-Adobe-PSL-e-for-Canonu/error
       1     208    2453 database/solutions/Ghostscript/There-was-an-error-in-an-annotation/error
       1     884   10241 database/solutions/Ghostscript/The-string-data-prameter-for-a-Indexed-colour-space-lookup-is-too-short/error
