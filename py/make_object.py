@@ -1,4 +1,4 @@
-"""Create empty knowledge base object based on a schema that is read from
+"""Create blank knowledge base object based from a schema that is read from
 standard input. An identifier is assigned to the newly created object."""
 
 from json import load, dumps
