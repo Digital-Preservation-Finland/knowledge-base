@@ -1,0 +1,83 @@
+.. _92a5c040-4a2d-4cae-b28a-272f48aac05f:
+
+==================================
+ProjectedCSType value out of range
+==================================
+
+.. contents::
+   :depth: 2
+
+--------------
+Classification
+--------------
+
+.. list-table::
+   :align: center
+
+   * - **Validator**
+     - **Validator version**
+     - **Error message type**
+   * - JHOVE
+     - 1.32.1
+     - 
+
+
+.. list-table::
+   :align: center
+
+   * - **File format**
+     - **Version**
+     - **Documentation**
+     - **Description**
+     - **Source**
+   * - image/tiff
+     - 1.1
+     - `libgeotiff <https://github.com/OSGeo/libgeotiff>`__
+     - 
+     - :ref:`corpus <corpus/file/6adc1ec3-16fd-480c-b742-16c8842b74cf>`
+
+--------
+Analyses
+--------
+
+No investigations yet.
+
+.. note::
+
+	To help, share and save knowledge about fixing validation errors, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+
+------------------
+Possible solutions
+------------------
+.. contents::
+   :local:
+
+No remediation determined. All solutions are listed :ref:`here <solutions-list>`.
+
+.. note::
+
+	To update or provide a solution, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+--------------
+Output example
+--------------
+
+
+
+
+------------------
+Notes on the error
+------------------
+
+Output over 500 lines has been removed (the output was 803 lines). Check manually by running (the) file with the validator. Shorter output should be added.
+
+
+------------------------------
+Related errors by source files
+------------------------------
+
+::
+
+	JHOVE:	ProjectedCSType value out of range
+	JHOVE:	Unknown TIFF IFD tag
+
+Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.
