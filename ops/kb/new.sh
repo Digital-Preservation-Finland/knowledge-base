@@ -21,11 +21,13 @@ Available commands to print objects are:
 }
 
 
-while test -n "$@" ; do
-case $1 in
+test -z "$*" && helppi
+
+while test -n "$*" ; do
+case "$1" in
 	"error")
 		python py/make_object.py < schemas/latest/error.schema.ld.json | jq
-		shift ; continue
+		shift
 		;;
 		
 	"analysis")

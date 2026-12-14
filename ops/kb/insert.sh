@@ -22,8 +22,8 @@ Command arguments:
 	exit 1
 }
 
-invalid_error_dir() {
-	echo "Path $1 is not directory"
+error_print() {
+	echo "$1" >&2
 	exit 1
 }
 
@@ -35,32 +35,37 @@ mkerror_dir() {
 }
 
 file_exists() {
-	echo "File $1 exists:" >&2
+	echo "File '$1' exists:" >&2
 	cat "$1" >&2
 	exit 1
 }
 
-while test -n "$@" ; do
+test -z "$*" && helppi
+
+while test -n "$*" ; do
 case "$1" in
-	"--error")
-		test -d "database/solutions/$2" || invalid_error_dir "$1"
+	"error")
+		test -z "$2" && error_print "Missing validator"
+		test -z "$3" && error_print "Missing error message"
+		test -d "database/solutions/$2" || error_print "Not a directory: database/solutions/$2"
 
 		errorDir=$(mkerror_dir "${2}" "${3}")
 		echo "Warning: adding blank error" >&2 
-		sh ops/kb/new.sh --error > "${errorDir}/error"
+		sh ops/kb/new.sh error > "${errorDir}/error"
 		shift 3
 		;;
 		
-	"--analysis")
-		test -d "$2" || invalid_error_dir "$2"
+	"analysis")
+		test -d "$2" || error_print "Missing error directory"
 		test -f "$2/analysis" && file_exists "$2/analysis"
-		sh ops/kb/new.sh --analysis > "$2"/analysis && \
+
+		sh ops/kb/new.sh analysis > "$2"/analysis && \
 			echo "Created blank analysis to $2/analysis" && cat "$2/analysis"
 		shift 2
 		;;
 
-	"--repair")
-		sh ops/kb/new.sh --repair >> database/repair.objects && \
+	"repair")
+		sh ops/kb/new.sh repair >> database/repair.objects && \
 			echo "Added blank repair object database/repair.objects" 
 		shift
 		;;
