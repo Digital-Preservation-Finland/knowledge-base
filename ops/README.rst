@@ -79,10 +79,12 @@ Propose solutions.
 Migrate preliminary errors
 --------------------------
 
+See `error accumulation documentation`_.
+
 This operation is a batch process of the `Define error for querying`_ operation when migrating multiple errors from multiple files from e.g. a corpus. Preliminary errors are error objects without the ``errorMessage`` value set.
 
 1. Preliminary errors are listed in ``database/solutions/<validator>/pre``.
-2. List unique errors from preliminary errors to a list file: ``database/solutions/<validator>/list``. Mark inconsistent sections in the middle of the error lookup string with appropriate regular expressions.
+2. List unique errors from preliminary errors to a list file: ``database/solutions/<validator>/select``. Mark inconsistent sections in the middle of the error lookup string with appropriate regular expressions.
 3. Check new error definition against already defined errors:
 
   - Test with simple query for any published entries (for the validator).
@@ -98,7 +100,7 @@ This operation is a batch process of the `Define error for querying`_ operation 
   - Create index directory for the error and analysis objects.
   - Combining the files of the same error can be done from preliminary error objects but not straight from defined errors. See `Define error for querying`_.
 
-- Newly defined error query should match at least one entry in ``database/solutions/<validator>/list``.
+- Newly defined error query should match at least one entry in ``database/solutions/<validator>/select``.
 
 Write articles
 --------------
@@ -112,6 +114,14 @@ Write documentation **on errors**:
   - List other error messages that rise from the files for cross-checking summary.
 
 - List validator versions
+
+Create objects
+--------------
+
+Knowledge base tools create blank JSON objects from appropriate schemas and may insert the objects to right locations. Unique object identifier is added to each object.
+
+- Create new object: ``ops/kb/new.sh``
+- Insert error, analysis or repair object: ``ops/kb/insert.sh``
 
 -----------------
 Corpus operations
@@ -179,3 +189,5 @@ Wonderful matters
 
 - How to index analyses and repairs?
 
+
+.. _error accumulation documentation: ops/kb/errors/README.rst
