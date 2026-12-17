@@ -350,7 +350,7 @@ invalid__only_one_root_element.json
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/b65b3be8-4a57-48ca-a1e2-8286a6d3b18e>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/b65b3be8-4a57-48ca-a1e2-8286a6d3b18e>`
 
 
 ----
@@ -673,84 +673,7 @@ invalid__empty.json
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -846,8 +769,7 @@ invalid_97-2003_missing_data.doc
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/73063343-524a-43b4-b159-958e246a779e>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/73063343-524a-43b4-b159-958e246a779e>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/73063343-524a-43b4-b159-958e246a779e>`
 
 
 ----
@@ -887,84 +809,7 @@ invalid__empty.doc
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -1349,8 +1194,7 @@ invalid__jpeg2000_wrong_signature.mxf
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/475d76f1-4fb0-478d-a61c-b9dc4b0b1e4e>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/475d76f1-4fb0-478d-a61c-b9dc4b0b1e4e>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/475d76f1-4fb0-478d-a61c-b9dc4b0b1e4e>`
 
 
 ----
@@ -1413,7 +1257,7 @@ invalid_1.2_wrong_version.pdf
 **Error messages:**
 
 * :ref:`libmagic 5.39 <libmagic-5.39-file-scraper/6bba2836-c52f-474e-851e-2b2c10090a02>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/6bba2836-c52f-474e-851e-2b2c10090a02>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/6bba2836-c52f-474e-851e-2b2c10090a02>`
 
 
 ----
@@ -1454,7 +1298,7 @@ invalid_1.3_wrong_version.pdf
 **Error messages:**
 
 * :ref:`libmagic 5.39 <libmagic-5.39-file-scraper/4c56c763-9ddc-4dfe-b332-081f001e1ba2>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/4c56c763-9ddc-4dfe-b332-081f001e1ba2>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/4c56c763-9ddc-4dfe-b332-081f001e1ba2>`
 
 
 ----
@@ -1498,7 +1342,7 @@ invalid_1.5_wrong_version.pdf
 **Error messages:**
 
 * :ref:`libmagic 5.39 <libmagic-5.39-file-scraper/fd6c78df-033c-4219-95d9-bbae3e81923c>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/fd6c78df-033c-4219-95d9-bbae3e81923c>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/fd6c78df-033c-4219-95d9-bbae3e81923c>`
 
 
 ----
@@ -1539,7 +1383,7 @@ invalid_1.6_wrong_version.pdf
 **Error messages:**
 
 * :ref:`libmagic 5.39 <libmagic-5.39-file-scraper/a0a4209a-239f-4cc7-9dd9-1f3f9b6bf624>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/a0a4209a-239f-4cc7-9dd9-1f3f9b6bf624>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/a0a4209a-239f-4cc7-9dd9-1f3f9b6bf624>`
 
 
 ----
@@ -1580,7 +1424,7 @@ invalid_1.7_wrong_version.pdf
 **Error messages:**
 
 * :ref:`libmagic 5.39 <libmagic-5.39-file-scraper/8380bd21-7ffb-4588-91f4-5eee469ee826>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/8380bd21-7ffb-4588-91f4-5eee469ee826>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/8380bd21-7ffb-4588-91f4-5eee469ee826>`
 
 
 ----
@@ -2618,7 +2462,7 @@ invalid_A-1a_wrong_version.pdf
 **Error messages:**
 
 * :ref:`JHOVE 1.32.1 <JHOVE-1.32.1-file-scraper/b22c925e-7e20-42f0-a2bb-04cdc0c10388>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/b22c925e-7e20-42f0-a2bb-04cdc0c10388>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/b22c925e-7e20-42f0-a2bb-04cdc0c10388>`
 * :ref:`libmagic 5.39 <libmagic-5.39-file-scraper/b22c925e-7e20-42f0-a2bb-04cdc0c10388>`
 
 
@@ -3028,7 +2872,7 @@ invalid_A-2b_wrong_version.pdf
 **Error messages:**
 
 * :ref:`JHOVE 1.32.1 <JHOVE-1.32.1-file-scraper/605fba04-371d-4de8-a1cc-a07bd4c80660>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/605fba04-371d-4de8-a1cc-a07bd4c80660>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/605fba04-371d-4de8-a1cc-a07bd4c80660>`
 * :ref:`libmagic 5.39 <libmagic-5.39-file-scraper/605fba04-371d-4de8-a1cc-a07bd4c80660>`
 * :ref:`veraPDF 1.30.4 <veraPDF-1.30.4-file-scraper/605fba04-371d-4de8-a1cc-a07bd4c80660>`
 
@@ -3319,7 +3163,7 @@ invalid_A-3b_wrong_version.pdf
 **Error messages:**
 
 * :ref:`JHOVE 1.32.1 <JHOVE-1.32.1-file-scraper/467e9ad2-a091-4af1-b364-fee4ce6fa320>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/467e9ad2-a091-4af1-b364-fee4ce6fa320>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/467e9ad2-a091-4af1-b364-fee4ce6fa320>`
 * :ref:`libmagic 5.39 <libmagic-5.39-file-scraper/467e9ad2-a091-4af1-b364-fee4ce6fa320>`
 * :ref:`veraPDF 1.30.4 <veraPDF-1.30.4-file-scraper/467e9ad2-a091-4af1-b364-fee4ce6fa320>`
 
@@ -3445,84 +3289,7 @@ invalid__empty.pdf
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -3615,8 +3382,7 @@ invalid_8X_missing_data.xls
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/ce7338fd-ca45-4a3c-b2ce-bc26643bbb42>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/ce7338fd-ca45-4a3c-b2ce-bc26643bbb42>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/ce7338fd-ca45-4a3c-b2ce-bc26643bbb42>`
 
 
 ----
@@ -3656,84 +3422,7 @@ invalid__empty.xls
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -3840,8 +3529,7 @@ invalid_97-2003_missing_data.ppt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/fa89ee6f-33a6-4c9b-80bf-726d4c6f647b>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/fa89ee6f-33a6-4c9b-80bf-726d4c6f647b>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/fa89ee6f-33a6-4c9b-80bf-726d4c6f647b>`
 
 
 ----
@@ -3881,84 +3569,7 @@ invalid__empty.ppt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -4176,7 +3787,7 @@ invalid_1.2_corrupted.odf
 **Error messages:**
 
 * :ref:`libreoffice 24.8.2.1 <libreoffice-24.8.2.1-file-scraper/ca422367-f71a-46d0-8c76-1bd482a83c6c>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/ca422367-f71a-46d0-8c76-1bd482a83c6c>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/ca422367-f71a-46d0-8c76-1bd482a83c6c>`
 
 
 ----
@@ -4217,8 +3828,7 @@ invalid_1.2_missing_data.odf
 **Error messages:**
 
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-corpus/file/489a6094-91f4-4bc8-8f68-9b8c375560e2>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/489a6094-91f4-4bc8-8f68-9b8c375560e2>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/489a6094-91f4-4bc8-8f68-9b8c375560e2>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/489a6094-91f4-4bc8-8f68-9b8c375560e2>`
 
 
 ----
@@ -4259,7 +3869,7 @@ invalid_1.4_corrupted.odf
 **Error messages:**
 
 * :ref:`libreoffice 24.8.2.1 <libreoffice-24.8.2.1-corpus/file/01b29796-ff3b-48d3-9413-7c3552545fe1>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/01b29796-ff3b-48d3-9413-7c3552545fe1>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/01b29796-ff3b-48d3-9413-7c3552545fe1>`
 
 
 ----
@@ -4300,8 +3910,7 @@ invalid_1.4_missing_data.odf
 **Error messages:**
 
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-corpus/file/560f4006-ef62-47a5-9862-9a390c435b6b>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/560f4006-ef62-47a5-9862-9a390c435b6b>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/560f4006-ef62-47a5-9862-9a390c435b6b>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/560f4006-ef62-47a5-9862-9a390c435b6b>`
 
 
 ----
@@ -4341,84 +3950,7 @@ invalid__empty.odf
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -4719,8 +4251,7 @@ invalid_1.2_missing_data.odg
 **Error messages:**
 
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-corpus/file/a91f3402-337e-46cd-b542-9dc5eefc3fe2>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/a91f3402-337e-46cd-b542-9dc5eefc3fe2>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/a91f3402-337e-46cd-b542-9dc5eefc3fe2>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/a91f3402-337e-46cd-b542-9dc5eefc3fe2>`
 
 
 ----
@@ -4761,8 +4292,7 @@ invalid_1.4_missing_data.odg
 **Error messages:**
 
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-corpus/file/70487cd5-d9d3-4934-aa54-3954b555c866>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/70487cd5-d9d3-4934-aa54-3954b555c866>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/70487cd5-d9d3-4934-aa54-3954b555c866>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/70487cd5-d9d3-4934-aa54-3954b555c866>`
 
 
 ----
@@ -4802,84 +4332,7 @@ invalid__empty.odg
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -5180,8 +4633,7 @@ invalid_1.2_missing_data.odp
 **Error messages:**
 
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-corpus/file/703c816d-f54a-4d61-a42e-f7864f737ac3>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/703c816d-f54a-4d61-a42e-f7864f737ac3>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/703c816d-f54a-4d61-a42e-f7864f737ac3>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/703c816d-f54a-4d61-a42e-f7864f737ac3>`
 
 
 ----
@@ -5222,8 +4674,7 @@ invalid_1.4_missing_data.odp
 **Error messages:**
 
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-corpus/file/acae6498-c72e-461c-a09c-631ee0e9d2f5>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/acae6498-c72e-461c-a09c-631ee0e9d2f5>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/acae6498-c72e-461c-a09c-631ee0e9d2f5>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/acae6498-c72e-461c-a09c-631ee0e9d2f5>`
 
 
 ----
@@ -5263,84 +4714,7 @@ invalid__empty.odp
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -5641,8 +5015,7 @@ invalid_1.2_missing_data.ods
 **Error messages:**
 
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-corpus/file/847ff599-02b8-4b5e-acad-dbd19d6be508>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/847ff599-02b8-4b5e-acad-dbd19d6be508>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/847ff599-02b8-4b5e-acad-dbd19d6be508>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/847ff599-02b8-4b5e-acad-dbd19d6be508>`
 
 
 ----
@@ -5683,8 +5056,7 @@ invalid_1.4_missing_data.ods
 **Error messages:**
 
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-corpus/file/85c450c4-4983-4143-9057-a1b1c30c08c4>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/85c450c4-4983-4143-9057-a1b1c30c08c4>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/85c450c4-4983-4143-9057-a1b1c30c08c4>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/85c450c4-4983-4143-9057-a1b1c30c08c4>`
 
 
 ----
@@ -5724,84 +5096,7 @@ invalid__empty.ods
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -6102,8 +5397,7 @@ invalid_1.2_invalid_xml.odt
 **Error messages:**
 
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-file-scraper/23d70128-b0f7-443e-b628-a4417d04636d>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/23d70128-b0f7-443e-b628-a4417d04636d>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/23d70128-b0f7-443e-b628-a4417d04636d>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/23d70128-b0f7-443e-b628-a4417d04636d>`
 
 
 ----
@@ -6144,8 +5438,7 @@ invalid_1.2_missing_data.odt
 **Error messages:**
 
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-corpus/file/7493c970-dcf6-4f79-9aa5-e50976798669>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/7493c970-dcf6-4f79-9aa5-e50976798669>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/7493c970-dcf6-4f79-9aa5-e50976798669>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/7493c970-dcf6-4f79-9aa5-e50976798669>`
 
 
 ----
@@ -6186,8 +5479,7 @@ invalid_1.4_missing_data.odt
 **Error messages:**
 
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-corpus/file/de76b410-cbf9-42cc-9c15-f185c380eab6>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/de76b410-cbf9-42cc-9c15-f185c380eab6>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/de76b410-cbf9-42cc-9c15-f185c380eab6>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/de76b410-cbf9-42cc-9c15-f185c380eab6>`
 
 
 ----
@@ -6227,84 +5519,7 @@ invalid__empty.odt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -6437,8 +5652,7 @@ invalid_2007%20onwards_missing_data.pptx
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/6bc35440-424f-4ab6-ad16-b2eb3ee81255>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/6bc35440-424f-4ab6-ad16-b2eb3ee81255>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/6bc35440-424f-4ab6-ad16-b2eb3ee81255>`
 
 
 ----
@@ -6478,84 +5692,7 @@ invalid__empty.pptx
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -6688,8 +5825,7 @@ invalid_2007%20onwards_missing_data.xlsx
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/ffc27390-4b2b-4431-8da5-5a751f8c0c4a>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/ffc27390-4b2b-4431-8da5-5a751f8c0c4a>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/ffc27390-4b2b-4431-8da5-5a751f8c0c4a>`
 
 
 ----
@@ -6729,84 +5865,7 @@ invalid__empty.xlsx
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -7020,8 +6079,7 @@ invalid_2007%20onwards_missing_data.docx
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/842c1d4f-878a-404c-8dba-bce4f532ddb2>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/842c1d4f-878a-404c-8dba-bce4f532ddb2>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/842c1d4f-878a-404c-8dba-bce4f532ddb2>`
 
 
 ----
@@ -7061,84 +6119,7 @@ invalid__empty.docx
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -7189,8 +6170,7 @@ invalid__aac.ra
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/1ddb16d1-52a5-4357-b157-97fa4dc06e34>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/1ddb16d1-52a5-4357-b157-97fa4dc06e34>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/1ddb16d1-52a5-4357-b157-97fa4dc06e34>`
 
 
 ----
@@ -7230,8 +6210,7 @@ invalid__ac3.ra
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/088bb902-1fff-4e37-b1d7-6663986ef0d3>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/088bb902-1fff-4e37-b1d7-6663986ef0d3>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/088bb902-1fff-4e37-b1d7-6663986ef0d3>`
 
 
 ----
@@ -7458,8 +6437,7 @@ invalid_1.0_wrong_version.warc
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/afc6c651-7b4e-41ff-aba0-dd57ff0923f1>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/afc6c651-7b4e-41ff-aba0-dd57ff0923f1>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/afc6c651-7b4e-41ff-aba0-dd57ff0923f1>`
 
 
 ----
@@ -8024,84 +7002,7 @@ invalid__empty.warc
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -8141,84 +7042,7 @@ invalid__empty.warc.gz
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -8930,84 +7754,7 @@ invalid__empty.xhtml
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -9058,7 +7805,7 @@ invalid_2.0_invalid_version.siard
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/dd51bf21-e022-4d9d-b91c-8de7da1fafc4>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/dd51bf21-e022-4d9d-b91c-8de7da1fafc4>`
 
 
 ----
@@ -9265,8 +8012,7 @@ invalid_2.1.1_invalid_extension.zip
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/6c9b7f2c-5cf3-4f61-9eaa-b8679107766e>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/6c9b7f2c-5cf3-4f61-9eaa-b8679107766e>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/6c9b7f2c-5cf3-4f61-9eaa-b8679107766e>`
 
 
 ----
@@ -9518,84 +8264,7 @@ invalid__empty.por
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -9635,8 +8304,7 @@ invalid__wrong_spss_format.sav
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/d1f8698c-e599-45a9-9d5e-a3b952a632b9>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/d1f8698c-e599-45a9-9d5e-a3b952a632b9>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/d1f8698c-e599-45a9-9d5e-a3b952a632b9>`
 
 
 ----
@@ -9690,8 +8358,7 @@ invalid__bit_level_format.ac3
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/d486aacb-afeb-4cdb-880c-2086d12381ab>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/d486aacb-afeb-4cdb-880c-2086d12381ab>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/d486aacb-afeb-4cdb-880c-2086d12381ab>`
 
 
 ----
@@ -9846,8 +8513,7 @@ invalid__header_edited.flac
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/99b576cd-4ddb-45ba-b5d9-802fb9a88037>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/99b576cd-4ddb-45ba-b5d9-802fb9a88037>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/99b576cd-4ddb-45ba-b5d9-802fb9a88037>`
 
 
 ----
@@ -9960,84 +8626,7 @@ invalid__empty.m4a
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -10377,7 +8966,7 @@ invalid_1_missing_data.mp3
 
 * :ref:`ffmpeg 6.0 <ffmpeg-6.0-corpus/file/703c3532-6341-421a-b4b2-a2a3ab7fab89>`
 * :ref:`pymediainfo 7.0.1 <pymediainfo-7.0.1-corpus/file/703c3532-6341-421a-b4b2-a2a3ab7fab89>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/703c3532-6341-421a-b4b2-a2a3ab7fab89>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/703c3532-6341-421a-b4b2-a2a3ab7fab89>`
 
 
 ----
@@ -10417,84 +9006,7 @@ invalid__empty.mp3
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -11028,7 +9540,7 @@ invalid_2_bwf_data_bytes_missing.wav
 
 * :ref:`JHOVE 1.32.1 <JHOVE-1.32.1-corpus/file/406e5d9c-da24-479b-a38f-be6d9cb8603a>`
 * :ref:`pymediainfo 7.0.1 <pymediainfo-7.0.1-corpus/file/406e5d9c-da24-479b-a38f-be6d9cb8603a>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/406e5d9c-da24-479b-a38f-be6d9cb8603a>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/406e5d9c-da24-479b-a38f-be6d9cb8603a>`
 
 
 ----
@@ -11071,7 +9583,7 @@ invalid__data_bytes_missing.wav
 * :ref:`ffmpeg 6.0 <ffmpeg-6.0-corpus/file/5e601373-3d79-4d3c-bf18-621440677296>`
 * :ref:`JHOVE 1.32.1 <JHOVE-1.32.1-corpus/file/5e601373-3d79-4d3c-bf18-621440677296>`
 * :ref:`pymediainfo 7.0.1 <pymediainfo-7.0.1-corpus/file/5e601373-3d79-4d3c-bf18-621440677296>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/5e601373-3d79-4d3c-bf18-621440677296>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/5e601373-3d79-4d3c-bf18-621440677296>`
 
 
 ----
@@ -11111,84 +9623,7 @@ invalid__empty.wav
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -11231,7 +9666,7 @@ invalid__RIFF_edited.wav
 * :ref:`ffmpeg 6.0 <ffmpeg-6.0-corpus/file/7b474fe4-ceba-46c0-9605-583dd8b56783>`
 * :ref:`JHOVE 1.32.1 <JHOVE-1.32.1-corpus/file/7b474fe4-ceba-46c0-9605-583dd8b56783>`
 * :ref:`pymediainfo 7.0.1 <pymediainfo-7.0.1-corpus/file/7b474fe4-ceba-46c0-9605-583dd8b56783>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/7b474fe4-ceba-46c0-9605-583dd8b56783>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/7b474fe4-ceba-46c0-9605-583dd8b56783>`
 
 
 ----
@@ -11282,8 +9717,7 @@ invalid__unsupported_format.bmp
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/4cfb6860-53b5-430b-823a-18b5b8330968>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/4cfb6860-53b5-430b-823a-18b5b8330968>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/4cfb6860-53b5-430b-823a-18b5b8330968>`
 
 
 ----
@@ -11550,7 +9984,7 @@ invalid_1987a_broken_header.gif
 * :ref:`libmagic 5.39 <libmagic-5.39-corpus/file/8fbb8c2c-8c86-40ea-9343-cebe426e6309>`
 * :ref:`Pillow 11.3.0 <Pillow-11.3.0-corpus/file/8fbb8c2c-8c86-40ea-9343-cebe426e6309>`
 * :ref:`ImageMagick 6.9.13-61 <ImageMagick-6.9.13-61-corpus/file/8fbb8c2c-8c86-40ea-9343-cebe426e6309>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/8fbb8c2c-8c86-40ea-9343-cebe426e6309>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/8fbb8c2c-8c86-40ea-9343-cebe426e6309>`
 
 
 ----
@@ -11594,7 +10028,7 @@ invalid_1989a_broken_header.gif
 * :ref:`libmagic 5.39 <libmagic-5.39-corpus/file/b2c7ca67-2919-46d7-8d3c-86926605ef80>`
 * :ref:`Pillow 11.3.0 <Pillow-11.3.0-corpus/file/b2c7ca67-2919-46d7-8d3c-86926605ef80>`
 * :ref:`ImageMagick 6.9.13-61 <ImageMagick-6.9.13-61-corpus/file/b2c7ca67-2919-46d7-8d3c-86926605ef80>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/b2c7ca67-2919-46d7-8d3c-86926605ef80>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/b2c7ca67-2919-46d7-8d3c-86926605ef80>`
 
 
 ----
@@ -11637,84 +10071,7 @@ invalid__empty.gif
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -11946,84 +10303,7 @@ invalid__empty.jp2
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -12453,8 +10733,7 @@ invalid_1.01_no_start_marker.jpg
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/0fd43dd2-f2ff-4077-ad58-ffbfa82fd779>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/0fd43dd2-f2ff-4077-ad58-ffbfa82fd779>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/0fd43dd2-f2ff-4077-ad58-ffbfa82fd779>`
 
 
 ----
@@ -12494,84 +10773,7 @@ invalid__empty.jpg
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -12865,8 +11067,7 @@ invalid_1.2_wrong_header.png
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/f306998c-1942-47dd-a144-66d0b8c04967>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/f306998c-1942-47dd-a144-66d0b8c04967>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/f306998c-1942-47dd-a144-66d0b8c04967>`
 
 
 ----
@@ -12906,84 +11107,7 @@ invalid__empty.png
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -13733,8 +11857,7 @@ invalid_1.1_geotiff_wrong_byte_order.tif
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/45504c9c-26b0-428a-80a4-5fede1935f8c>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/45504c9c-26b0-428a-80a4-5fede1935f8c>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/45504c9c-26b0-428a-80a4-5fede1935f8c>`
 
 
 ----
@@ -13774,8 +11897,7 @@ invalid_6.0_wrong_byte_order.tif
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/8c545600-b8a8-4388-bbc4-8cc03081b96c>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/8c545600-b8a8-4388-bbc4-8cc03081b96c>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/8c545600-b8a8-4388-bbc4-8cc03081b96c>`
 
 
 ----
@@ -13815,84 +11937,7 @@ invalid__empty.tif
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -13943,8 +11988,7 @@ invalid__no_scraper_found.ico
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/93695f69-c07c-4699-ac87-3df0cf6b2453>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/93695f69-c07c-4699-ac87-3df0cf6b2453>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/93695f69-c07c-4699-ac87-3df0cf6b2453>`
 
 
 ----
@@ -14255,84 +12299,7 @@ invalid__empty.webp
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -14536,7 +12503,7 @@ Eduskuntatalo-1_invalid.dng
 
 * :ref:`ExifTool 13.10 <ExifTool-13.10-corpus/file/da4ba779-78ea-4f45-9d79-8e1a44f4b197>`
 * :ref:`JHOVE 1.32.1 <JHOVE-1.32.1-corpus/file/da4ba779-78ea-4f45-9d79-8e1a44f4b197>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/da4ba779-78ea-4f45-9d79-8e1a44f4b197>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/da4ba779-78ea-4f45-9d79-8e1a44f4b197>`
 
 
 ----
@@ -14579,84 +12546,7 @@ invalid__empty.dng
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -14951,84 +12841,7 @@ invalid__empty_file.dpx
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -15101,7 +12914,7 @@ invalid__missing_end_quote.csv
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/d835f26b-36b4-46cc-a537-0403a9dce14c>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/d835f26b-36b4-46cc-a537-0403a9dce14c>`
 
 
 ----
@@ -15484,84 +13297,7 @@ invalid__empty.csv
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -15613,7 +13349,7 @@ invalid_3.2_unsupported_version.html
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/1c3acd6f-7783-4047-8473-33da34ec33ca>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/1c3acd6f-7783-4047-8473-33da34ec33ca>`
 
 
 ----
@@ -15907,7 +13643,7 @@ invalid_4.01_nodoctype.html
 
 * :ref:`JHOVE 1.32.1 <JHOVE-1.32.1-file-scraper/65e97681-3a6c-4416-b4ff-b501a4f8a06b>`
 * :ref:`Validator.nu 20.6.30 <Validator.nu-20.6.30-file-scraper/65e97681-3a6c-4416-b4ff-b501a4f8a06b>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/65e97681-3a6c-4416-b4ff-b501a4f8a06b>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/65e97681-3a6c-4416-b4ff-b501a4f8a06b>`
 
 
 ----
@@ -15950,7 +13686,7 @@ invalid_5_nodoctype.html
 
 * :ref:`JHOVE 1.32.1 <JHOVE-1.32.1-file-scraper/fa318d1f-0d26-40a3-b35c-16b979943a72>`
 * :ref:`Validator.nu 20.6.30 <Validator.nu-20.6.30-file-scraper/fa318d1f-0d26-40a3-b35c-16b979943a72>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/fa318d1f-0d26-40a3-b35c-16b979943a72>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/fa318d1f-0d26-40a3-b35c-16b979943a72>`
 
 
 ----
@@ -15990,84 +13726,7 @@ invalid__empty.html
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -16119,7 +13778,7 @@ invalid__unknown_encoding_cp437.txt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/23eef253-7589-4d14-ab9e-9a6bf1d4bde4>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/23eef253-7589-4d14-ab9e-9a6bf1d4bde4>`
 
 
 ----
@@ -16602,8 +14261,7 @@ invalid__binary_data.txt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/0609ddb4-0588-45e2-b549-f561f2a56e97>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/0609ddb4-0588-45e2-b549-f561f2a56e97>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/0609ddb4-0588-45e2-b549-f561f2a56e97>`
 
 
 ----
@@ -16643,8 +14301,7 @@ invalid__control_character.txt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/cc704d60-34e6-48da-8722-ea7371d188e4>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/cc704d60-34e6-48da-8722-ea7371d188e4>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/cc704d60-34e6-48da-8722-ea7371d188e4>`
 
 
 ----
@@ -16684,84 +14341,7 @@ invalid__empty.txt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -16801,8 +14381,7 @@ invalid__utf8_just_c3.txt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/088de619-1a93-41e8-b138-26b291ffa7f7>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/088de619-1a93-41e8-b138-26b291ffa7f7>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/088de619-1a93-41e8-b138-26b291ffa7f7>`
 
 
 ----
@@ -16842,8 +14421,7 @@ valid__utf16be_multibyte.txt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/118ce794-2442-44db-b946-7485b6f67d4d>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/118ce794-2442-44db-b946-7485b6f67d4d>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/118ce794-2442-44db-b946-7485b6f67d4d>`
 
 
 ----
@@ -16883,8 +14461,7 @@ valid__utf16be_without_bom.txt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/2e0d9fa9-632f-41a9-a33b-0cc8523005d5>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/2e0d9fa9-632f-41a9-a33b-0cc8523005d5>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/2e0d9fa9-632f-41a9-a33b-0cc8523005d5>`
 
 
 ----
@@ -16924,8 +14501,7 @@ valid__utf16le_multibyte.txt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/8550399d-f7d2-427e-a587-ed5754c2062b>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/8550399d-f7d2-427e-a587-ed5754c2062b>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/8550399d-f7d2-427e-a587-ed5754c2062b>`
 
 
 ----
@@ -16965,8 +14541,7 @@ valid__utf16le_without_bom.txt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/a0d79f72-8dc3-46b5-a329-12d68de5f10c>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/a0d79f72-8dc3-46b5-a329-12d68de5f10c>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/a0d79f72-8dc3-46b5-a329-12d68de5f10c>`
 
 
 ----
@@ -17006,8 +14581,7 @@ valid__utf32be_without_bom.txt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/f9c567aa-36aa-419d-8c22-790e309d9b22>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/f9c567aa-36aa-419d-8c22-790e309d9b22>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/f9c567aa-36aa-419d-8c22-790e309d9b22>`
 
 
 ----
@@ -17047,8 +14621,7 @@ valid__utf32le_without_bom.txt
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/1b5b311e-7f13-4aa4-9e7c-855fe4487c48>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/1b5b311e-7f13-4aa4-9e7c-855fe4487c48>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/1b5b311e-7f13-4aa4-9e7c-855fe4487c48>`
 
 
 ----
@@ -17306,7 +14879,6 @@ invalid_1.0_incorrect_encoding.xml
 **Error messages:**
 
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-file-scraper/0a7c133f-07fe-4d8b-b162-c90513ffaec3>`
-* :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-file-scraper/0a7c133f-07fe-4d8b-b162-c90513ffaec3>`
 
 
 ----
@@ -17471,8 +15043,7 @@ invalid_1.0_unknown_encoding.xml
 **Error messages:**
 
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-corpus/file/45f588ed-07f9-40f8-b3bb-632ea2758897>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/45f588ed-07f9-40f8-b3bb-632ea2758897>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/45f588ed-07f9-40f8-b3bb-632ea2758897>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/45f588ed-07f9-40f8-b3bb-632ea2758897>`
 * :ref:`lxml 4.6.5.0 <lxml-4.6.5.0-corpus/file/45f588ed-07f9-40f8-b3bb-632ea2758897>`
 
 
@@ -18605,84 +16176,7 @@ invalid__empty.xml
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -18945,84 +16439,7 @@ invalid__empty.dv
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -19158,84 +16575,7 @@ invalid__empty.mpg
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -19628,84 +16968,7 @@ invalid__empty.ts
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -19759,7 +17022,7 @@ invalid__missing_data.ts
 
 * :ref:`ffmpeg 6.0 <ffmpeg-6.0-corpus/file/5a9a84c1-c73f-4051-98c8-92772cc30863>`
 * :ref:`pymediainfo 7.0.1 <pymediainfo-7.0.1-corpus/file/5a9a84c1-c73f-4051-98c8-92772cc30863>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/5a9a84c1-c73f-4051-98c8-92772cc30863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/5a9a84c1-c73f-4051-98c8-92772cc30863>`
 
 
 ----
@@ -19799,8 +17062,7 @@ invalid__missing_sync_byte.ts
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/612abb51-f6b3-40d7-8b22-f484d2668d57>`
-* :ref:`file-scraper 3 <file-scraper-3-corpus/file/612abb51-f6b3-40d7-8b22-f484d2668d57>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-corpus/file/612abb51-f6b3-40d7-8b22-f484d2668d57>`
 
 
 ----
@@ -20308,84 +17570,7 @@ invalid__empty.mp4
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -20668,84 +17853,7 @@ invalid_1_empty.m1v
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -20785,84 +17893,7 @@ invalid_2_empty.m2v
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----
@@ -22470,84 +19501,7 @@ invalid__empty.mkv
 
 **Error messages:**
 
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
-* :ref:`file-scraper 3 <file-scraper-3-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
+* :ref:`file-scraper 3.3.0 <file-scraper-3.3.0-file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863>`
 
 
 ----

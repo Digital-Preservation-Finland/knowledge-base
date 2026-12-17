@@ -55,7 +55,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -72,7 +74,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -88,7 +92,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -104,7 +110,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -121,7 +129,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -137,7 +147,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -154,7 +166,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -186,7 +200,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -203,7 +219,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -305,7 +323,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -409,7 +429,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -588,7 +610,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -698,7 +722,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -818,7 +844,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -954,7 +982,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1141,7 +1171,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1330,7 +1362,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1379,7 +1413,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1396,7 +1432,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1412,7 +1450,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1429,7 +1469,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1445,7 +1487,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1462,7 +1506,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1478,7 +1524,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1495,7 +1543,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1511,7 +1561,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1528,7 +1580,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1560,7 +1614,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1592,7 +1648,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1609,7 +1667,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1657,7 +1717,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1689,7 +1751,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1706,7 +1770,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1722,7 +1788,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1739,7 +1807,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1787,7 +1857,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1804,7 +1876,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1868,7 +1942,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1885,7 +1961,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1901,7 +1979,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1918,7 +1998,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1966,7 +2048,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -1983,7 +2067,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2047,7 +2133,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2064,7 +2152,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2080,7 +2170,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2097,7 +2189,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2145,7 +2239,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2162,7 +2258,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2226,7 +2324,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2243,7 +2343,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2259,7 +2361,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2276,7 +2380,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2324,7 +2430,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2341,7 +2449,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2373,7 +2483,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2390,7 +2502,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2454,7 +2568,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2471,7 +2587,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2487,7 +2605,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2504,7 +2624,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2536,7 +2658,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2553,7 +2677,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2569,7 +2695,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2586,7 +2714,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2618,7 +2748,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2635,7 +2767,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2651,7 +2785,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2668,7 +2804,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2700,7 +2838,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2717,7 +2857,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2733,7 +2875,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2750,7 +2894,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2766,7 +2912,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2783,7 +2931,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2799,7 +2949,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2816,7 +2968,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2976,7 +3130,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -2993,7 +3149,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3025,7 +3183,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3042,7 +3202,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3058,7 +3220,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3075,7 +3239,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3165,7 +3331,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3182,7 +3350,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3198,7 +3368,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3215,7 +3387,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3232,7 +3406,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3282,7 +3458,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3299,7 +3477,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3315,7 +3495,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3332,7 +3514,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3348,7 +3532,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3365,7 +3551,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3397,7 +3585,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3414,7 +3604,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3430,7 +3622,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3447,7 +3641,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3497,7 +3693,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3545,7 +3743,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3562,7 +3762,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3647,7 +3849,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3751,7 +3955,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3767,7 +3973,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3784,7 +3992,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3871,7 +4081,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3887,7 +4099,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3904,7 +4118,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -3989,7 +4205,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4127,7 +4345,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4196,7 +4416,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4213,7 +4435,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4282,7 +4506,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4299,7 +4525,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4421,7 +4649,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4438,7 +4668,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4470,7 +4702,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4487,7 +4721,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4641,7 +4877,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4658,7 +4896,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4674,7 +4914,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4691,7 +4933,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4744,7 +4988,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4761,7 +5007,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4900,7 +5148,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4917,7 +5167,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4933,7 +5185,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4950,7 +5204,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4966,7 +5222,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4983,7 +5241,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -4999,7 +5259,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5016,7 +5278,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5230,7 +5494,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5247,7 +5513,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5332,7 +5600,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5349,7 +5619,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5365,7 +5637,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5382,7 +5656,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5398,7 +5674,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5415,7 +5693,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5487,7 +5767,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5558,7 +5840,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5574,7 +5858,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5591,7 +5877,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5607,7 +5895,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5624,7 +5914,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5640,7 +5932,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5657,7 +5951,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5673,7 +5969,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5690,7 +5988,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5706,7 +6006,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5722,7 +6024,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5739,7 +6043,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5755,7 +6061,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5772,7 +6080,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5788,7 +6098,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5805,7 +6117,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5821,7 +6135,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5838,7 +6154,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5854,7 +6172,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5871,7 +6191,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5887,7 +6209,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5904,7 +6228,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5920,7 +6246,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -5937,7 +6265,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6155,7 +6485,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6171,7 +6503,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6247,7 +6581,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6264,7 +6600,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6402,7 +6740,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6419,7 +6759,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6451,7 +6793,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6468,7 +6812,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6484,7 +6830,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6501,7 +6849,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6551,7 +6901,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6567,7 +6919,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6584,7 +6938,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6600,7 +6956,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6617,7 +6975,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6688,7 +7048,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6705,7 +7067,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6737,7 +7101,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6754,7 +7120,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6820,7 +7188,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6837,7 +7207,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.3.0",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
@@ -6921,7 +7293,9 @@
   ],
   "analyses": [],
   "validator": "file-scraper",
-  "validatorVersion": "3.2.3",
+  "validatorVersion": [
+    "3.3.0"
+  ],
   "errorMessage": "",
   "type": "",
   "outputExample": [
