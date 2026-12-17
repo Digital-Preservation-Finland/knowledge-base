@@ -1,6 +1,6 @@
 {
   "@id": "file-scraper/e4d430d9-9f81-479c-b5d6-0069a1bf5863",
-  "source": "corpus/format/a2945e3e-e9b3-48f3-af65-4f03a467be34",
+  "source": "a037e548-7381-4504-8126-93418d628c85",
   "wellFormed": false,
   "description": "",
   "checksum": {
@@ -121,6 +121,9 @@
     },
     {
       "corpus": "https://github.com/Digital-Preservation-Finland/file-scraper/blob/master/tests/data/video_MP2T/invalid__empty.ts"
+    },
+    {
+      "corpus": "https://github.com/Digital-Preservation-Finland/file-scraper/blob/master/tests/data/application_json/invalid__empty.json"
     }
   ],
   "metadata": {

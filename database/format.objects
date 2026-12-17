@@ -1336,3 +1336,10 @@
   "description": "",
   "specification": []
 }
+{
+  "@id": "a037e548-7381-4504-8126-93418d628c85",
+  "fileFormat": "inode/x-empty",
+  "version": "(:unap)",
+  "description": "Empty file; file size is 0",
+  "specification": []
+}
