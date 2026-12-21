@@ -68,13 +68,9 @@ file-scraper
  - :ref:`1a381278-7e17-4116-81fd-07885bb08d44`
  - :ref:`23f13567-5b33-4bb2-a192-5c17365f685f`
  - :ref:`32b73db0-57ed-402d-aec8-9d73be837465`
- - :ref:`390958d4-3ad0-4d21-b15b-c5fd5e13c12c`
  - :ref:`44a1a89d-53b6-463b-8b06-755a07b73701`
- - :ref:`780460e0-93d0-42a0-b682-0a37b4d380a4`
  - :ref:`a38b41cf-e71e-4c8c-9d9b-5d2e4585a942`
- - :ref:`e732e000-f969-4050-a52c-d63604a474d5`
  - :ref:`f4e8cb49-3620-4b6b-a210-ee5364235718`
- - :ref:`f8430cd2-0f7c-4cc9-8b79-25954810299d`
 
 Ghostscript
 -----------
@@ -190,6 +186,7 @@ JHOVE
  - :ref:`15b21d1e-d76e-43b0-9cf0-783e28ad8502`
  - :ref:`1a0fa003-5953-49d0-bda5-6656bf664b3f`
  - :ref:`1c37b3fb-ac3c-4562-b9cb-051c6c86c9f4`
+ - :ref:`1e449a32-f3c1-47df-8556-5165dfa7d3e8`
  - :ref:`1f3e98f8-afb5-4cb3-85b4-c054306d362b`
  - :ref:`2048abe7-4fbf-4dfe-85bb-c951348f436d`
  - :ref:`20fcfbe3-6c5b-4f47-a0fc-b2570d5cd507`
@@ -264,11 +261,6 @@ jpylyzer
  - :ref:`ceabdc86-421e-4893-aa48-46cf06f02cd2`
  - :ref:`e8a9d498-66ae-4b6b-b124-d82c9ad70d59`
  - :ref:`efee8be0-2bd8-41d3-8e31-355b64a080bc`
-
-libmagic
---------
-
- - :ref:`85472b43-5d48-40d6-88d5-47d783897bcf`
 
 libreoffice
 -----------
@@ -367,6 +359,7 @@ veraPDF
  - :ref:`4a5cfa0c-61b7-4410-962d-d6907d474001`
  - :ref:`51379415-da8a-4c7b-bae9-36c123d2b267`
  - :ref:`526a6fa7-4d8e-4874-ab85-20fe4f47a7d5`
+ - :ref:`5b68c744-3117-47c4-834e-ca5b582f5fcc`
  - :ref:`627f4b96-bc49-4df0-a198-f93b7bcf36f2`
  - :ref:`6f19f90d-f9a3-400c-8e29-1ef6a9f5c167`
  - :ref:`8157ce2f-f887-4f2d-8339-f805f4e427fa`
@@ -374,12 +367,14 @@ veraPDF
  - :ref:`98bd1920-5679-47be-9212-14c1bf53727d`
  - :ref:`9e3dab5a-4c44-49ec-8cc2-4524074b98b8`
  - :ref:`a1afac84-97c4-4965-84f8-e4d2868896cb`
+ - :ref:`a3004c68-6811-4576-b92f-9211b5a8dd53`
  - :ref:`a5011199-112d-4745-a411-b8a8bc2ac52e`
  - :ref:`ba395ef9-3bb0-4ea6-b24d-26cedc9173f6`
  - :ref:`d42f948f-9201-46aa-9656-98affe62ecd5`
  - :ref:`d99864cd-f5e3-4905-9eda-291c21f7ec4f`
  - :ref:`ded075fd-28d4-4427-8db7-19ac1fe3e6c5`
  - :ref:`e19a3737-f27f-4046-9f43-4bae5ed2f265`
+ - :ref:`ef246f2d-5958-44ee-bb07-373968ed1938`
  - :ref:`f0ca0195-c499-4b09-b9e7-f13ceccfd8b9`
  - :ref:`f90af6db-0c3f-4a1c-af7c-755b2e4e8dbd`
 

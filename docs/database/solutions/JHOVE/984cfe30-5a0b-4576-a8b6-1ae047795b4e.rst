@@ -45,6 +45,11 @@ Classification
      - `libgeotiff <https://github.com/OSGeo/libgeotiff>`__
      - 
      - :ref:`corpus <corpus/file/6b24ee7a-8e2b-43fc-bc93-c77711274745>`
+   * - image/tiff
+     - 6.0
+     - `LibTIFF <https://libtiff.gitlab.io/libtiff/specification/coverage.html>`__
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/tiff-examples/old-style-jpeg-compression/old-style-jpeg-compression.tif>`__
    * - image/x-adobe-dng
      - 1.7
      - 
@@ -96,6 +101,7 @@ Related errors by source files
 	ImageMagick:	Error in analyzing file
 	ImageMagick:	Extractor didn't produce any output streams.
 	ImageMagick:	Input/output error
+	JHOVE:	JPEGProc not defined for JPEG compression
 	JHOVE:	ProjectedCSType value out of range
 	JHOVE:	Tag .* out of sequence
 	JHOVE:	TileLength not a multiple of

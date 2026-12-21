@@ -127,16 +127,19 @@ Related errors by source files
 	Ghostscript:	xref table was repaired
 	JHOVE:	Invalid cross-reference table
 	JHOVE:	No document catalog dictionary
+	veraPDF:	A content stream contains operator  not defined in PDF Reference
 	veraPDF:	Actual length of the stream (.* byte(s)) does not match the value of the Length key in the Stream dictionary (.* byte(s))
 	veraPDF:	DeviceGray colour space is used without output intent profile
 	veraPDF:	DeviceRGB colour space is used without RGB output intent profile
 	veraPDF:	Extra spacings or missing EOL characters around indirect object/generation number or keywords 'obj' and 'endobj'
 	veraPDF:	File header .*%PDF-*.* (offset = .*) starts at non-zero offset or does not match the pattern %PDF-n.m
+	veraPDF:	Glyph width .* in the embedded font program is not consistent with the Widths entry of the font dictionary
 	veraPDF:	Missing ID in the document trailer
 	veraPDF:	Real value .* out of range
 	veraPDF:	The document catalog dictionary doesn't contain metadata key or metadata stream dictionary does not contain either entry Type with value /Metadata or entry Subtype with value /XML
 	veraPDF:	The font program is not embedded
 	veraPDF:	The value of CreationDate entry from the document Info dictionary and its matching XMP property .*xmp:CreateDate.* are not equivalent (Info /CreationDate = D:.*, XMP xmp:CreateDate = .*)
 	veraPDF:	The value of .* entry from the document Info dictionary and its matching XMP property .* are not equivalent
+	veraPDF:	Unknown or not permitted Stream filter LZWDecode is used
 
 Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.
