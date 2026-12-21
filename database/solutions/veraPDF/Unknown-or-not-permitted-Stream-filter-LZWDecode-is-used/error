@@ -1,0 +1,17 @@
+{
+  "files": [
+    "corpus/file/c3bc2a99-cd5f-4659-a80b-6151def881bc"
+  ],
+  "analyses": [],
+  "validator": "veraPDF",
+  "validatorVersion": [
+    "1.30.4"
+  ],
+  "errorMessage": "Unknown or not permitted Stream filter LZWDecode is used",
+  "type": "",
+  "outputExample": [],
+  "notes": [
+    "Long output has been removed. Add one with more approriate length."
+  ],
+  "@id": "5b68c744-3117-47c4-834e-ca5b582f5fcc"
+}

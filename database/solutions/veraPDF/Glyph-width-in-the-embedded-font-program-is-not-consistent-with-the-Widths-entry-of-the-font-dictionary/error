@@ -1,0 +1,17 @@
+{
+  "files": [
+    "corpus/file/c3bc2a99-cd5f-4659-a80b-6151def881bc"
+  ],
+  "analyses": [],
+  "validator": "veraPDF",
+  "validatorVersion": [
+    "1.30.4"
+  ],
+  "errorMessage": "Glyph width .* in the embedded font program is not consistent with the Widths entry of the font dictionary",
+  "type": "",
+  "outputExample": [],
+  "notes": [
+    "Long output has been removed. Add one with more approriate length."
+  ],
+  "@id": "ef246f2d-5958-44ee-bb07-373968ed1938"
+}

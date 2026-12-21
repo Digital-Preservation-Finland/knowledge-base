@@ -1,0 +1,17 @@
+{
+  "files": [
+    "corpus/file/c3bc2a99-cd5f-4659-a80b-6151def881bc"
+  ],
+  "analyses": [],
+  "validator": "veraPDF",
+  "validatorVersion": [
+    "1.30.4"
+  ],
+  "errorMessage": "A content stream contains operator  not defined in PDF Reference",
+  "type": "",
+  "outputExample": [],
+  "notes": [
+    "Long output has been removed. Add one with more approriate length."
+  ],
+  "@id": "a3004c68-6811-4576-b92f-9211b5a8dd53"
+}
