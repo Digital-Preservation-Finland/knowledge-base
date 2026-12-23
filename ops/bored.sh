@@ -41,11 +41,19 @@ bored() {
 		if test -e "${dir}/analysis" ; then
 			fill_missing_analysis "${dir}" || continue
 			add_solution "${dir}" || continue
-		else
+		elif test -e "${dir}" ; then
 			print_task "Create analysis for ${dir}"
+		else
+			sh ops/grep.sh --files "$(jq -er --arg id "${dir}" 'select(."@id"==$id)|."@id"' database/format.objects)" | jq -cr .location[]
+			print_task "Generate file for format ${dir}"
 		fi
 	done	
 }
 
 
-find database/solutions/*/* -type d | shuf -n 1 | bored
+tasks() {
+	find database/solutions/*/* -type d
+	jq -r '."@id"' database/format.objects
+}
+
+tasks | shuf -n 1 | bored

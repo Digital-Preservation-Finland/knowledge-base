@@ -14,16 +14,20 @@ shift
 
 for pattern in "${@}" ; do
 	case "${oper}" in
-		"--files")
+		"-i" | "--files")
 			jq -c . database/files/*/* | grep "${pattern}"
 			;;
 
-		"--errors")
+		"-e" | "--errors")
 			jq -c . database/solutions/*/*/error | grep "${pattern}"
 			;;
 
-		"--analyses")
+		"-a" | "--analyses")
 			jq -c . database/solutions/*/*/analysis | grep "${pattern}"
+			;;
+
+		"-o" | "--format")
+			jq -c . database/format.objects | grep "${pattern}"
 			;;
 
 		"*")

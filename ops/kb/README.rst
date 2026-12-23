@@ -42,7 +42,7 @@ new.sh usage
     
     Generate knowledge base object with @id from the latest schema.
     
-    Available commands to print objects are:
+    Available commands to generate blank objects are:
     
         error
         analysis
