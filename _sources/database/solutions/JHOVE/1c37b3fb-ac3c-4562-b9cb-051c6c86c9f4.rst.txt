@@ -1,0 +1,101 @@
+.. _1c37b3fb-ac3c-4562-b9cb-051c6c86c9f4:
+
+==================================================
+Invalid indirect destination - referenced object '
+==================================================
+
+.. contents::
+   :depth: 2
+
+--------------
+Classification
+--------------
+
+.. list-table::
+   :align: center
+
+   * - **Validator**
+     - **Validator version**
+     - **Error message type**
+   * - JHOVE
+     - 1.32.1
+     - 
+
+
+.. list-table::
+   :align: center
+
+   * - **File format**
+     - **Version**
+     - **Documentation**
+     - **Description**
+     - **Source**
+   * - application/pdf
+     - 1.4
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-128/0004-637X_751_2_90.pdf>`__
+   * - application/pdf
+     - 1.4
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-129/0004-637X_752_1_11.pdf>`__
+   * - application/pdf
+     - A-2b
+     - `ISO 19005-2:2011 <https://pdfa.org/resource/iso-19005-2-pdf-a-2>`__
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-11/Hawes%20et%20al_2024_Comparing%20the%20Carbon%20Footprints%20of%20Urban%20and%20Conventional%20Agriculture.pdf>`__
+   * - application/pdf
+     - 1.6
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/PDF-HUL-149/Berhe%20et%20al-2019-PlosOne.pdf>`__
+
+--------
+Analyses
+--------
+
+No investigations yet.
+
+.. note::
+
+	To help, share and save knowledge about fixing validation errors, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+
+------------------
+Possible solutions
+------------------
+.. contents::
+   :local:
+
+No remediation determined. All solutions are listed :ref:`here <solutions-list>`.
+
+.. note::
+
+	To update or provide a solution, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+--------------
+Output example
+--------------
+
+
+
+
+------------------
+Notes on the error
+------------------
+
+Output over 500 lines has been removed (the output was 2484 lines). Check manually by running (the) file with the validator. Shorter output should be added.
+
+
+------------------------------
+Related errors by source files
+------------------------------
+
+::
+
+	jhove:	Invalid character in hex string
+	JHOVE:	Invalid indirect destination - referenced object '
+	veraPDF:	XMP property does not correspond to type
+	veraPDF:	XMP property does not correspond to type null
+	veraPDF:	XMP property is either not predefined, or is not defined in any XMP extension schema
+
+Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

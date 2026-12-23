@@ -1,0 +1,94 @@
+.. _17cb3d98-d6b6-4ed8-b5dd-3331122af389:
+
+=============================
+<secondBoxIsFileTypeBox>False
+=============================
+
+.. contents::
+   :depth: 2
+
+--------------
+Classification
+--------------
+
+.. list-table::
+   :align: center
+
+   * - **Validator**
+     - **Validator version**
+     - **Error message type**
+   * - jpylyzer
+     - 2.2.1
+     - 
+
+
+.. list-table::
+   :align: center
+
+   * - **File format**
+     - **Version**
+     - **Documentation**
+     - **Description**
+     - **Source**
+   * - image/jp2
+     - (:unav)
+     - 
+     - 
+     - :ref:`corpus <corpus/file/8c8159e9-97ac-48ae-a649-523425165481>`
+
+--------
+Analyses
+--------
+
+No investigations yet.
+
+.. note::
+
+	To help, share and save knowledge about fixing validation errors, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+
+------------------
+Possible solutions
+------------------
+.. contents::
+   :local:
+
+No remediation determined. All solutions are listed :ref:`here <solutions-list>`.
+
+.. note::
+
+	To update or provide a solution, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+--------------
+Output example
+--------------
+
+::
+
+
+	Failed: document is not well-formed.
+	<file><fileInfo><fileName>invalid__data_missing.jp2</fileName><filePath>/corpus/file-scraper/tests/data/image_jp2/invalid__data_missing.jp2</filePath><fileSizeInBytes>546</fileSizeInBytes><fileLastModified>2026-06-26T14:40:53.732169</fileLastModified></fileInfo><statusInfo><success>True</success></statusInfo><isValid format="jp2">False</isValid><tests><containsFileTypeBox>False</containsFileTypeBox><containsJP2HeaderBox>False</containsJP2HeaderBox><containsContiguousCodestreamBox>False</containsContiguousCodestreamBox><secondBoxIsFileTypeBox>False</secondBoxIsFileTypeBox><locationJP2HeaderBoxIsValid>False</locationJP2HeaderBoxIsValid></tests><properties><signatureBox /><unknownBox><boxType>typj</boxType></unknownBox></properties><warnings><unknownBox><warning>ignoring unknown box 'typj'</warning></unknownBox></warnings></file>
+
+
+------------------
+Notes on the error
+------------------
+
+
+
+
+------------------------------
+Related errors by source files
+------------------------------
+
+::
+
+	ImageMagick:	Error in analyzing file
+	ImageMagick:	Extractor didn't produce any output streams.
+	ImageMagick:	Malformed JP2 file format: second box must be file type box
+	jpylyzer:	<containsContiguousCodestreamBox>False
+	jpylyzer:	<containsFileTypeBox>False
+	jpylyzer:	<containsJP2HeaderBox>False
+	jpylyzer:	<locationJP2HeaderBoxIsValid>False
+	jpylyzer:	<secondBoxIsFileTypeBox>False
+	jpylyzer:	<warning>ignoring unknown box
+
+Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.
