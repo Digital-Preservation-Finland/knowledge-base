@@ -60,7 +60,7 @@ elif argv[1].endswith("corpus/error.rst"):
         f'.. _{input_json["validator"]}-{input_json["validatorVersion"][0]}-{_file}:'
             for _file in input_json["files"]])
 
-    input_json["file_f"] = he(":ref:`{input_json[files][0]}}", '.')
+    input_json["file_f"] = he(f':ref:`{input_json["files"][0]}`', '.')
     input_json["outputExample_f"] = "   " + "\n   ".join(
         [x for x in input_json["outputExample"] for x in x.splitlines()])
 
@@ -74,7 +74,8 @@ elif argv[1].endswith("corpus/format.rst"):
 
 elif argv[1].endswith("corpus/file-format-version.rst"):
 
-    input_json["fileFormatVersionHeading"] = he(input_json["version"], "-")
+    # Version probably should not be None but one of the (:un..)s
+    input_json["fileFormatVersionHeading"] = he(str(input_json["version"]), "-")
 
 
 elif argv[1].endswith("corpus/file.rst"):
@@ -211,6 +212,14 @@ elif argv[1].endswith("article/repair.operation"):
     select_l = len(select) * "-"
 
     input_json["operation_f"] = f'\n{select_l}\n{select}\n{select_l}'
+
+elif argv[1].endswith("templates/docs/validator.subheading"):
+
+    input_json["subheading_f"] = "{}\n{}".format(
+        input_json["validator"],
+        "-" * len(input_json["validator"]))
+
+return input_json
 
 
 print(template.format(**input_json), end="")
