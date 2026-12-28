@@ -1,0 +1,92 @@
+.. _0b4bf829-547f-4a5f-908d-9411f8498505:
+
+==================================================
+Start tag expected, '<' not found, line .*, column
+==================================================
+
+.. contents::
+   :depth: 2
+
+--------------
+Classification
+--------------
+
+.. list-table::
+   :align: center
+
+   * - **Validator**
+     - **Validator version**
+     - **Error message type**
+   * - lxml
+     - 4.6.5.0
+     - 
+
+
+.. list-table::
+   :align: center
+
+   * - **File format**
+     - **Version**
+     - **Documentation**
+     - **Description**
+     - **Source**
+   * - text/xml
+     - 1.0
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/XML-HUL-1/monitors.xml>`__
+   * - text/xml
+     - 1.0
+     - 
+     - 
+     - `OPF <https://github.com/openpreserve/format-corpus/tree/master/jhove-errors/XML-HUL-1/monitors.xml>`__
+
+--------
+Analyses
+--------
+
+No investigations yet.
+
+.. note::
+
+	To help, share and save knowledge about fixing validation errors, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+
+------------------
+Possible solutions
+------------------
+.. contents::
+   :local:
+
+No remediation determined. All solutions are listed :ref:`here <solutions-list>`.
+
+.. note::
+
+	To update or provide a solution, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+--------------
+Output example
+--------------
+
+::
+
+
+	Start tag expected, '<' not found, line 2, column 1 (monitors.xml, line 2)
+	Extractor didn't produce any output streams.
+
+
+------------------
+Notes on the error
+------------------
+
+
+
+
+------------------------------
+Related errors by source files
+------------------------------
+
+::
+
+	lxml:	Failed: document is not well-formed.
+	lxml:	Start tag expected, '<' not found, line .*, column
+
+Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

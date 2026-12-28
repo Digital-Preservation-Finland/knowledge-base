@@ -1,0 +1,83 @@
+.. _1f3e98f8-afb5-4cb3-85b4-c054306d362b:
+
+===================================================
+SAXParseException: Element type .* must be declared
+===================================================
+
+.. contents::
+   :depth: 2
+
+--------------
+Classification
+--------------
+
+.. list-table::
+   :align: center
+
+   * - **Validator**
+     - **Validator version**
+     - **Error message type**
+   * - JHOVE
+     - 1.32.1
+     - 
+
+
+.. list-table::
+   :align: center
+
+   * - **File format**
+     - **Version**
+     - **Documentation**
+     - **Description**
+     - **Source**
+   * - application/xhtml+xml
+     - 1.0
+     - 
+     - 
+     - :ref:`corpus <file-scraper/e102c6a4-1954-42b0-ad01-22ffdf2e7edc>`
+
+--------
+Analyses
+--------
+
+No investigations yet.
+
+.. note::
+
+	To help, share and save knowledge about fixing validation errors, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+
+------------------
+Possible solutions
+------------------
+.. contents::
+   :local:
+
+No remediation determined. All solutions are listed :ref:`here <solutions-list>`.
+
+.. note::
+
+	To update or provide a solution, please see: https://github.com/Digital-Preservation-Finland/knowledge-base/tree/master/.github/CONTRIBUTING.rst
+--------------
+Output example
+--------------
+
+
+
+
+------------------
+Notes on the error
+------------------
+
+Output over 500 lines has been removed (the output was 1112 lines). Check manually by running (the) file with the validator. Shorter output should be added.
+
+
+------------------------------
+Related errors by source files
+------------------------------
+
+::
+
+	JHOVE:	SAXParseException: Element type .* must be declared
+	JHOVE:	SAXParseException: The content of element type ..html.. must match ..(head,body)..
+
+Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.

@@ -1,0 +1,116 @@
+.. _ebf896a2-91d7-4c2b-ae25-a485476cf561:
+
+=========================================
+ExifVersion '.*' is not 4 characters long
+=========================================
+
+.. contents::
+   :depth: 2
+
+--------------
+Classification
+--------------
+
+.. list-table::
+   :align: center
+
+   * - **Validator**
+     - **Validator version**
+     - **Error message type**
+   * - ExifTool
+     - 13.10
+     - exact
+
+
+.. list-table::
+   :align: center
+
+   * - **File format**
+     - **Version**
+     - **Documentation**
+     - **Description**
+     - **Source**
+   * - image/jpeg
+     - 2.2
+     - `exiftool.org <https://exiftool.org/TagNames/EXIF.html>`__, `exiv2 <https://exiv2.org/tags.html>`__
+     - 
+     - :ref:`corpus <corpus/file/6dcab94d-3470-4337-8818-56141811a190>`
+
+--------
+Analyses
+--------
+
+Invalid Exif version number
+===========================
+
+
+
+Exif version consists from four characters in the header, like '0220' for version 2.2 or '0221' for version 2.2.1 as described in the specification for version 3.1. ExifVersion tag ID is 9000 in hexes.
+
+Is it a bug in the validating software? - no
+
+
+------------------
+Possible solutions
+------------------
+.. contents::
+   :local:
+
+
+Rewrite Exif headers
+====================
+
+The suggestion
+~~~~~~~~~~~~~~
+
+Header fields are called tags. They can be modified by selecting them and overwriting their values. A tag is selected by its short form, for example the short form of Exif version tag 'Exif Version' is 'ExifVersion'. Short forms of set tags can be revealed with ``-s`` switch.
+
+Execution
+~~~~~~~~~~~~~~~~~
+
+	``exiftool -<shorttag>=<value> <input file>``
+
+Tested with: ExifTool 13.10
+
+Effects
+~~~~~~~
+
+The input file is moved and replaced with the modified file.
+
+ExifTool manual: https://exiftool.org/exiftool_pod.html
+
+Justification
+~~~~~~~~~~~~~
+
+The correct header value is determined separately.
+
+Migrated files
+~~~~~~~~~~~~~~
+
+--------------
+Output example
+--------------
+
+::
+
+
+	ExifVersion '022' is not 4 characters long
+
+
+------------------
+Notes on the error
+------------------
+
+
+
+
+------------------------------
+Related errors by source files
+------------------------------
+
+::
+
+	ExifTool:	ExifVersion '.*' is not 4 characters long
+	ExifTool:	MIME type image/x-adobe-dng with version 1.7 is not supported.
+
+Notice: any operation suggested on this page should be carefully considered before use, as this article is in continuous development. Data is available at https://github.com/Digital-Preservation-Finland/knowledge-base.
